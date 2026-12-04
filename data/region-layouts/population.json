@@ -971,6 +971,435 @@
       "source": "rosstat",
       "definition": "Оценка населения Росстата",
       "note": "Сумма оценок входящих территорий. Источник — Росстат; статистическая методика отличается от Держстата Украины. Принадлежность и границы региона на карте не изменены."
+    },
+    "FRA-FLANDERS": {
+      "value": 2613781,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRE11"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-ARTOIS": {
+      "value": 1451976,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRE12"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-PICARDY": {
+      "value": 1908690,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRE21",
+        "FRE22",
+        "FRE23"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-NORMANDY": {
+      "value": 3350982,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRD11",
+        "FRD12",
+        "FRD13",
+        "FRD21",
+        "FRD22"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-BRITTANY": {
+      "value": 3489252,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRH01",
+        "FRH02",
+        "FRH03",
+        "FRH04"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-ILE-DE-FRANCE": {
+      "value": 12549288,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FR101",
+        "FR102",
+        "FR103",
+        "FR104",
+        "FR105",
+        "FR106",
+        "FR107",
+        "FR108"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-ORLEANAIS": {
+      "value": 1455457,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRB02",
+        "FRB05",
+        "FRB06"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-TOURAINE": {
+      "value": 622694,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRB04"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-BERRY": {
+      "value": 510155,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRB01",
+        "FRB03"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-CHAMPAGNE": {
+      "value": 1296360,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRF21",
+        "FRF22",
+        "FRF23",
+        "FRF24"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-LORRAINE": {
+      "value": 2312069,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRF31",
+        "FRF32",
+        "FRF33",
+        "FRF34"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-ALSACE": {
+      "value": 1941726,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRF11",
+        "FRF12"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-BURGUNDY": {
+      "value": 1621320,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRC11",
+        "FRC12",
+        "FRC13",
+        "FRC14"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-FRANCHE-COMTE": {
+      "value": 1175558,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRC21",
+        "FRC22",
+        "FRC23",
+        "FRC24"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-MAINE": {
+      "value": 869584,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRG03",
+        "FRG04"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-ANJOU": {
+      "value": 840296,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRG02"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-NANTES": {
+      "value": 1510599,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRG01"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-VENDEE": {
+      "value": 724880,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRG05"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-POITOU": {
+      "value": 812132,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRI33",
+        "FRI34"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-CHARENTES": {
+      "value": 1034324,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRI31",
+        "FRI32"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-LIMOUSIN": {
+      "value": 729224,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRI21",
+        "FRI22",
+        "FRI23"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-GUYENNE": {
+      "value": 2917698,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRI11",
+        "FRI12",
+        "FRI13",
+        "FRI14"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-BEARN-BASQUE": {
+      "value": 717461,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRI15"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-LANGUEDOC": {
+      "value": 4552843,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRJ11",
+        "FRJ12",
+        "FRJ13",
+        "FRJ14",
+        "FRJ21",
+        "FRJ23",
+        "FRJ27"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-ROUSSILLON": {
+      "value": 505299,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRJ15"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-GASCONY": {
+      "value": 424508,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRJ24",
+        "FRJ26"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-UPPER-GUYENNE": {
+      "value": 722925,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRJ22",
+        "FRJ25",
+        "FRJ28"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-AUVERGNE": {
+      "value": 1037232,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRK12",
+        "FRK13",
+        "FRK14"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-BOURBONNAIS": {
+      "value": 331209,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRK11"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-LYONNAIS": {
+      "value": 2705850,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRK25",
+        "FRK26"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-DAUPHINE": {
+      "value": 1837804,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRK23",
+        "FRK24"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-SAVOY": {
+      "value": 1329068,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRK27",
+        "FRK28"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-VIVARAIS": {
+      "value": 336759,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRK22"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-BRESSE": {
+      "value": 692166,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRK21"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-PROVENCE": {
+      "value": 4139615,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRL01",
+        "FRL02",
+        "FRL04",
+        "FRL05",
+        "FRL06"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-NICE": {
+      "value": 1145510,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRL03"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "FRA-CORSICA": {
+      "value": 362253,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FRM01",
+        "FRM02"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
     }
   },
   "sources": {

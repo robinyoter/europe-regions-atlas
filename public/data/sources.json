@@ -194,14 +194,15 @@
     {
       "iso": "FRA",
       "country": "Франция",
-      "source": "Institut national de l'information géographique et forestière (IGN-F)",
-      "url": "geoservices.ign.fr/adminexpress",
-      "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/FRA/ADM1/geoBoundaries-FRA-ADM1.geojson",
-      "license": "Etalab Open License 2.0",
-      "licenseUrl": "geoservices.ign.fr/sites/default/files/2021-11/IGNF_ADMIN_EXPRESS_3-1.html",
-      "year": "2022",
-      "level": "ADM1",
-      "units": 13
+      "source": "geoBoundaries France ADM1 (IGN Admin Express) regions; interior split along Eurostat GISCO NUTS 2024 NUTS 3 (départements)",
+      "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/",
+      "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
+      "license": "Region outlines: Etalab Open License 2.0; département interior: Eurostat GISCO reuse conditions",
+      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+      "year": "2022 / 2024",
+      "level": "GROUPED",
+      "units": 37,
+      "note": "User-selected historical regions built from whole départements. Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
     },
     {
       "iso": "GBR",
@@ -766,6 +767,48 @@
           "Crimea"
         ],
         "note": "User-selected grouping of whole oblasts into historical regions; historical borders differ from oblast borders. Kyiv city stays separate; Sevastopol is part of Crimea."
+      },
+      "FRA": {
+        "regions": [
+          "Flanders",
+          "Artois",
+          "Picardy",
+          "Normandy",
+          "Brittany",
+          "Île-de-France",
+          "Orléanais",
+          "Touraine",
+          "Berry",
+          "Champagne",
+          "Lorraine",
+          "Alsace",
+          "Burgundy",
+          "Franche-Comté",
+          "Maine",
+          "Anjou",
+          "Pays Nantais",
+          "Vendée",
+          "Poitou",
+          "Charentes",
+          "Limousin",
+          "Guyenne",
+          "Béarn and Basque Country",
+          "Languedoc",
+          "Roussillon",
+          "Gascony",
+          "Upper Guyenne",
+          "Auvergne",
+          "Bourbonnais",
+          "Lyonnais",
+          "Dauphiné",
+          "Savoy",
+          "Vivarais",
+          "Bresse",
+          "Provence",
+          "County of Nice",
+          "Corsica"
+        ],
+        "note": "User-selected historical regions built from whole départements. Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
       }
     }
   },

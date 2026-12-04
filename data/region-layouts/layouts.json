@@ -847,5 +847,415 @@
         "description": "Исторический регион · Автономная Республика Крым и Севастополь"
       }
     ]
+  },
+  {
+    "iso": "FRA",
+    "nested": true,
+    "parentField": "isoCode",
+    "level": "GROUPED",
+    "year": "2022 / 2024",
+    "description": "Исторический регион",
+    "source": {
+      "source": "geoBoundaries France ADM1 (IGN Admin Express) regions; interior split along Eurostat GISCO NUTS 2024 NUTS 3 (départements)",
+      "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/",
+      "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
+      "license": "Region outlines: Etalab Open License 2.0; département interior: Eurostat GISCO reuse conditions",
+      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+      "note": "User-selected historical regions built from whole départements. Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
+    },
+    "groups": [
+      {
+        "key": "FLANDERS",
+        "name": "Flanders",
+        "parent": "FR-HDF",
+        "members": [
+          "FRE11"
+        ],
+        "description": "Французская Фландрия · департамент Нор"
+      },
+      {
+        "key": "ARTOIS",
+        "name": "Artois",
+        "parent": "FR-HDF",
+        "members": [
+          "FRE12"
+        ],
+        "description": "Исторический регион · департамент Па-де-Кале"
+      },
+      {
+        "key": "PICARDY",
+        "name": "Picardy",
+        "parent": "FR-HDF",
+        "members": [
+          "FRE21",
+          "FRE22",
+          "FRE23"
+        ],
+        "description": "Исторический регион · Эна, Уаза и Сомма"
+      },
+      {
+        "key": "NORMANDY",
+        "name": "Normandy",
+        "parent": "FR-NOR",
+        "members": [
+          "FRD11",
+          "FRD12",
+          "FRD13",
+          "FRD21",
+          "FRD22"
+        ],
+        "description": "Исторический регион · совпадает с регионом Нормандия"
+      },
+      {
+        "key": "BRITTANY",
+        "name": "Brittany",
+        "parent": "FR-BRE",
+        "members": [
+          "FRH01",
+          "FRH02",
+          "FRH03",
+          "FRH04"
+        ],
+        "description": "Исторический регион · совпадает с регионом Бретань"
+      },
+      {
+        "key": "ILE-DE-FRANCE",
+        "name": "Île-de-France",
+        "parent": "FR-IDF",
+        "members": [
+          "FR101",
+          "FR102",
+          "FR103",
+          "FR104",
+          "FR105",
+          "FR106",
+          "FR107",
+          "FR108"
+        ],
+        "description": "Исторический регион · совпадает с регионом Иль-де-Франс"
+      },
+      {
+        "key": "ORLEANAIS",
+        "name": "Orléanais",
+        "parent": "FR-CVL",
+        "members": [
+          "FRB02",
+          "FRB05",
+          "FRB06"
+        ],
+        "description": "Исторический регион · Эр и Луар, Луар и Шер, Луаре"
+      },
+      {
+        "key": "TOURAINE",
+        "name": "Touraine",
+        "parent": "FR-CVL",
+        "members": [
+          "FRB04"
+        ],
+        "description": "Исторический регион · департамент Эндр и Луара"
+      },
+      {
+        "key": "BERRY",
+        "name": "Berry",
+        "parent": "FR-CVL",
+        "members": [
+          "FRB01",
+          "FRB03"
+        ],
+        "description": "Исторический регион · Шер и Эндр"
+      },
+      {
+        "key": "CHAMPAGNE",
+        "name": "Champagne",
+        "parent": "FR-GES",
+        "members": [
+          "FRF21",
+          "FRF22",
+          "FRF23",
+          "FRF24"
+        ],
+        "description": "Исторический регион · Арденны, Об, Марна и Верхняя Марна"
+      },
+      {
+        "key": "LORRAINE",
+        "name": "Lorraine",
+        "parent": "FR-GES",
+        "members": [
+          "FRF31",
+          "FRF32",
+          "FRF33",
+          "FRF34"
+        ],
+        "description": "Исторический регион · Мёрт и Мозель, Мёз, Мозель и Вогезы"
+      },
+      {
+        "key": "ALSACE",
+        "name": "Alsace",
+        "parent": "FR-GES",
+        "members": [
+          "FRF11",
+          "FRF12"
+        ],
+        "description": "Исторический регион · Нижний и Верхний Рейн"
+      },
+      {
+        "key": "BURGUNDY",
+        "name": "Burgundy",
+        "parent": "FR-BFC",
+        "members": [
+          "FRC11",
+          "FRC12",
+          "FRC13",
+          "FRC14"
+        ],
+        "description": "Исторический регион · Кот-д’Ор, Ньевр, Сона и Луара, Йонна"
+      },
+      {
+        "key": "FRANCHE-COMTE",
+        "name": "Franche-Comté",
+        "parent": "FR-BFC",
+        "members": [
+          "FRC21",
+          "FRC22",
+          "FRC23",
+          "FRC24"
+        ],
+        "description": "Исторический регион · Ду, Юра, Верхняя Сона и Бельфор"
+      },
+      {
+        "key": "MAINE",
+        "name": "Maine",
+        "parent": "FR-PDL",
+        "members": [
+          "FRG03",
+          "FRG04"
+        ],
+        "description": "Исторический регион · Майенн и Сарта"
+      },
+      {
+        "key": "ANJOU",
+        "name": "Anjou",
+        "parent": "FR-PDL",
+        "members": [
+          "FRG02"
+        ],
+        "description": "Исторический регион · департамент Мен и Луара"
+      },
+      {
+        "key": "NANTES",
+        "name": "Pays Nantais",
+        "parent": "FR-PDL",
+        "members": [
+          "FRG01"
+        ],
+        "description": "Историческая часть Бретани · департамент Атлантическая Луара"
+      },
+      {
+        "key": "VENDEE",
+        "name": "Vendée",
+        "parent": "FR-PDL",
+        "members": [
+          "FRG05"
+        ],
+        "description": "Исторический край, бывший Нижний Пуату · департамент Вандея"
+      },
+      {
+        "key": "POITOU",
+        "name": "Poitou",
+        "parent": "FR-NAQ",
+        "members": [
+          "FRI33",
+          "FRI34"
+        ],
+        "description": "Исторический регион · Дё-Севр и Вьенна"
+      },
+      {
+        "key": "CHARENTES",
+        "name": "Charentes",
+        "parent": "FR-NAQ",
+        "members": [
+          "FRI31",
+          "FRI32"
+        ],
+        "description": "Исторические провинции Ангумуа, Сентонж и Онис · Шаранта и Приморская Шаранта"
+      },
+      {
+        "key": "LIMOUSIN",
+        "name": "Limousin",
+        "parent": "FR-NAQ",
+        "members": [
+          "FRI21",
+          "FRI22",
+          "FRI23"
+        ],
+        "description": "Исторический регион · Коррез, Крёз и Верхняя Вьенна"
+      },
+      {
+        "key": "GUYENNE",
+        "name": "Guyenne",
+        "parent": "FR-NAQ",
+        "members": [
+          "FRI11",
+          "FRI12",
+          "FRI13",
+          "FRI14"
+        ],
+        "description": "Исторический регион · Дордонь (Перигор), Жиронда, Ланды, Ло и Гаронна"
+      },
+      {
+        "key": "BEARN-BASQUE",
+        "name": "Béarn and Basque Country",
+        "parent": "FR-NAQ",
+        "members": [
+          "FRI15"
+        ],
+        "description": "Беарн и Северная Страна Басков · департамент Атлантические Пиренеи"
+      },
+      {
+        "key": "LANGUEDOC",
+        "name": "Languedoc",
+        "parent": "FR-OCC",
+        "members": [
+          "FRJ11",
+          "FRJ12",
+          "FRJ13",
+          "FRJ14",
+          "FRJ21",
+          "FRJ23",
+          "FRJ27"
+        ],
+        "description": "Исторический регион · Од, Гар, Эро, Лозер, Арьеж, Верхняя Гаронна и Тарн"
+      },
+      {
+        "key": "ROUSSILLON",
+        "name": "Roussillon",
+        "parent": "FR-OCC",
+        "members": [
+          "FRJ15"
+        ],
+        "description": "Северная Каталония · департамент Восточные Пиренеи"
+      },
+      {
+        "key": "GASCONY",
+        "name": "Gascony",
+        "parent": "FR-OCC",
+        "members": [
+          "FRJ24",
+          "FRJ26"
+        ],
+        "description": "Историческая Гасконь: Арманьяк и Бигорр · Жер и Верхние Пиренеи"
+      },
+      {
+        "key": "UPPER-GUYENNE",
+        "name": "Upper Guyenne",
+        "parent": "FR-OCC",
+        "members": [
+          "FRJ22",
+          "FRJ25",
+          "FRJ28"
+        ],
+        "description": "Кверси и Руэрг · Аверон, Ло, Тарн и Гаронна"
+      },
+      {
+        "key": "AUVERGNE",
+        "name": "Auvergne",
+        "parent": "FR-ARA",
+        "members": [
+          "FRK12",
+          "FRK13",
+          "FRK14"
+        ],
+        "description": "Исторический регион · Канталь, Верхняя Луара и Пюи-де-Дом"
+      },
+      {
+        "key": "BOURBONNAIS",
+        "name": "Bourbonnais",
+        "parent": "FR-ARA",
+        "members": [
+          "FRK11"
+        ],
+        "description": "Исторический регион · департамент Алье"
+      },
+      {
+        "key": "LYONNAIS",
+        "name": "Lyonnais",
+        "parent": "FR-ARA",
+        "members": [
+          "FRK25",
+          "FRK26"
+        ],
+        "description": "Лионне, Форе и Божоле · Луара и Рона"
+      },
+      {
+        "key": "DAUPHINE",
+        "name": "Dauphiné",
+        "parent": "FR-ARA",
+        "members": [
+          "FRK23",
+          "FRK24"
+        ],
+        "description": "Исторический регион · Дром и Изер"
+      },
+      {
+        "key": "SAVOY",
+        "name": "Savoy",
+        "parent": "FR-ARA",
+        "members": [
+          "FRK27",
+          "FRK28"
+        ],
+        "description": "Исторический регион · Савойя и Верхняя Савойя"
+      },
+      {
+        "key": "VIVARAIS",
+        "name": "Vivarais",
+        "parent": "FR-ARA",
+        "members": [
+          "FRK22"
+        ],
+        "description": "Исторический регион · департамент Ардеш"
+      },
+      {
+        "key": "BRESSE",
+        "name": "Bresse",
+        "parent": "FR-ARA",
+        "members": [
+          "FRK21"
+        ],
+        "description": "Бресс, Бюже, Домб и Жекс · департамент Эн"
+      },
+      {
+        "key": "PROVENCE",
+        "name": "Provence",
+        "parent": "FR-PAC",
+        "members": [
+          "FRL01",
+          "FRL02",
+          "FRL04",
+          "FRL05",
+          "FRL06"
+        ],
+        "description": "Исторический регион · Альпы Верхнего Прованса, Верхние Альпы, Буш-дю-Рон, Вар и Воклюз"
+      },
+      {
+        "key": "NICE",
+        "name": "County of Nice",
+        "parent": "FR-PAC",
+        "members": [
+          "FRL03"
+        ],
+        "description": "Историческое графство · департамент Приморские Альпы"
+      },
+      {
+        "key": "CORSICA",
+        "name": "Corsica",
+        "parent": "FR-20R",
+        "members": [
+          "FRM01",
+          "FRM02"
+        ],
+        "description": "Исторический регион · совпадает с Корсикой"
+      }
+    ]
   }
 ]
