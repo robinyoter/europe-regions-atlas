@@ -559,14 +559,15 @@
     {
       "iso": "UKR",
       "country": "Украина",
-      "source": "OpenStreetMap, Wambacher",
+      "source": "geoBoundaries gbOpen Ukraine ADM1 (OpenStreetMap, Wambacher) — oblasts dissolved into historical regions",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/UKR/ADM1/geoBoundaries-UKR-ADM1.geojson",
       "license": "Open Data Commons Open Database License 1.0",
       "licenseUrl": "www.openstreetmap.org/copyright",
       "year": "2017",
-      "level": "ADM1",
-      "units": 27
+      "level": "GROUPED",
+      "units": 13,
+      "note": "User-selected grouping of whole oblasts into historical regions; historical borders differ from oblast borders. Kyiv city stays separate; Sevastopol is part of Crimea."
     },
     {
       "iso": "VAT",
@@ -747,6 +748,24 @@
           "Сан-Марино"
         ],
         "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
+      },
+      "UKR": {
+        "regions": [
+          "Galicia",
+          "Volhynia",
+          "Podolia",
+          "Bukovina",
+          "Zakarpattia",
+          "Siveria",
+          "Sloboda Ukraine",
+          "Dnieper Ukraine",
+          "Kyiv",
+          "Donbas",
+          "Zaporizhzhia",
+          "Chornomorya",
+          "Crimea"
+        ],
+        "note": "User-selected grouping of whole oblasts into historical regions; historical borders differ from oblast borders. Kyiv city stays separate; Sevastopol is part of Crimea."
       }
     }
   },

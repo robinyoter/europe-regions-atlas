@@ -28,6 +28,9 @@ const flagPatternId=(prefix:string,key:string)=>`${prefix}-flag-${key}`;
 // Most detailed path already loaded at or below the requested level.
 const pathAt=(paths:string[],level:number)=>{for(let l=level;l>=0;l--)if(paths[l])return paths[l];return '';};
 const levelFor=(k:number)=>k<2.4?0:k<7?1:k<20?2:3;
+// Russian noun form for a count: 1 регион, 2 региона, 5 регионов.
+const plural=(n:number,[one,few,many]:[string,string,string])=>n%10===1&&n%100!==11?one:n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?few:many;
+const REGION_FORMS:[string,string,string]=['регион','региона','регионов'];
 // Smallest texture that covers the requested width; the largest one otherwise.
 const tierFor=(flag:Flag,width:number)=>{const tiers=flag.tiers??[];const i=tiers.findIndex(([w])=>w>=width*.9);return i<0?tiers.length-1:i;};
 const flagTexture=(flag:Flag,tier:number)=>flag.tiers?.length?flag.tiers[Math.min(tier,flag.tiers.length-1)][1]:flag.mapImage??flag.image;
@@ -297,7 +300,7 @@ export default function Atlas(){
         </g>
       </svg>
       <div className="map-controls" aria-label="Масштаб карты"><Button variant="ghost" size="icon" aria-label="Увеличить карту" onClick={()=>api.current?.scale(1.6)} disabled={!data}><Plus/></Button><i/><Button variant="ghost" size="icon" aria-label="Уменьшить карту" onClick={()=>api.current?.scale(1/1.6)} disabled={!data}><Minus/></Button><i/><Button variant="ghost" size="icon" aria-label="Показать всю Европу" onClick={reset} disabled={!data}><LocateFixed/></Button></div>
-      <div className="map-bottom"><span className="map-instruction">Прокрутка — масштаб<span> · </span>Перетаскивание — перемещение</span><span className="map-count">{data?`${data.sources.length} стран · ${data.regions.length.toLocaleString('ru-RU')} регионов`:''}</span></div>
+      <div className="map-bottom"><span className="map-instruction">Прокрутка — масштаб<span> · </span>Перетаскивание — перемещение</span><span className="map-count">{data?`${data.sources.length} ${plural(data.sources.length,['страна','страны','стран'])} · ${data.regions.length.toLocaleString('ru-RU')} ${plural(data.regions.length,REGION_FORMS)}`:''}</span></div>
     </section>
     <footer className="atlas-footer"><span>Границы регионов</span><div><span>geoBoundaries · национальные источники</span><i/><button onClick={()=>setSourcesOpen(true)}>Источники</button></div></footer>
     {hover&&<div ref={tooltipRef} className="region-tooltip" role="tooltip" style={{left:hover.x,top:hover.y}}><strong>{hover.region.properties.name}</strong><span>{regionContext(hover.region)}</span><PopulationInfo id={hover.region.properties.id} data={population}/></div>}
@@ -321,7 +324,7 @@ export default function Atlas(){
         <p>Республика Ирландия разделена на Leinster, Connacht, Munster и Ulster. В Ulster входят только Donegal, Cavan и Monaghan; Северная Ирландия остаётся отдельным регионом Великобритании.</p>
         <p>Молдова показана тремя регионами: Гагаузия, Приднестровье и остальная территория страны. Контуры Гагаузии и Приднестровья сохранены из исходного набора границ.</p>
         <p>Регионы закрашены по суше; морская акватория в их контуры не входит. Границы взяты из открытых источников разных лет. На стыках национальных наборов возможны небольшие расхождения. Даты и источники указаны ниже.</p>
-        <div className="source-list">{data?.sources.map(s=><article key={s.iso}><div><strong>{s.country}</strong><span>{s.year}</span></div><p>{s.source}</p><a href={s.download} target="_blank" rel="noreferrer">Границы · {s.units} регионов</a><p className="license">{s.license}</p></article>)}</div>
+        <div className="source-list">{data?.sources.map(s=><article key={s.iso}><div><strong>{s.country}</strong><span>{s.year}</span></div><p>{s.source}</p><a href={s.download} target="_blank" rel="noreferrer">Границы · {s.units} {plural(s.units,REGION_FORMS)}</a><p className="license">{s.license}</p></article>)}</div>
         {data?.coastline&&<p className="context-source">Береговая линия: <a href={data.coastline.url} target="_blank" rel="noreferrer">{data.coastline.source}</a>. {data.coastline.attribution} <a href={'data:text/plain;charset=utf-8,'+encodeURIComponent(data.coastline.licenseText)} download="GSHHG-LICENSES.txt">Лицензия {data.coastline.license}</a>.</p>}
         <p className="context-source">Контуры соседних стран: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">Natural Earth</a>, public domain.</p>
       </div>

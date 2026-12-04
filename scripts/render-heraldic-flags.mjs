@@ -25,7 +25,9 @@ for(const [key,design]of selected){
   const meta=await sharp(rendered).metadata();
   components.push({input:rendered,left:part.box[0]+Math.round((part.box[2]-meta.width)/2),top:part.box[1]+Math.round((part.box[3]-meta.height)/2)});
  }
- const bytes=await sharp({create:{width:1200,height:800,channels:4,background:design.background}}).composite(components).png().toBuffer();
+ // A field drawn in SVG (stripes, bands) replaces the plain background colour.
+ if(design.field)components.unshift({input:await sharp(Buffer.from(design.field)).resize(1200,800).png().toBuffer(),left:0,top:0});
+ const bytes=await sharp({create:{width:1200,height:800,channels:4,background:design.background??'#ffffff'}}).composite(components).png().toBuffer();
  const entry=catalog.records[key];
  entry.file=design.output??'flags/ro/'+key+'.png';entry.width=1200;entry.height=800;entry.format='png';
  entry.sha256=createHash('sha256').update(bytes).digest('hex');entry.variant=design.variant??'Неофициальный геральдический флаг · создан для карты';

@@ -75,7 +75,7 @@ export async function applyCustomRegions(regions,sources,population){
     const replacement=grouped.features.map(f=>{
       const g=layout.groups.find(g=>g.key===f.properties.key);
       const id=`${layout.iso}-${g.key}`;
-      return {type:'Feature',id,properties:{id,name:g.name,country:source.country,countryCode:layout.iso,sourceLevel:layout.level,sourceYear:layout.year,sourceId:g.key,isoCode:null,...(layout.description?{description:layout.description}:{}),...(layout.wholeCountry?{displayMode:'whole-country'}:{})},geometry:f.geometry};
+      return {type:'Feature',id,properties:{id,name:g.name,country:source.country,countryCode:layout.iso,sourceLevel:layout.level,sourceYear:layout.year,sourceId:g.key,isoCode:null,...((g.description??layout.description)?{description:g.description??layout.description}:{}),...(layout.wholeCountry?{displayMode:'whole-country'}:{})},geometry:f.geometry};
     });
     regions.features=regions.features.filter(f=>f.properties.countryCode!==layout.iso).concat(replacement);
     Object.assign(source,layout.source,{units:layout.groups.length,level:layout.level,year:layout.year});

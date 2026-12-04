@@ -4,8 +4,8 @@ import {geoArea,geoContains} from 'd3';
 
 const data=JSON.parse(await fs.readFile('public/data/regions.geojson','utf8'));
 const sources=JSON.parse(await fs.readFile('public/data/sources.json','utf8'));
-assert.equal(data.features.length,456);
-assert.equal(new Set(data.features.map(f=>f.properties.id)).size,456);
+assert.equal(data.features.length,442);
+assert.equal(new Set(data.features.map(f=>f.properties.id)).size,442);
 assert.equal(sources.sources.length,46);
 for(const source of sources.sources)assert.equal(data.features.filter(f=>f.properties.countryCode===source.iso).length,source.units,source.iso);
 for(const f of data.features){
@@ -35,11 +35,11 @@ for(const [iso,points]of Object.entries({
   CYP:[[33.38,35.17]],PRT:[[-25.67,37.741],[-16.92,32.65]],ESP:[[-2.94,35.29],[-5.316,35.888],[-16.256,28.463]],
   MCO:[[7.425,43.738]],VAT:[[12.453,41.902]],SMR:[[12.446,43.934]],LIE:[[9.522,47.141]],AND:[[1.522,42.507]],
 }))for(const point of points)contains(point,p=>p.countryCode===iso,iso+' '+point);
-for(const point of [[33.522,44.60],[33.595,44.50],[33.538,44.777]])contains(point,p=>p.isoCode==='UA-40','Sevastopol '+point);
-for(const point of [[34.10,44.95],[34.157,44.501],[36.47,45.36]])contains(point,p=>p.isoCode==='UA-43','Crimea '+point);
+// Sevastopol belongs to the historical region of Crimea.
+for(const point of [[33.522,44.60],[33.595,44.50],[33.538,44.777],[34.10,44.95],[34.157,44.501],[36.47,45.36]])contains(point,p=>p.id==='UKR-CRIMEA','Crimea '+point);
 for(const point of [[33.0,44.7],[34.5,44.0],[3.2,60.4]])assert.equal(hits(point).length,0,'Sea must not be selectable '+point);
 contains([19.04,47.5],p=>p.name==='Budapest','Budapest enclave');
-for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
+for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
 for(const [name,point]of [
   ['Bohemia',[14.421,50.088]],['Bohemia',[15.585,49.607]],['Moravia',[16.608,49.196]],['Moravia',[15.434,49.082]],
   ['Moravia',[15.590,49.396]],['Moravia',[16.468,49.758]],['Czech Silesia',[17.902,49.938]],['Czech Silesia',[17.205,50.229]],
@@ -61,6 +61,14 @@ for(const [id,point]of [
  ['HRV-ISTRIA',[13.85,44.87]],['HRV-KVARNER',[14.443,45.327]],['HRV-KVARNER',[14.91,44.99]],
  ['HRV-DALMATIA',[16.444,43.51]],['HRV-DALMATIA',[15.233,44.119]],['HRV-SLAVONIA',[18.695,45.555]],['HRV-CONTINENTAL',[15.98,45.81]],
  ['MLT-WHOLE',[14.512,35.899]],['MLT-WHOLE',[14.24,36.044]],
+ ['UKR-GALICIA',[24.03,49.84]],['UKR-GALICIA',[24.71,48.92]],['UKR-GALICIA',[25.59,49.55]],
+ ['UKR-VOLHYNIA',[25.33,50.75]],['UKR-VOLHYNIA',[26.25,50.62]],['UKR-VOLHYNIA',[28.66,50.25]],
+ ['UKR-PODOLIA',[28.47,49.23]],['UKR-PODOLIA',[26.99,49.42]],['UKR-BUKOVINA',[25.94,48.29]],['UKR-ZAKARPATTIA',[22.29,48.62]],
+ ['UKR-SIVERIA',[31.29,51.49]],['UKR-SIVERIA',[34.80,50.91]],['UKR-SLOBODA',[36.23,49.99]],
+ ['UKR-KYIV',[30.52,50.45]],['UKR-DNIEPER',[30.22,50.39]],['UKR-DNIEPER',[32.06,49.44]],['UKR-DNIEPER',[34.55,49.59]],
+ ['UKR-DONBAS',[37.80,48.02]],['UKR-DONBAS',[39.31,48.57]],
+ ['UKR-ZAPORIZHZHIA',[35.14,47.84]],['UKR-ZAPORIZHZHIA',[35.05,48.46]],['UKR-ZAPORIZHZHIA',[32.26,48.51]],
+ ['UKR-CHORNOMORYA',[30.72,46.48]],['UKR-CHORNOMORYA',[31.99,46.97]],['UKR-CHORNOMORYA',[32.62,46.63]],
 ])contains(point,p=>p.id===id,id+' '+point);
 for(const point of [[-21.94,64.15],[-18.09,65.68],[-20.27,63.44]])contains(point,p=>p.id==='ISL-WHOLE','Iceland whole country');
 assert.equal(data.features.filter(f=>f.properties.countryCode==='ISL').length,1);
@@ -76,9 +84,8 @@ contains([-9.04,53.27],p=>p.name==='Connacht','Galway coast');
 for(const point of [[28.654,46.299],[28.83,46.06],[28.404,45.685]])contains(point,p=>p.name==='Гагаузия','Gagauzia enclave');
 contains([29.637,46.843],p=>p.name==='Приднестровье','Tiraspol');
 contains([28.836,47.025],p=>p.id==='MDA-REST','Chisinau');
-const crimea=data.features.find(f=>f.properties.isoCode==='UA-43');
-const sevastopol=data.features.find(f=>f.properties.isoCode==='UA-40');
-const crimeaArea=geoArea(crimea)*6371.0088**2,sevastopolArea=geoArea(sevastopol)*6371.0088**2;
-assert.ok(crimeaArea>24500&&crimeaArea<27000,'Crimea must be land area, without territorial waters');
-assert.ok(sevastopolArea>750&&sevastopolArea<1000,'Sevastopol must not include a sea buffer');
-console.log(JSON.stringify({regions:456,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea),sevastopolLandKm2:Math.round(sevastopolArea)},null,2));
+const crimea=data.features.find(f=>f.properties.id==='UKR-CRIMEA');
+const crimeaArea=geoArea(crimea)*6371.0088**2;
+// Former bounds: Crimea 24,500–27,000 km² plus Sevastopol 750–1,000 km², land only.
+assert.ok(crimeaArea>25250&&crimeaArea<28000,'Crimea with Sevastopol must be land area, without territorial waters');
+console.log(JSON.stringify({regions:442,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
