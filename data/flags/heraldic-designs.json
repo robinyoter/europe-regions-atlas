@@ -443,5 +443,110 @@
         "sha256": "f5579a8a821fe38c70140652fd6c1e8033de705c9b73b486cc3f8803e02f15ad"
       }
     ]
+  },
+  "PRT-NORTE": {
+    "output": "flags/pt/PRT-NORTE.png",
+    "background": "#17559c",
+    "processing": "Неофициальный флаг создан для карты на основе герба Порту — главного города региона Норте. Исторические провинции и округа Португалии собственных гербов не имели, поэтому, как и для Венгрии, выбран исторический герб центра региона; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/pt/PRT-NORTE.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porto_Coat_of_Arms.png",
+        "author": "Errioxako-Errepublica",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sha256": "a31cc2fcc215fcbe450cffaaa3e9ec94fd447e45e45b892698c2b64dd296a6b2"
+      }
+    ]
+  },
+  "PRT-CENTRO": {
+    "output": "flags/pt/PRT-CENTRO.png",
+    "background": "#2f7d3a",
+    "processing": "Неофициальный флаг создан для карты на основе герба Коимбры — главного города региона Центру. Исторические провинции и округа Португалии собственных гербов не имели, поэтому, как и для Венгрии, выбран исторический герб центра региона; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/pt/PRT-CENTRO.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Coimbra.svg",
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_Coimbra.svg",
+        "sha256": "3c5d2a1b780e6900ec16061895277b208c07c7a34fbe43cc0b3587cba40874a1"
+      }
+    ]
+  },
+  "PRT-LISBOA": {
+    "output": "flags/pt/PRT-LISBOA.png",
+    "background": "#222222",
+    "processing": "Неофициальный флаг создан для карты на основе герба Лиссабона; чёрный цвет поля взят из чёрно-белых городских цветов. Исторические провинции и округа Португалии собственных гербов не имели, поэтому, как и для Венгрии, выбран исторический герб центра региона; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/pt/PRT-LISBOA.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coat_of_Arms_of_Lisbon.svg",
+        "author": "Sérgio Horta",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sha256": "a181f6780fe022c24be1f325abef7b63675463152d14a889d1a702475532704a"
+      }
+    ]
+  },
+  "PRT-ALENTEJO": {
+    "output": "flags/pt/PRT-ALENTEJO.png",
+    "background": "#b51c2b",
+    "processing": "Неофициальный флаг создан для карты на основе герба Эворы — главного города региона Алентежу. Исторические провинции и округа Португалии собственных гербов не имели, поэтому, как и для Венгрии, выбран исторический герб центра региона; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/pt/PRT-ALENTEJO.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COA_of_%C3%89vora_municipality_(Portugal).png",
+        "author": "Sérgio Horta",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sha256": "ba932d1c4ed19bada4f4d9daf2a4ea23dd7cf1a3c6348b69e014d20d127ce620"
+      }
+    ]
+  },
+  "PRT-ALGARVE": {
+    "output": "flags/pt/PRT-ALGARVE.png",
+    "background": "#17559c",
+    "processing": "Неофициальный флаг создан для карты на основе исторического герба Королевства Алгарве; его территория примерно совпадает с современным регионом. Приписываемый королевству флаг не используется: Commons отмечает его как вымышленный.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/pt/PRT-ALGARVE.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Kingdom_of_the_Algarve.svg",
+        "author": "AsthmaGuy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sha256": "bb090ec114c675d852aab870c18eb34328306eed445a4bdfbf090312ef8426ce"
+      }
+    ]
   }
 }
