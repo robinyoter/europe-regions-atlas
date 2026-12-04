@@ -712,5 +712,140 @@
         ]
       }
     ]
+  },
+  {
+    "iso": "UKR",
+    "level": "GROUPED",
+    "year": "2017",
+    "description": "Исторический регион",
+    "memberField": "isoCode",
+    "source": {
+      "source": "geoBoundaries gbOpen Ukraine ADM1 (OpenStreetMap, Wambacher) — oblasts dissolved into historical regions",
+      "url": "wambachers-osm.website/boundaries/",
+      "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/UKR/ADM1/geoBoundaries-UKR-ADM1.geojson",
+      "license": "Open Data Commons Open Database License 1.0",
+      "licenseUrl": "www.openstreetmap.org/copyright",
+      "note": "User-selected grouping of whole oblasts into historical regions; historical borders differ from oblast borders. Kyiv city stays separate; Sevastopol is part of Crimea."
+    },
+    "groups": [
+      {
+        "key": "GALICIA",
+        "name": "Galicia",
+        "members": [
+          "UA-46",
+          "UA-26",
+          "UA-61"
+        ],
+        "description": "Исторический регион · Львовская, Ивано-Франковская и Тернопольская области"
+      },
+      {
+        "key": "VOLHYNIA",
+        "name": "Volhynia",
+        "members": [
+          "UA-07",
+          "UA-56",
+          "UA-18"
+        ],
+        "description": "Исторический регион · Волынская, Ровенская и Житомирская области"
+      },
+      {
+        "key": "PODOLIA",
+        "name": "Podolia",
+        "members": [
+          "UA-05",
+          "UA-68"
+        ],
+        "description": "Исторический регион · Винницкая и Хмельницкая области"
+      },
+      {
+        "key": "BUKOVINA",
+        "name": "Bukovina",
+        "members": [
+          "UA-77"
+        ],
+        "description": "Исторический регион · Черновицкая область"
+      },
+      {
+        "key": "ZAKARPATTIA",
+        "name": "Zakarpattia",
+        "members": [
+          "UA-21"
+        ],
+        "description": "Исторический регион · Закарпатская область"
+      },
+      {
+        "key": "SIVERIA",
+        "name": "Siveria",
+        "members": [
+          "UA-74",
+          "UA-59"
+        ],
+        "description": "Исторический регион · Черниговская и Сумская области"
+      },
+      {
+        "key": "SLOBODA",
+        "name": "Sloboda Ukraine",
+        "members": [
+          "UA-63"
+        ],
+        "description": "Исторический регион · Харьковская область"
+      },
+      {
+        "key": "DNIEPER",
+        "name": "Dnieper Ukraine",
+        "members": [
+          "UA-32",
+          "UA-71",
+          "UA-53"
+        ],
+        "description": "Исторический регион · Киевская, Черкасская и Полтавская области"
+      },
+      {
+        "key": "KYIV",
+        "name": "Kyiv",
+        "members": [
+          "UA-30"
+        ],
+        "description": "Город со специальным статусом"
+      },
+      {
+        "key": "DONBAS",
+        "name": "Donbas",
+        "members": [
+          "UA-14",
+          "UA-09"
+        ],
+        "description": "Исторический регион · Донецкая и Луганская области"
+      },
+      {
+        "key": "ZAPORIZHZHIA",
+        "name": "Zaporizhzhia",
+        "members": [
+          "UA-23",
+          "UA-12",
+          "UA-35"
+        ],
+        "description": "Исторический регион · Запорожская, Днепропетровская и Кировоградская области"
+      },
+      {
+        "key": "CHORNOMORYA",
+        "name": "Chornomorya",
+        "members": [
+          "UA-51",
+          "UA-48",
+          "UA-65"
+        ],
+        "description": "Исторический регион · Одесская, Николаевская и Херсонская области"
+      },
+      {
+        "key": "CRIMEA",
+        "name": "Crimea",
+        "members": [
+          "UA-43",
+          "UA-40"
+        ],
+        "description": "Исторический регион · Автономная Республика Крым и Севастополь"
+      }
+    ]
   }
 ]
