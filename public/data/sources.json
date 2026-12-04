@@ -130,14 +130,15 @@
     {
       "iso": "DEU",
       "country": "Германия",
-      "source": "Federal Agency for Cartography and Geodesy",
-      "url": "gdz.bkg.bund.de/index.php/default/digitale-geodaten/verwaltungsgebiete/nuts-gebiete-1-250-000-stand-31-12-nuts250-31-12.html",
-      "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/DEU/ADM1/geoBoundaries-DEU-ADM1.geojson",
-      "license": "Data license Germany - Attribution - Version 2.0",
-      "licenseUrl": "www.govdata.de/dl-de/by-2-0",
-      "year": "2021",
-      "level": "ADM1",
-      "units": 16
+      "source": "geoBoundaries Germany ADM1 (BKG NUTS250) Länder; Baden-Württemberg split along municipalities (Eurostat GISCO LAU 2024) by the historical Baden–Württemberg border, Bavaria and North Rhine-Westphalia along Eurostat GISCO NUTS 2024 Regierungsbezirke",
+      "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+      "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+      "license": "Länder outlines: Data license Germany – Attribution – Version 2.0; interior: Eurostat GISCO reuse conditions",
+      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+      "year": "2021 / 2024",
+      "level": "GROUPED",
+      "units": 20,
+      "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, and North Rhine-Westphalia into Rhineland and Westphalia, both along Regierungsbezirke. The other 13 Länder keep their outlines."
     },
     {
       "iso": "DNK",
@@ -798,7 +799,32 @@
           "County of Nice",
           "Corsica"
         ],
-        "note": "User-selected historical regions built from whole départements (28 after merging Frankia, Anjou, Occitania and Rhône-Alps). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
+        "note": "User-selected historical regions built from whole départements (27 after merging Frankia, Anjou, Occitania and Rhône-Alps and adding Bourbonnais to Auvergne). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
+      },
+      "DEU": {
+        "regions": [
+          "Baden",
+          "Württemberg",
+          "Franconia",
+          "Bavaria",
+          "Swabia",
+          "Rhineland",
+          "Westphalia",
+          "Berlin",
+          "Brandenburg",
+          "Bremen",
+          "Hamburg",
+          "Hessen",
+          "Mecklenburg-Vorpommern",
+          "Niedersachsen",
+          "Rheinland-Pfalz",
+          "Saarland",
+          "Sachsen",
+          "Sachsen-Anhalt",
+          "Schleswig-Holstein",
+          "Thüringen"
+        ],
+        "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, and North Rhine-Westphalia into Rhineland and Westphalia, both along Regierungsbezirke. The other 13 Länder keep their outlines."
       }
     }
   },

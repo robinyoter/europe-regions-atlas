@@ -6,6 +6,8 @@
 
 Обновление 4 декабря 2026: 13 регионов Франции заменены 27 историческими регионами из целых департаментов. Всего на карте 456 регионов и 46 стран.
 
+Обновление 4 декабря 2026: в Германии Баден-Вюртемберг разделён на Baden и Württemberg, Бавария — на Franconia, Bavaria и Swabia, Северный Рейн-Вестфалия — на Rhineland и Westphalia. Всего на карте 460 регионов и 46 стран.
+
 | Страна | Деление |
 | --- | --- |
 | Румыния | Sătmar și Maramureș, Bucovina, Moldova, Crișana, Transilvania, Banat, Oltenia, Muntenia, Dobrogea |
@@ -18,6 +20,7 @@
 | Португалия | Norte, Centro, Lisboa, Alentejo, Algarve, Açores, Madeira |
 | Хорватия | Istria, Kvarner, Dalmatia, Slavonia, Continental Croatia |
 | Франция | Flanders, Artois, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
+| Германия | Baden, Württemberg, Franconia, Bavaria, Swabia, Rhineland, Westphalia; остальные 13 земель без изменений |
 | Украина | Galicia, Volhynia, Podolia, Bukovina, Zakarpattia, Siveria, Sloboda Ukraine, Dnieper Ukraine, Kyiv, Donbas, Zaporizhzhia, Chornomorya, Crimea |
 
 Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения границы и записи населения остальных 42 стран проверены по SHA-256 и сохранены.
@@ -165,3 +168,21 @@ Strandzha и побережье объединены, поскольку оба 
 - Frankia — Орлеане, Турень и Берри, ядро королевского домена Капетингов. Rhône-Alps — Лионне, Бресс, Дофине и Виваре. Auvergne включает Бурбонне (Алье).
 - Приморские Альпы к западу от Вара исторически были частью Прованса; департамент целиком показан как County of Nice.
 - Йонна и Ньевр включены в Burgundy, Арьеж (графство Фуа) — в Occitania, Верхняя Луара (Веле) — в Auvergne.
+
+## Германия
+
+Деление выбрано пользователем. 13 земель сохраняют прежние контуры и названия. Внешние границы трёх разделённых земель сохранены из прежнего слоя (BKG через geoBoundaries), внутренние проведены отдельно для каждой земли.
+
+| Земля | Регион | Состав |
+| --- | --- | --- |
+| Baden-Württemberg | Baden | 439 общин к западу от старой границы Бадена и Вюртемберга |
+| Baden-Württemberg | Württemberg | 664 общины Вюртемберга и прусского Гогенцоллерна |
+| Bayern | Franconia | округа Верхняя, Средняя и Нижняя Франкония |
+| Bayern | Bavaria | округа Верхняя Бавария, Нижняя Бавария и Верхний Пфальц |
+| Bayern | Swabia | округ Швабия |
+| Nordrhein-Westfalen | Rhineland | округа Дюссельдорф и Кёльн |
+| Nordrhein-Westfalen | Westphalia | округа Мюнстер, Детмольд и Арнсберг (Вестфалия и Липпе) |
+
+- Бавария и Северный Рейн-Вестфалия разделены по административным округам (Regierungsbezirke, NUTS 2 Eurostat GISCO 2024). Граница Rhineland и Westphalia совпадает с границей ландшафтных союзов LVR и LWL.
+- Граница Бадена и Вюртемберга — историческая, до 1945 года. Её взяли с карты, присланной пользователем: карта привязана к контуру земли (полиномиальная привязка второго порядка), и каждая из 1103 общин Eurostat GISCO LAU 2024 отнесена к той стороне, цвет которой преобладает под ней. Гогенцоллерн и бывший гессенский эксклав Бад-Вимпфен отнесены к Württemberg. Общины, которые разрезала старая граница, целиком относятся к одной стороне; для трёх спорных случаев решение принято по истории: Тутлинген — Württemberg, Имменштад и Кюрнбах — Baden. Список общин каждого региона хранится в `data/region-layouts/layouts.json`.
+- Площади: Baden — 14 994 км² (исторически около 15 070), Württemberg с Гогенцоллерном — 20 649 км² (около 20 650).

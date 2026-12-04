@@ -1151,23 +1151,43 @@
       "format": "png",
       "sha256": "96abd9f2f874464379e5782116308f612d924f55498ac6c3dffd22ddde1f120e"
     },
-    "DE-BB": {
-      "name": "Brandenburg",
-      "file": "flags/de/DE-BB.svg",
-      "variant": "Landesflagge",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Brandenburg.svg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Flag_of_Brandenburg.svg",
+    "DEU-BADEN": {
+      "name": "Baden",
+      "file": "flags/de/DEU-BADEN.png",
+      "variant": "Исторический флаг Бадена",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flagge_Gro%C3%9Fherzogtum_Baden_(1891%E2%80%931918).svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Flagge_Gro%C3%9Fherzogtum_Baden_%281891%E2%80%931918%29.svg/960px-Flagge_Gro%C3%9Fherzogtum_Baden_%281891%E2%80%931918%29.svg.png",
       "sourceName": "Wikimedia Commons",
-      "author": "",
+      "author": "David Liuzzo",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flagge_Gro%C3%9Fherzogtum_Baden_(1891%E2%80%931918).svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2022-06-19T01:42:30Z",
+      "width": 960,
+      "height": 576,
+      "format": "png",
+      "sha256": "1c02f593e057715775a399bd6aaf154c96f602701dd7199842d6d6dfaaa14492",
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Государственный флаг Великого герцогства и Республики Баден (1891–1935, 1947–1952): жёлтый, красный и жёлтый — цвета баденского герба."
+    },
+    "DEU-BAVARIA": {
+      "name": "Bavaria",
+      "file": "flags/de/DE-BY.svg",
+      "variant": "Landesflagge · Rautenflagge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bavaria_(lozengy).svg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Flag_of_Bavaria_%28lozengy%29.svg",
+      "sourceName": "Wikimedia Commons",
+      "author": "diese Datei: Jwnabd",
       "license": "Public domain",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
       "retrieved": "2026-10-03",
-      "sourceUpdated": "2020-05-21T17:46:52Z",
+      "sourceUpdated": "2025-01-08T13:45:52Z",
       "width": 1000,
       "height": 600,
-      "sha256": "dd501f7c4da103d33b870ba9aa103b5980e02c027375e6818d636cd01d439e42"
+      "sha256": "0a4bd5a05168071354076e8d2bcc283c83788e89f34cc5eaba06c17ead7eb6fb",
+      "referenceUrl": "https://www.bayern.landtag.de/parlament/landtag-von-a-z/",
+      "processing": "Ромбовый флаг Баварии (Rautenflagge) оставлен для Старой Баварии — исторического ядра земли с Верхней и Нижней Баварией и Верхним Пфальцем."
     },
-    "DE-BE": {
+    "DEU-BERLIN": {
       "name": "Berlin",
       "file": "flags/de/DE-BE.svg",
       "variant": "Landesflagge",
@@ -1183,40 +1203,23 @@
       "height": 600,
       "sha256": "0cf7dd2374d74ed5475eebc18b857eec9c4634b8e8d52438446af30f8c8f597a"
     },
-    "DE-BW": {
-      "name": "Baden-Württemberg",
-      "file": "flags/de/DE-BW.svg",
+    "DEU-BRANDENBURG": {
+      "name": "Brandenburg",
+      "file": "flags/de/DE-BB.svg",
       "variant": "Landesflagge",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Baden-W%C3%BCrttemberg.svg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Flag_of_Baden-W%C3%BCrttemberg.svg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Brandenburg.svg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Flag_of_Brandenburg.svg",
       "sourceName": "Wikimedia Commons",
-      "author": "Verfassungsausschuss des Landes Baden-Württemberg (Landesregierung)",
+      "author": "",
       "license": "Public domain",
       "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
       "retrieved": "2026-10-03",
-      "sourceUpdated": "2023-06-27T15:40:39Z",
-      "width": 500,
-      "height": 300,
-      "sha256": "285e6119d130953eb3ca469cdb30bd50ed03296745e7b86c48b2bb07506ffe99"
-    },
-    "DE-BY": {
-      "name": "Bayern",
-      "file": "flags/de/DE-BY.svg",
-      "variant": "Landesflagge · Rautenflagge",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bavaria_(lozengy).svg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Flag_of_Bavaria_%28lozengy%29.svg",
-      "sourceName": "Wikimedia Commons",
-      "author": "diese Datei: Jwnabd",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
-      "retrieved": "2026-10-03",
-      "sourceUpdated": "2025-01-08T13:45:52Z",
+      "sourceUpdated": "2020-05-21T17:46:52Z",
       "width": 1000,
       "height": 600,
-      "sha256": "0a4bd5a05168071354076e8d2bcc283c83788e89f34cc5eaba06c17ead7eb6fb",
-      "referenceUrl": "https://www.bayern.landtag.de/parlament/landtag-von-a-z/"
+      "sha256": "dd501f7c4da103d33b870ba9aa103b5980e02c027375e6818d636cd01d439e42"
     },
-    "DE-HB": {
+    "DEU-BREMEN": {
       "name": "Bremen",
       "file": "flags/de/DE-HB.svg",
       "variant": "Landesflagge",
@@ -1232,23 +1235,25 @@
       "height": 400,
       "sha256": "3f79bf36d4034fc1591590d5cf7c5b69db53ea3a0c5c4192061fa5df443e3faa"
     },
-    "DE-HE": {
-      "name": "Hessen",
-      "file": "flags/de/DE-HE.svg",
-      "variant": "Landesflagge",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hesse.svg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Flag_of_Hesse.svg",
+    "DEU-FRANCONIA": {
+      "name": "Franconia",
+      "file": "flags/de/DEU-FRANCONIA.png",
+      "variant": "Флаг Франконии",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flagge_Franken.svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flagge_Franken.svg/960px-Flagge_Franken.svg.png",
       "sourceName": "Wikimedia Commons",
-      "author": "",
+      "author": "Thomas Reinel",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
-      "retrieved": "2026-10-03",
-      "sourceUpdated": "2007-07-29T11:43:11Z",
-      "width": 1000,
-      "height": 600,
-      "sha256": "5d0277e5f0fa18a034a32e761232fb1575d4ca41e29afb6503f963da6001718d"
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flagge_Franken.svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2015-12-21T08:57:14Z",
+      "width": 960,
+      "height": 576,
+      "format": "png",
+      "sha256": "7fc5793a17b72c59f9b871e0b10f68ce1249f923c51b466590feb7860d485d1a",
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Красно-белое полотнище с франконскими зубцами (Fränkischer Rechen) — традиционный флаг трёх франконских округов."
     },
-    "DE-HH": {
+    "DEU-HAMBURG": {
       "name": "Hamburg",
       "file": "flags/de/DE-HH.svg",
       "variant": "Landesflagge",
@@ -1264,7 +1269,23 @@
       "height": 400,
       "sha256": "29a40ede50107d12758fb0524768bb6790b7cb48c739444160323d2b3e4c45cf"
     },
-    "DE-MV": {
+    "DEU-HESSEN": {
+      "name": "Hessen",
+      "file": "flags/de/DE-HE.svg",
+      "variant": "Landesflagge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Hesse.svg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Flag_of_Hesse.svg",
+      "sourceName": "Wikimedia Commons",
+      "author": "",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
+      "retrieved": "2026-10-03",
+      "sourceUpdated": "2007-07-29T11:43:11Z",
+      "width": 1000,
+      "height": 600,
+      "sha256": "5d0277e5f0fa18a034a32e761232fb1575d4ca41e29afb6503f963da6001718d"
+    },
+    "DEU-MECKLENBURG-VORPOMMERN": {
       "name": "Mecklenburg-Vorpommern",
       "file": "flags/de/DE-MV.svg",
       "variant": "Landesflagge",
@@ -1280,7 +1301,7 @@
       "height": 600,
       "sha256": "2197a9d685d4130340acce608778b43206122ad7b7320fa37ce87e68ab1a7bcf"
     },
-    "DE-NI": {
+    "DEU-NIEDERSACHSEN": {
       "name": "Niedersachsen",
       "file": "flags/de/DE-NI.svg",
       "variant": "Landesflagge",
@@ -1297,23 +1318,7 @@
       "sha256": "db48294358c4df0b4d1bc046f18f1f20b5e14fe1f7a65630c0437ef3349fe7cf",
       "referenceUrl": "https://www.niedersachsen.de/startseite/land_leute/das_land/wappen_flagge/wappen-und-flagge-19957.html"
     },
-    "DE-NW": {
-      "name": "Nordrhein-Westfalen",
-      "file": "flags/de/DE-NW.svg",
-      "variant": "Landesflagge",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_North_Rhine-Westphalia.svg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Flag_of_North_Rhine-Westphalia.svg",
-      "sourceName": "Wikimedia Commons",
-      "author": "Bundesland Nordrhein-Westfalen",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
-      "retrieved": "2026-10-03",
-      "sourceUpdated": "2012-12-12T00:13:49Z",
-      "width": 800,
-      "height": 480,
-      "sha256": "ab58f434eaafe305cf6345ec0c94505139d48ac80c7df7d48fabdf2464f4d8fb"
-    },
-    "DE-RP": {
+    "DEU-RHEINLAND-PFALZ": {
       "name": "Rheinland-Pfalz",
       "file": "flags/de/DE-RP.svg",
       "variant": "Landesflagge",
@@ -1329,24 +1334,25 @@
       "height": 600,
       "sha256": "887f88b79733b768381609b6bbe1ee468dc131dc6e241b8a4a993d27d19bbd71"
     },
-    "DE-SH": {
-      "name": "Schleswig-Holstein",
-      "file": "flags/de/DE-SH.svg",
-      "variant": "Landesflagge",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Schleswig-Holstein.svg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Flag_of_Schleswig-Holstein.svg",
+    "DEU-RHINELAND": {
+      "name": "Rhineland",
+      "file": "flags/de/DEU-RHINELAND.png",
+      "variant": "Исторический флаг Рейнской провинции",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flagge_Herzogtum_Sachsen-Coburg-Gotha_(1826-1911).svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Flagge_Herzogtum_Sachsen-Coburg-Gotha_%281826-1911%29.svg/960px-Flagge_Herzogtum_Sachsen-Coburg-Gotha_%281826-1911%29.svg.png",
       "sourceName": "Wikimedia Commons",
-      "author": "",
+      "author": "David Liuzzo",
       "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
-      "retrieved": "2026-10-03",
-      "sourceUpdated": "2006-09-14T23:17:02Z",
-      "width": 1000,
-      "height": 600,
-      "sha256": "d8c08c2d8655228e6d637eeb3eb1ff3bdb25825f37092521f68674bbc1f430a2",
-      "referenceUrl": "https://www.schleswig-holstein.de/DE/landesregierung/themen/kultur/landeskunde/landeskunde-flagge"
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flagge_Herzogtum_Sachsen-Coburg-Gotha_(1826-1911).svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2006-06-09T14:01:09Z",
+      "width": 960,
+      "height": 640,
+      "format": "png",
+      "sha256": "bbe31425b40a57070f7d36d77fdd3b71fff80a8f1147ab7eab7ec3a2b02edc21",
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Зелёно-белый флаг прусской Рейнской провинции, к которой относились нынешние округа Дюссельдорф и Кёльн."
     },
-    "DE-SL": {
+    "DEU-SAARLAND": {
       "name": "Saarland",
       "file": "flags/de/DE-SL.svg",
       "variant": "Landesflagge",
@@ -1362,7 +1368,7 @@
       "height": 307,
       "sha256": "777039f49262d28b21d1a40fe3da29a3551195bb93181579078f06533265c474"
     },
-    "DE-SN": {
+    "DEU-SACHSEN": {
       "name": "Sachsen",
       "file": "flags/de/DE-SN.svg",
       "variant": "Landesflagge",
@@ -1378,7 +1384,7 @@
       "height": 300,
       "sha256": "a6c21d44d651be58f12af4b5ceef799a171642bd0ef57db0f2cd5a6dcd13dab5"
     },
-    "DE-ST": {
+    "DEU-SACHSEN-ANHALT": {
       "name": "Sachsen-Anhalt",
       "file": "flags/de/DE-ST.svg",
       "variant": "Landesflagge",
@@ -1395,7 +1401,42 @@
       "sha256": "0c39e2a986039687397b0f6f30c1ce08df1400748600e543fffb1824228c8ee7",
       "referenceUrl": "https://mi.sachsen-anhalt.de/themen/wappen-flagge-symbol-siegel-und-landeslogo"
     },
-    "DE-TH": {
+    "DEU-SCHLESWIG-HOLSTEIN": {
+      "name": "Schleswig-Holstein",
+      "file": "flags/de/DE-SH.svg",
+      "variant": "Landesflagge",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Schleswig-Holstein.svg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Flag_of_Schleswig-Holstein.svg",
+      "sourceName": "Wikimedia Commons",
+      "author": "",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
+      "retrieved": "2026-10-03",
+      "sourceUpdated": "2006-09-14T23:17:02Z",
+      "width": 1000,
+      "height": 600,
+      "sha256": "d8c08c2d8655228e6d637eeb3eb1ff3bdb25825f37092521f68674bbc1f430a2",
+      "referenceUrl": "https://www.schleswig-holstein.de/DE/landesregierung/themen/kultur/landeskunde/landeskunde-flagge"
+    },
+    "DEU-SWABIA": {
+      "name": "Swabia",
+      "file": "flags/de/DEU-SWABIA.png",
+      "variant": "Флаг округа Швабия",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flagge_Schwaben_Bayern.svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flagge_Schwaben_Bayern.svg/960px-Flagge_Schwaben_Bayern.svg.png",
+      "sourceName": "Wikimedia Commons",
+      "author": "Zebra848",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flagge_Schwaben_Bayern.svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2022-10-26T10:18:06Z",
+      "width": 960,
+      "height": 597,
+      "format": "png",
+      "sha256": "544b8a53e57a850b06a1eaf342bee5d4d41b06c4082cfc2e66b0737399852c7e",
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Красно-жёлтое полотнище с гербом округа: двуглавый орёл Священной Римской империи (имперские города Швабии) и полосы маркграфства Бургау."
+    },
+    "DEU-THURINGEN": {
       "name": "Thüringen",
       "file": "flags/de/DE-TH.svg",
       "variant": "Landesflagge",
@@ -1410,6 +1451,42 @@
       "width": 500,
       "height": 250,
       "sha256": "7c009199cf503eb3460bb06dd5da55c38bc9a2af05709903415d97fefb08df4c"
+    },
+    "DEU-WESTPHALIA": {
+      "name": "Westphalia",
+      "file": "flags/de/DEU-WESTPHALIA.png",
+      "variant": "Флаг Вестфалии-Липпе",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flagge_des_Landschaftsverbandes_Westfalen-Lippe.svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Flagge_des_Landschaftsverbandes_Westfalen-Lippe.svg/960px-Flagge_des_Landschaftsverbandes_Westfalen-Lippe.svg.png",
+      "sourceName": "Wikimedia Commons",
+      "author": "Landschaftsverband Westfalen-Lippe",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flagge_des_Landschaftsverbandes_Westfalen-Lippe.svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2011-02-25T09:13:33Z",
+      "width": 954,
+      "height": 635,
+      "format": "png",
+      "sha256": "74b4f05a6be118246aef18ed4d36d2fe0953c1850c2521b3e6a1fb55a0b3b4bd",
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, по краям обрезано по 3 пикселя с тонкой чёрной рамкой, рисунок без изменений. Флаг Ландшафтного союза Вестфалия-Липпе: бело-красное полотнище с вестфальским конём."
+    },
+    "DEU-WURTTEMBERG": {
+      "name": "Württemberg",
+      "file": "flags/de/DEU-WURTTEMBERG.png",
+      "variant": "Исторический флаг Вюртемберга",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flagge_K%C3%B6nigreich_W%C3%BCrttemberg.svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Flagge_K%C3%B6nigreich_W%C3%BCrttemberg.svg/960px-Flagge_K%C3%B6nigreich_W%C3%BCrttemberg.svg.png",
+      "sourceName": "Wikimedia Commons",
+      "author": "David Liuzzo",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flagge_K%C3%B6nigreich_W%C3%BCrttemberg.svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2026-10-18T20:48:00Z",
+      "width": 960,
+      "height": 640,
+      "format": "png",
+      "sha256": "b2a35579548c500500d4f22bd27ca66a16565278a69ce6b84886c8c33ad9d5e3",
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Флаг Королевства и Народного государства Вюртемберг (1816–1935), чёрный и красный. Гогенцоллерн входит в регион без отдельного флага."
     },
     "DK-81": {
       "name": "Nordjylland",

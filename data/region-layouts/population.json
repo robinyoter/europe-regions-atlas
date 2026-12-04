@@ -1310,6 +1310,272 @@
         "FRM02"
       ],
       "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
+    },
+    "DEU-BADEN": {
+      "value": 4786176,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE118",
+        "DE119",
+        "DE11B",
+        "DE121",
+        "DE122",
+        "DE123",
+        "DE124",
+        "DE125",
+        "DE126",
+        "DE127",
+        "DE128",
+        "DE129",
+        "DE12B",
+        "DE12C",
+        "DE131",
+        "DE132",
+        "DE133",
+        "DE134",
+        "DE135",
+        "DE136",
+        "DE137",
+        "DE138",
+        "DE139",
+        "DE13A",
+        "DE147",
+        "DE149"
+      ],
+      "definition": "Население на 1 января 2025 года; районы (NUTS 3) по историческим границам.",
+      "coverage": "approximate",
+      "note": "Оценка: население районов (NUTS 3) на 1 января 2025 года по Eurostat; 13 районов, которые пересекает старая граница Бадена и Вюртемберга, разделены пропорционально населению общин (Eurostat GISCO LAU 2024). Сумма двух регионов равна населению Баден-Вюртемберга."
+    },
+    "DEU-WURTTEMBERG": {
+      "value": 6459722,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE111",
+        "DE112",
+        "DE113",
+        "DE114",
+        "DE115",
+        "DE116",
+        "DE117",
+        "DE118",
+        "DE119",
+        "DE11A",
+        "DE11B",
+        "DE11C",
+        "DE11D",
+        "DE123",
+        "DE124",
+        "DE12A",
+        "DE12B",
+        "DE12C",
+        "DE135",
+        "DE136",
+        "DE137",
+        "DE138",
+        "DE141",
+        "DE142",
+        "DE143",
+        "DE144",
+        "DE145",
+        "DE146",
+        "DE147",
+        "DE148",
+        "DE149"
+      ],
+      "definition": "Население на 1 января 2025 года; районы (NUTS 3) по историческим границам.",
+      "coverage": "approximate",
+      "note": "Оценка: население районов (NUTS 3) на 1 января 2025 года по Eurostat; 13 районов, которые пересекает старая граница Бадена и Вюртемберга, разделены пропорционально населению общин (Eurostat GISCO LAU 2024). Сумма двух регионов равна населению Баден-Вюртемберга."
+    },
+    "DEU-FRANCONIA": {
+      "value": 4170484,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE24",
+        "DE25",
+        "DE26"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма округов (NUTS 2), входящих в регион."
+    },
+    "DEU-BAVARIA": {
+      "value": 7145131,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE21",
+        "DE22",
+        "DE23"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма округов (NUTS 2), входящих в регион."
+    },
+    "DEU-SWABIA": {
+      "value": 1933313,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE27"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма округов (NUTS 2), входящих в регион."
+    },
+    "DEU-RHINELAND": {
+      "value": 9730661,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DEA1",
+        "DEA2"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма округов (NUTS 2), входящих в регион."
+    },
+    "DEU-WESTPHALIA": {
+      "value": 8303793,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DEA3",
+        "DEA4",
+        "DEA5"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма округов (NUTS 2), входящих в регион."
+    },
+    "DEU-BERLIN": {
+      "value": 3685265,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE3"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-BRANDENBURG": {
+      "value": 2556747,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE4"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-BREMEN": {
+      "value": 704881,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE5"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-HAMBURG": {
+      "value": 1862565,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE6"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-HESSEN": {
+      "value": 6280793,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE7"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-MECKLENBURG-VORPOMMERN": {
+      "value": 1573597,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE8"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-NIEDERSACHSEN": {
+      "value": 8004489,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE9"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-RHEINLAND-PFALZ": {
+      "value": 4129569,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DEB"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-SAARLAND": {
+      "value": 1012141,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DEC"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-SACHSEN": {
+      "value": 4042422,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DED"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-SACHSEN-ANHALT": {
+      "value": 2135597,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DEE"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-SCHLESWIG-HOLSTEIN": {
+      "value": 2959517,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DEF"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "DEU-THURINGEN": {
+      "value": 2100277,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DEG"
+      ],
+      "definition": "Население на 1 января 2025 года (NUTS 1)."
     }
   },
   "sources": {
