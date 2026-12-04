@@ -90,7 +90,7 @@
         "author": "Babylonien86",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "sha256": "6d769aced024f3bc1bb262a87099e074e2dffb98255d3137495db243cd64ce30"
+        "sha256": "df3998287ec1e96e342bfb0d48c6b2304eb1355e2035dac13d80942980316a4d"
       },
       {
         "file": "data/flags/coat-sources/ro/ROU-HIST-SATMAR-MARAMURES.png",
@@ -294,6 +294,153 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "sha256": "43ab93004cd3597f46a2a089486a74d5394e84886fefe462d47608fe2d01023f"
+      }
+    ]
+  },
+  "HUN-HU12": {
+    "output": "flags/hu/HUN-HU12.png",
+    "background": "#2f7d3a",
+    "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Пешт-Пилиш-Шольт-Кишкун (до 1950 года). Комитат с центром в Будапеште охватывал почти всю территорию современного медье Пешт, а также Кишкуншаг. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/hu/HUN-HU12.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Pest-Pilis-Solt-Kiskun_(history).svg",
+        "author": "Madboy74",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Pest-Pilis-Solt-Kiskun_(history).svg",
+        "sha256": "c3d7bdf01530f534f8e136b69fd719c511385b93e5bcf07970480bdbb0fc0321"
+      }
+    ]
+  },
+  "HUN-HU21": {
+    "output": "flags/hu/HUN-HU21.png",
+    "background": "#b51c2b",
+    "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Фейер (до 1950 года). Комитат с центром в Секешфехерваре, коронационном городе венгерских королей и центре региона; регион также включает земли комитатов Комаром, Эстергом и Веспрем. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/hu/HUN-HU21.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Fej%C3%A9r_(history).svg",
+        "author": "Madboy74",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Fej%C3%A9r_(history).svg",
+        "sha256": "e4a7b79c9bcb18074d9a3797d25158fd91e7e7ac71462f36d6d4dffe8ce90849"
+      }
+    ]
+  },
+  "HUN-HU22": {
+    "output": "flags/hu/HUN-HU22.png",
+    "background": "#17559c",
+    "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Дьёр (до 1950 года). Комитат с центром в Дьёре, центре региона; регион также включает земли комитатов Мошон, Шопрон, Ваш и Зала. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/hu/HUN-HU22.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Gy%C5%91r_(history).svg",
+        "author": "Madboy74",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Gy%C5%91r_(history).svg",
+        "sha256": "3f625587652e42483b2548d4738e1d9794b66b2689e2e5c5a8a057e2cde20589"
+      }
+    ]
+  },
+  "HUN-HU23": {
+    "output": "flags/hu/HUN-HU23.png",
+    "background": "#d4a017",
+    "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Баранья (до 1950 года). Комитат с центром в Пече, центре региона; регион также включает земли комитатов Шомодь и Тольна. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/hu/HUN-HU23.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Baranya_(history).svg",
+        "author": "Madboy74",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Baranya_(history).svg",
+        "sha256": "05e5b0adc835dba81769bfaf0d7beaf0f433fa9838231faea911bdb44dc8b93f"
+      }
+    ]
+  },
+  "HUN-HU31": {
+    "output": "flags/hu/HUN-HU31.png",
+    "background": "#b51c2b",
+    "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Боршод (до 1950 года). Комитат с центром в Мишкольце, центре региона; регион также включает земли комитатов Абауй-Торна, Земплен, Хевеш и Ноград. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/hu/HUN-HU31.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Borsod_(history).svg",
+        "author": "Madboy74",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Borsod_(history).svg",
+        "sha256": "fa9a65c538dc7446005ef46ea39a526cfded24f0d28de49584ac67eb92807ac6"
+      }
+    ]
+  },
+  "HUN-HU32": {
+    "output": "flags/hu/HUN-HU32.png",
+    "background": "#183a6b",
+    "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Хайду (до 1950 года). Комитат с центром в Дебрецене, центре региона; регион также включает земли комитатов Сабольч, Сатмар, Бихар и Яс-Надькун-Сольнок. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/hu/HUN-HU32.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Hajd%C3%BA_(history).svg",
+        "author": "Madboy74",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Hajd%C3%BA_(history).svg",
+        "sha256": "bfa51e108b0e9e8c71bcba72119a9141bd29f97cbd09de42096b1c356e012a95"
+      }
+    ]
+  },
+  "HUN-HU33": {
+    "output": "flags/hu/HUN-HU33.png",
+    "background": "#f4f1e8",
+    "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Чонград (до 1950 года). Комитат, на территории которого находится Сегед, центр региона; регион также включает земли комитатов Бач-Бодрог, Пешт-Пилиш-Шольт-Кишкун (Кишкуншаг), Бекеш и Чанад. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/hu/HUN-HU33.png",
+        "box": [
+          310,
+          60,
+          580,
+          680
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Csongr%C3%A1d_(history).svg",
+        "author": "Madboy74",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Csongr%C3%A1d_(history).svg",
+        "sha256": "f5579a8a821fe38c70140652fd6c1e8033de705c9b73b486cc3f8803e02f15ad"
       }
     ]
   }

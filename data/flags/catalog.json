@@ -1,6 +1,6 @@
 {
-  "updated": "2026-10-03",
-  "description": "Флаги регионов Германии, Украины, Франции, Италии, Испании и Польши. Франция: региональные геральдические флаги и флаги с логотипом; Grand Est — изображение, выбранное пользователем; для Иль-де-Франс, Центра — Долины Луары и Земель Луары используются традиционные варианты. Германия — обычные Landesflaggen, Бавария — ромбы. Украина — 24 области, АР Крым, Киев и Севастополь; Николаевская область — флаг 2026 года. Добавлены национальные флаги Эстонии, Латвии, Литвы и Люксембурга; региональные флаги Нидерландов, Бельгии, Австрии, Норвегии, Швеции и Финляндии. Для Кюменлааксо, Южной Карелии и Северной Остроботнии временно используется флаг Финляндии; замена отмечена в карточке. Добавлены флаги шести областей Беларуси и города Минска, а также всех 83 регионов России, имеющихся в географическом наборе карты. Добавлены флаги 51 региона Великобритании, полотнища с логотипами пяти регионов Дании, национальные флаги Черногории и Мальты. Для отдельных английских графств используются исторические или неофициальные знамёна. Северная Ирландия — исторический Ulster Banner; Бристоль — временно флаг Англии. Добавлены флаги исторических земель Чехии, четырёх провинций Ирландии, исторических регионов Румынии, 26 кантонов Швейцарии и объединённой Исландии. Для пяти румынских регионов по выбору пользователя созданы неофициальные геральдические полотнища. Добавлены флаги Боснии и Герцеговины, Косово, Словении, Северной Македонии и регионов Сербии. Добавлены национальные флаги объединённых стран, Кипра и частей Молдовы, флаг Будапешта, региональные и исторические флаги Португалии и Хорватии и согласованные геральдические композиции Болгарии. Для регионов без выбранного флага применены пастельные цвета. Добавлены восемь флагов краёв Словакии и четырнадцать заливок Греции: исторические региональные и местные знамёна с явной условной привязкой к современным границам; Афон — традиционное церковное знамя.",
+  "updated": "2026-12-04",
+  "description": "Флаги регионов Германии, Украины, Франции, Италии, Испании и Польши. Франция: региональные геральдические флаги и флаги с логотипом; Grand Est — изображение, выбранное пользователем; для Иль-де-Франс, Центра — Долины Луары и Земель Луары используются традиционные варианты. Германия — обычные Landesflaggen, Бавария — ромбы. Украина — 24 области, АР Крым, Киев и Севастополь; Николаевская область — флаг 2026 года. Добавлены национальные флаги Эстонии, Латвии, Литвы и Люксембурга; региональные флаги Нидерландов, Бельгии, Австрии, Норвегии, Швеции и Финляндии. Для Кюменлааксо, Южной Карелии и Северной Остроботнии временно используется флаг Финляндии; замена отмечена в карточке. Добавлены флаги шести областей Беларуси и города Минска, а также всех 83 регионов России, имеющихся в географическом наборе карты. Добавлены флаги 51 региона Великобритании, полотнища с логотипами пяти регионов Дании, национальные флаги Черногории и Мальты. Для отдельных английских графств используются исторические или неофициальные знамёна. Северная Ирландия — исторический Ulster Banner; Бристоль — временно флаг Англии. Добавлены флаги исторических земель Чехии, четырёх провинций Ирландии, исторических регионов Румынии, 26 кантонов Швейцарии и объединённой Исландии. Для пяти румынских регионов по выбору пользователя созданы неофициальные геральдические полотнища. Добавлены флаги Боснии и Герцеговины, Косово, Словении, Северной Македонии и регионов Сербии. Добавлены национальные флаги объединённых стран, Кипра и частей Молдовы, флаг Будапешта, региональные и исторические флаги Португалии и Хорватии и согласованные геральдические композиции Болгарии. Для регионов без выбранного флага применены пастельные цвета. Добавлены восемь флагов краёв Словакии и четырнадцать заливок Греции: исторические региональные и местные знамёна с явной условной привязкой к современным границам; Афон — традиционное церковное знамя. Семь регионов Венгрии получили неофициальные геральдические полотнища на основе исторических гербов комитатов, в которых находятся центры регионов; заливки по образцу пользователя заменены.",
   "records": {
     "ALB-WHOLE": {
       "name": "Албания",
@@ -1081,7 +1081,7 @@
       "width": 900,
       "height": 600,
       "format": "svg",
-      "sha256": "414ee6b521d39f3679ffd1321bbfde1ca4288f8dac8cb951fae38667687beafc"
+      "sha256": "e5ef711e389367c65efefbc43c82c45e4ba77fab6f804d99acab858a1051aeba"
     },
     "CYP-SOUTH": {
       "name": "Республика Кипр",
@@ -1115,7 +1115,7 @@
       "width": 900,
       "height": 600,
       "format": "svg",
-      "sha256": "79db197a4342eb8bad6af1d21e051f7287c5e79930815197eabc285ec5ec1e03"
+      "sha256": "1827823371b5310c6fa4ef49034756588d6d0dda2a25e74ed1fe4bff09e60a79"
     },
     "CZE-HIST-MORAVIA": {
       "name": "Moravia",
@@ -1246,7 +1246,7 @@
       "sourceUpdated": "2007-07-29T11:43:11Z",
       "width": 1000,
       "height": 600,
-      "sha256": "a67c3ac22890373ec23a48c07113a6e8d6c7660322931a688bfb4f8ea451cf45"
+      "sha256": "5d0277e5f0fa18a034a32e761232fb1575d4ca41e29afb6503f963da6001718d"
     },
     "DE-HH": {
       "name": "Hamburg",
@@ -1262,7 +1262,7 @@
       "sourceUpdated": "2014-10-17T12:56:59Z",
       "width": 600,
       "height": 400,
-      "sha256": "737ceebd64918cd7b5afd60520d87d61de7ecc065918dbf5aa2364e51368a60a"
+      "sha256": "29a40ede50107d12758fb0524768bb6790b7cb48c739444160323d2b3e4c45cf"
     },
     "DE-MV": {
       "name": "Mecklenburg-Vorpommern",
@@ -1409,7 +1409,7 @@
       "sourceUpdated": "2009-07-01T23:03:25Z",
       "width": 500,
       "height": 250,
-      "sha256": "97508d4caedbc82f8403110630ce52da2b6c849aa42147debb3ab4903f30bd65"
+      "sha256": "7c009199cf503eb3460bb06dd5da55c38bc9a2af05709903415d97fefb08df4c"
     },
     "DK-81": {
       "name": "Nordjylland",
@@ -1477,7 +1477,7 @@
       "width": 600,
       "height": 400,
       "format": "svg",
-      "sha256": "dcf3c1bb2b7b33ff757279dc5626f252f29ad7384e6427b86cde2bc2ad1dc351"
+      "sha256": "49a69ee8b32520ba4a4766c550a1a22123382b0731ffdf7ed5372fe32de580fb"
     },
     "DK-85": {
       "name": "Sjælland",
@@ -1545,7 +1545,7 @@
       "width": 900,
       "height": 600,
       "format": "svg",
-      "sha256": "be2f50662f94b85fb4fc9635b943000d7b12ed9073b3caafa571371d995a3b8b"
+      "sha256": "f55edc56f51c27a1c44330efc3840bb43c14e5085d33b2521132be948025fc05"
     },
     "ESP-25490228B26609846683583": {
       "name": "Illes Balears",
@@ -2227,7 +2227,7 @@
       "width": 1350,
       "height": 900,
       "format": "svg",
-      "sha256": "f31546f0e886cbbe9c46a7061174e8b6e9152229a9b428f6e576c7e2e889a59b"
+      "sha256": "6622de310bedc86b852d470bed5b794c1acb79e85638c9b6560e93b26249e33c"
     },
     "FR-CVL": {
       "name": "Centre-Val de Loire",
@@ -2244,7 +2244,7 @@
       "width": 600,
       "height": 360,
       "format": "svg",
-      "sha256": "91d7d036c8635d6e9c689bfdd1265bdec5717f3a8c3b5060af396f6d193e3803"
+      "sha256": "6af4a8efcab427261a48d56ffbd4fbb5b3c9ca02ef52592d195e4ee6f3b286a6"
     },
     "FR-GES": {
       "name": "Grand Est",
@@ -2294,7 +2294,7 @@
       "width": 360,
       "height": 216,
       "format": "svg",
-      "sha256": "fd09d9f28f5b9d2e7e86022610c60d1beaae618ca22e2a757c188174db8f3198"
+      "sha256": "72a00cca495102d42cc09b0de9ffede079540704382eda0f538752b1eec1f65e"
     },
     "FR-NAQ": {
       "name": "Nouvelle-Aquitaine",
@@ -2549,7 +2549,7 @@
       "width": 500,
       "height": 300,
       "format": "svg",
-      "sha256": "68baddd587d6ae94682d6d507f60d93550664aa1b96219ed6b5e6c7b78632751"
+      "sha256": "efa58b7e584e66903eef35a722428361dd68c7a07b3a36eac7de240a7408a6e2"
     },
     "GBR-ENG-CORNWALL": {
       "name": "Cornwall",
@@ -2702,7 +2702,7 @@
       "width": 450,
       "height": 300,
       "format": "svg",
-      "sha256": "f3b0b3145e9cbc6bb5815f504a883d86ecc38cc86f96e3051b23e58c90825cf4"
+      "sha256": "67c0d63c21b7e7d1b5dd0f46127851c3eb516551ba167cefa05770cda7ef9f6a"
     },
     "GBR-ENG-GLOUCESTERSHIRE": {
       "name": "Gloucestershire",
@@ -2890,7 +2890,7 @@
       "width": 720,
       "height": 540,
       "format": "svg",
-      "sha256": "980aee25a3471f569282f3db68e5df2a01d4ce06be21faadbf8ad67833586442"
+      "sha256": "699f95fd8b7cfde10ab47ff2ed892741b136b541ff537793de1a091c00a2110d"
     },
     "GBR-ENG-MERSEYSIDE": {
       "name": "Merseyside",
@@ -3026,7 +3026,7 @@
       "width": 2000,
       "height": 1200,
       "format": "svg",
-      "sha256": "f2a1636d83485ca5097f90be8befbab2155fe7de3a89fcf000b5d32093bac558"
+      "sha256": "aaecd1a3c4b6d7c7b7d0ff409502f867a4f25c76938a88ce19fa005df729f6ee"
     },
     "GBR-ENG-SHROPSHIRE": {
       "name": "Shropshire",
@@ -3179,7 +3179,7 @@
       "width": 1526,
       "height": 1021,
       "format": "svg",
-      "sha256": "af2d45e0fcd410f4d8c086ee7815b13d8176ea87c9d7a9fac7b95d0f3dc961a6"
+      "sha256": "772e70505b32bb1ad7f771103d87a17cffa0289e6b0b6e6187f4d32e03133b0b"
     },
     "GBR-ENG-WEST-SUSSEX": {
       "name": "West Sussex",
@@ -3301,7 +3301,7 @@
       "width": 458,
       "height": 401,
       "format": "svg",
-      "sha256": "085617c3e54d2c9bb3646273529fec90513c2adecb42988fd9d4c58856cbcf11"
+      "sha256": "bc509d0de79a832fa189ae7a3b1527fe58538457aa5c003e2134497354db7e2c"
     },
     "GRC-26713481B40019078264500": {
       "name": "Agion Oros",
@@ -4100,7 +4100,7 @@
       "width": 1000,
       "height": 800,
       "format": "svg",
-      "sha256": "28d1941e74f7b9e235ad7b5ad740cbb33d6564394b8efa2cbd6a8701504b68af"
+      "sha256": "b173c6c7589a36c511a8c89b7088bdc4d1cbc2aafbab95debe227f3f175c5ad7"
     },
     "MD-GA": {
       "name": "Гагаузия",
@@ -4321,7 +4321,7 @@
       "width": 600,
       "height": 400,
       "format": "svg",
-      "sha256": "3ffab74c027a49487b2dbf3cdb672dd044075af9e44e9468228098b506b4beff"
+      "sha256": "193beeeac0a7430581f781eb14c819b2bbeaf34c4f05f11ca61327364bfc5063"
     },
     "NL-NH": {
       "name": "Noord-Holland",
@@ -5082,7 +5082,7 @@
       "width": 600,
       "height": 400,
       "format": "svg",
-      "sha256": "37b3d94bd1ee0cdbdb709816a8f8192ccf9f44803147e0324473f3be7b208068"
+      "sha256": "6078de89f8d5b025cd7da992ee00dedf41588c71909ed647cb92170ae71903ce"
     },
     "ROU-HIST-MUNTENIA": {
       "name": "Muntenia",
@@ -5099,7 +5099,7 @@
       "width": 600,
       "height": 400,
       "format": "svg",
-      "sha256": "51cf641e345eef24615a1ed7d425b725411ba8ca56ed08771a521d45734bdcfa"
+      "sha256": "2d4fe2c83de2bdaebec8b81fdd72b9c5f187a1d7683da7b0d771f350e4a38b1d"
     },
     "ROU-HIST-OLTENIA": {
       "name": "Oltenia",
@@ -5151,7 +5151,7 @@
           "author": "Babylonien86",
           "license": "CC BY-SA 3.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "sha256": "6d769aced024f3bc1bb262a87099e074e2dffb98255d3137495db243cd64ce30"
+          "sha256": "df3998287ec1e96e342bfb0d48c6b2304eb1355e2035dac13d80942980316a4d"
         },
         {
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stema_Maramure%C8%99ului.png",
@@ -5398,7 +5398,7 @@
       "width": 900,
       "height": 600,
       "format": "svg",
-      "sha256": "0722e45327ec80135037cfafa0972b326fffa1b2f4b44662e1be24d5b44aa3f7"
+      "sha256": "ce491894f464c8d233249d84a21b2a3c7964df98c8df72158eab48b2ff541c29"
     },
     "RU-CU": {
       "name": "Chuvashia",
@@ -5500,7 +5500,7 @@
       "width": 1200,
       "height": 800,
       "format": "svg",
-      "sha256": "c68779b2af9e1914129f5180eb8c16acaf458ed8ba302e54bb0fc874f4fbbb8b"
+      "sha256": "cb2a0f9c5c47e906eb96aba00f71314137e42e79d0d8a9fc93c819557efbbcc6"
     },
     "RU-KB": {
       "name": "Kabardino-Balkaria",
@@ -5670,7 +5670,7 @@
       "width": 1200,
       "height": 600,
       "format": "svg",
-      "sha256": "4181b23a31879392f5ca40ad3b3fb1ee4342ef5c93117b00b419b08e5740e1f7"
+      "sha256": "ee80b446b093d312dfc304a7c80b354f4b79ffedb82482305f5c862831d49fce"
     },
     "RU-KL": {
       "name": "Kalmykia",
@@ -6418,7 +6418,7 @@
       "width": 1200,
       "height": 800,
       "format": "svg",
-      "sha256": "0212e1f1adcb0247b529ec2c316f914024dea892c401145776cc9aa261cd662e"
+      "sha256": "2801a1e519406e279565feb55ed680ae6a87ff636083115e5d0a2b07c197244a"
     },
     "RU-UD": {
       "name": "Udmurtia",
@@ -7241,7 +7241,7 @@
       "sourceUpdated": "2009-12-09T22:34:53Z",
       "width": 1200,
       "height": 800,
-      "sha256": "f4b548d34427b3eaa1419a9ac848f39eb3a376f52ab48ca2d86411b99b2875ba"
+      "sha256": "09f1d2c4857bf4269843d1ab88dbeeb4e01566aad760e7d6131b2b3475b18e22"
     },
     "UA-09": {
       "name": "Луганська область",
@@ -7273,7 +7273,7 @@
       "sourceUpdated": "2011-09-05T20:33:17Z",
       "width": 1200,
       "height": 800,
-      "sha256": "e18a3cb650713aee6e92c34248d5481001dbfa139d5f31e85490c0900276f767",
+      "sha256": "488afe1cf9d23f652b2f074d58a77ef2caaa4e80b77b710b7c4ee39687af66ba",
       "sourceSha256": "e7a99b13f42669cdb2b3d640578281f2121c8eeeb17b5ba1bffede3ef15db5d5",
       "processing": "Removed non-rendering Adobe Illustrator foreignObject metadata; vector drawing unchanged."
     },
@@ -7344,7 +7344,7 @@
       "sourceUpdated": "2023-07-31T21:42:02Z",
       "width": 600,
       "height": 400,
-      "sha256": "41a8388d5fc8a004759d611045a15414ca94cd54f767de76086e9312da3af15b"
+      "sha256": "37ca1e340a785c345c51c6a977eff452142f9cc099b6422f89ebf814303052de"
     },
     "UA-26": {
       "name": "Івано-Франківська область",
@@ -7409,7 +7409,7 @@
       "sourceUpdated": "2025-11-27T06:22:48Z",
       "width": 532,
       "height": 354,
-      "sha256": "751b07a08d5203d2856a614e41f95ef4fe0bfc5cc5901e37574663aa80c11269"
+      "sha256": "47527b1450f6fdb080d1eee2f767d609b21739e0a841607a227987b2a9f1c60f"
     },
     "UA-40": {
       "name": "Севастополь",
@@ -7442,7 +7442,7 @@
       "sourceUpdated": "2009-09-22T11:14:42Z",
       "width": 1200,
       "height": 600,
-      "sha256": "de03418ffe90980521de63466bae65d00cd5074b02195c75ecb1e69e0497914d"
+      "sha256": "90966ffc5e3a61d65548c8a198e67879f346fec92f949530d057dc272247dbca"
     },
     "UA-46": {
       "name": "Львівська область",
@@ -7508,7 +7508,7 @@
       "sourceUpdated": "2011-09-07T18:44:19Z",
       "width": 1200,
       "height": 800,
-      "sha256": "05ce61306458bdc64404fe0efec9bfca3b7f8575bcba53955e146d1592e626f8",
+      "sha256": "9434402691384bfa2e78bcd471b5729044bc5bcb04ffb2b3b860e9918125861a",
       "referenceUrl": "https://oblrada-pl.gov.ua/page/symvolika-oblasti"
     },
     "UA-56": {
@@ -7557,7 +7557,7 @@
       "sourceUpdated": "2024-01-11T23:17:20Z",
       "width": 525,
       "height": 350,
-      "sha256": "13769424aa10146da5e3647c180e9fe02a8c976f639555e9076c239406399f0c",
+      "sha256": "6f1c2bd2a1a1e243c1f8947afa82dc45aed618830622c8e9efef298c034f36dd",
       "sourceSha256": "ea44920d7611ee3e1ed800afb9316c285fe1852943bfe77b19c9c7336015f26f",
       "processing": "Removed non-rendering Adobe Illustrator foreignObject metadata; vector drawing unchanged."
     },
@@ -7575,7 +7575,7 @@
       "sourceUpdated": "2026-09-24T01:58:47Z",
       "width": 886,
       "height": 591,
-      "sha256": "73bd28f12585bd6336d4880f762cf2bf8b868e9750fba51afc496eab8e32e87c",
+      "sha256": "b53287a77eb33353897709538c3bda6d607083c419b67649a2e0bd4cd480234e",
       "referenceUrl": "https://kharkivoda.gov.ua/pro-oblast/istoriya-symvolika-himn"
     },
     "UA-65": {
@@ -7694,44 +7694,198 @@
       "height": 914,
       "format": "png",
       "sha256": "541722635b1bfbb4380cd49ed0f3761e702b17079ce4987659317ead2d75cd1f"
-    }
-  },
-  "colors": {
+    },
     "HUN-HU12": {
       "name": "Pest",
-      "color": "#fdb8fd",
-      "note": "Цвет из предоставленной пользователем карты Венгрии; Пешт использует цвет Центральной Венгрии."
+      "file": "flags/hu/HUN-HU12.png",
+      "variant": "Неофициальный геральдический флаг · создан для карты",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Pest-Pilis-Solt-Kiskun_(history).svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Coa_Hungary_County_Pest-Pilis-Solt-Kiskun_%28history%29.svg/960px-Coa_Hungary_County_Pest-Pilis-Solt-Kiskun_%28history%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceName": "Wikimedia Commons",
+      "author": "Madboy74",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Pest-Pilis-Solt-Kiskun_(history).svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2017-05-14T22:00:33Z",
+      "width": 1200,
+      "height": 800,
+      "format": "png",
+      "sha256": "3b9e29a0b5050a8d92d73dfa63991b96b14ad6953be2303e94d89435fee2045d",
+      "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Пешт-Пилиш-Шольт-Кишкун (до 1950 года). Комитат с центром в Будапеште охватывал почти всю территорию современного медье Пешт, а также Кишкуншаг. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Pest-Pilis-Solt-Kiskun_(history).svg",
+          "author": "Madboy74",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Pest-Pilis-Solt-Kiskun_(history).svg",
+          "sha256": "c3d7bdf01530f534f8e136b69fd719c511385b93e5bcf07970480bdbb0fc0321"
+        }
+      ]
     },
     "HUN-HU21": {
       "name": "Central Transdanubia",
-      "color": "#ec9e9e",
-      "note": "Цвет из предоставленной пользователем карты Венгрии; Пешт использует цвет Центральной Венгрии."
+      "file": "flags/hu/HUN-HU21.png",
+      "variant": "Неофициальный геральдический флаг · создан для карты",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Fej%C3%A9r_(history).svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Coa_Hungary_County_Fej%C3%A9r_%28history%29.svg/960px-Coa_Hungary_County_Fej%C3%A9r_%28history%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceName": "Wikimedia Commons",
+      "author": "Madboy74",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Fej%C3%A9r_(history).svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2017-10-02T22:05:54Z",
+      "width": 1200,
+      "height": 800,
+      "format": "png",
+      "sha256": "b92fcd88b9b164603ba809e93e23406cf07c9f1fac3ed8f80578d96e64ed43ed",
+      "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Фейер (до 1950 года). Комитат с центром в Секешфехерваре, коронационном городе венгерских королей и центре региона; регион также включает земли комитатов Комаром, Эстергом и Веспрем. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Fej%C3%A9r_(history).svg",
+          "author": "Madboy74",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Fej%C3%A9r_(history).svg",
+          "sha256": "e4a7b79c9bcb18074d9a3797d25158fd91e7e7ac71462f36d6d4dffe8ce90849"
+        }
+      ]
     },
     "HUN-HU22": {
       "name": "Western Transdanubia",
-      "color": "#d5c1fa",
-      "note": "Цвет из предоставленной пользователем карты Венгрии; Пешт использует цвет Центральной Венгрии."
+      "file": "flags/hu/HUN-HU22.png",
+      "variant": "Неофициальный геральдический флаг · создан для карты",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Gy%C5%91r_(history).svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Coa_Hungary_County_Gy%C5%91r_%28history%29.svg/960px-Coa_Hungary_County_Gy%C5%91r_%28history%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceName": "Wikimedia Commons",
+      "author": "Madboy74",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Gy%C5%91r_(history).svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2026-02-22T10:58:21Z",
+      "width": 1200,
+      "height": 800,
+      "format": "png",
+      "sha256": "8bfefe89fa6bc321b1a7089e824ce1e76b22e0ce83cb1d928311f02fc45ee971",
+      "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Дьёр (до 1950 года). Комитат с центром в Дьёре, центре региона; регион также включает земли комитатов Мошон, Шопрон, Ваш и Зала. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Gy%C5%91r_(history).svg",
+          "author": "Madboy74",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Gy%C5%91r_(history).svg",
+          "sha256": "3f625587652e42483b2548d4738e1d9794b66b2689e2e5c5a8a057e2cde20589"
+        }
+      ]
     },
     "HUN-HU23": {
       "name": "Southern Transdanubia",
-      "color": "#fdc790",
-      "note": "Цвет из предоставленной пользователем карты Венгрии; Пешт использует цвет Центральной Венгрии."
+      "file": "flags/hu/HUN-HU23.png",
+      "variant": "Неофициальный геральдический флаг · создан для карты",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Baranya_(history).svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Coa_Hungary_County_Baranya_%28history%29.svg/960px-Coa_Hungary_County_Baranya_%28history%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceName": "Wikimedia Commons",
+      "author": "Madboy74",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Baranya_(history).svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2017-05-20T23:59:14Z",
+      "width": 1200,
+      "height": 800,
+      "format": "png",
+      "sha256": "ed534b4438d3060bb7a4087f1b02fd67b39547e2c6c6687bfcff38bf63f5343b",
+      "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Баранья (до 1950 года). Комитат с центром в Пече, центре региона; регион также включает земли комитатов Шомодь и Тольна. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Baranya_(history).svg",
+          "author": "Madboy74",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Baranya_(history).svg",
+          "sha256": "05e5b0adc835dba81769bfaf0d7beaf0f433fa9838231faea911bdb44dc8b93f"
+        }
+      ]
     },
     "HUN-HU31": {
       "name": "Northern Hungary",
-      "color": "#9acaf9",
-      "note": "Цвет из предоставленной пользователем карты Венгрии; Пешт использует цвет Центральной Венгрии."
+      "file": "flags/hu/HUN-HU31.png",
+      "variant": "Неофициальный геральдический флаг · создан для карты",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Borsod_(history).svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Coa_Hungary_County_Borsod_%28history%29.svg/960px-Coa_Hungary_County_Borsod_%28history%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceName": "Wikimedia Commons",
+      "author": "Madboy74",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Borsod_(history).svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2016-06-12T13:23:32Z",
+      "width": 1200,
+      "height": 800,
+      "format": "png",
+      "sha256": "4101ace17298499503d8624c55056050cd34965b8dc5423cd386599eaa12cbc4",
+      "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Боршод (до 1950 года). Комитат с центром в Мишкольце, центре региона; регион также включает земли комитатов Абауй-Торна, Земплен, Хевеш и Ноград. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Borsod_(history).svg",
+          "author": "Madboy74",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Borsod_(history).svg",
+          "sha256": "fa9a65c538dc7446005ef46ea39a526cfded24f0d28de49584ac67eb92807ac6"
+        }
+      ]
     },
     "HUN-HU32": {
       "name": "Northern Great Plain",
-      "color": "#fdfdbe",
-      "note": "Цвет из предоставленной пользователем карты Венгрии; Пешт использует цвет Центральной Венгрии."
+      "file": "flags/hu/HUN-HU32.png",
+      "variant": "Неофициальный геральдический флаг · создан для карты",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Hajd%C3%BA_(history).svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Coa_Hungary_County_Hajd%C3%BA_%28history%29.svg/960px-Coa_Hungary_County_Hajd%C3%BA_%28history%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceName": "Wikimedia Commons",
+      "author": "Madboy74",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Hajd%C3%BA_(history).svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2014-10-22T20:54:45Z",
+      "width": 1200,
+      "height": 800,
+      "format": "png",
+      "sha256": "caf7f9196a826304652f08645e8d2d0c246a54788eacd6bdaff4e7b4757cf707",
+      "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Хайду (до 1950 года). Комитат с центром в Дебрецене, центре региона; регион также включает земли комитатов Сабольч, Сатмар, Бихар и Яс-Надькун-Сольнок. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Hajd%C3%BA_(history).svg",
+          "author": "Madboy74",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Hajd%C3%BA_(history).svg",
+          "sha256": "bfa51e108b0e9e8c71bcba72119a9141bd29f97cbd09de42096b1c356e012a95"
+        }
+      ]
     },
     "HUN-HU33": {
       "name": "Southern Great Plain",
-      "color": "#9cdaab",
-      "note": "Цвет из предоставленной пользователем карты Венгрии; Пешт использует цвет Центральной Венгрии."
-    },
+      "file": "flags/hu/HUN-HU33.png",
+      "variant": "Неофициальный геральдический флаг · создан для карты",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Csongr%C3%A1d_(history).svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Coa_Hungary_County_Csongr%C3%A1d_%28history%29.svg/960px-Coa_Hungary_County_Csongr%C3%A1d_%28history%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceName": "Wikimedia Commons",
+      "author": "Madboy74",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Csongr%C3%A1d_(history).svg",
+      "retrieved": "2026-12-04",
+      "sourceUpdated": "2016-04-14T15:22:10Z",
+      "width": 1200,
+      "height": 800,
+      "format": "png",
+      "sha256": "59c1402a38362530ae5c6eae0b1e5f09e5c7df5bc855a9fab69950c5861c0382",
+      "processing": "Неофициальный флаг создан для карты на основе исторического герба комитата Чонград (до 1950 года). Комитат, на территории которого находится Сегед, центр региона; регион также включает земли комитатов Бач-Бодрог, Пешт-Пилиш-Шольт-Кишкун (Кишкуншаг), Бекеш и Чанад. Исторические границы комитатов не совпадают с современным статистическим регионом; цвет полотнища — проектный вариант.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Csongr%C3%A1d_(history).svg",
+          "author": "Madboy74",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Coa_Hungary_County_Csongr%C3%A1d_(history).svg",
+          "sha256": "f5579a8a821fe38c70140652fd6c1e8033de705c9b73b486cc3f8803e02f15ad"
+        }
+      ]
+    }
+  },
+  "colors": {
     "PRT-NORTE": {
       "name": "Norte",
       "color": "#9acaf9",

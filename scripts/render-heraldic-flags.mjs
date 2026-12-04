@@ -4,7 +4,11 @@ import sharp from 'sharp';
 const root=new URL('../',import.meta.url);
 const designs=JSON.parse(await fs.readFile(new URL('data/flags/heraldic-designs.json',root),'utf8'));
 const catalog=JSON.parse(await fs.readFile(new URL('data/flags/catalog.json',root),'utf8'));
-for(const [key,design]of Object.entries(designs)){
+// Optional keys limit rendering, so existing flags keep their committed bytes.
+const only=new Set(process.argv.slice(2));
+const selected=Object.entries(designs).filter(([key])=>!only.size||only.has(key));
+for(const key of only)if(!designs[key])throw Error('Unknown heraldic design '+key);
+for(const [key,design]of selected){
  const components=[];
  for(const part of design.components){
   const bytes=await fs.readFile(new URL(part.file,root));
@@ -30,4 +34,4 @@ for(const [key,design]of Object.entries(designs)){
  await fs.writeFile(new URL('public/'+entry.file,root),bytes);
 }
 await fs.writeFile(new URL('data/flags/catalog.json',root),JSON.stringify(catalog,null,2));
-console.log('Rendered '+Object.keys(designs).length+' unofficial heraldic flags.');
+console.log('Rendered '+selected.length+' unofficial heraldic flags.');
