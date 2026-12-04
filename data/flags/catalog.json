@@ -2603,25 +2603,7 @@
       "height": 576,
       "format": "png",
       "sha256": "6109e99a7cb9ba9f676124ef23c24a6ea66073c6cbaad40ca9ada900a94d95e6",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу графства Овернь: красный гонфанон на золотом поле."
-    },
-    "FRA-BOURBONNAIS": {
-      "name": "Bourbonnais",
-      "file": "flags/fr/FRA-BOURBONNAIS.png",
-      "variant": "Исторический флаг Бурбонне",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bourbonnais.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bourbonnais.svg/960px-Flag_of_Bourbonnais.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Saebhiar",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bourbonnais.svg",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2012-08-24T08:29:58Z",
-      "width": 960,
-      "height": 576,
-      "format": "png",
-      "sha256": "4ecfe1ba5c399da6881b1802e961b1a4ca74b32dd8976da7da6a426007be15e6",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу герцогов Бурбонских."
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу графства Овернь: красный гонфанон на золотом поле. Овернь — главная провинция региона, куда вошло и Бурбонне (департамент Алье)."
     },
     "FRA-RHONE-ALPS": {
       "name": "Rhône-Alps",

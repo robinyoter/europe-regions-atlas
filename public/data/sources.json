@@ -201,7 +201,7 @@
       "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
       "year": "2022 / 2024",
       "level": "GROUPED",
-      "units": 28,
+      "units": 27,
       "note": "User-selected historical regions built from whole départements (28 after merging Frankia, Anjou, Occitania and Rhône-Alps). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
     },
     {
@@ -792,7 +792,6 @@
           "Occitania",
           "Roussillon",
           "Auvergne",
-          "Bourbonnais",
           "Rhône-Alps",
           "Savoy",
           "Provence",

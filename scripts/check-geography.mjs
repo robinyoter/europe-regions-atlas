@@ -4,8 +4,8 @@ import {geoArea,geoContains} from 'd3';
 
 const data=JSON.parse(await fs.readFile('public/data/regions.geojson','utf8'));
 const sources=JSON.parse(await fs.readFile('public/data/sources.json','utf8'));
-assert.equal(data.features.length,457);
-assert.equal(new Set(data.features.map(f=>f.properties.id)).size,457);
+assert.equal(data.features.length,456);
+assert.equal(new Set(data.features.map(f=>f.properties.id)).size,456);
 assert.equal(sources.sources.length,46);
 for(const source of sources.sources)assert.equal(data.features.filter(f=>f.properties.countryCode===source.iso).length,source.units,source.iso);
 for(const f of data.features){
@@ -39,7 +39,7 @@ for(const [iso,points]of Object.entries({
 for(const point of [[33.522,44.60],[33.595,44.50],[33.538,44.777],[34.10,44.95],[34.157,44.501],[36.47,45.36]])contains(point,p=>p.id==='UKR-CRIMEA','Crimea '+point);
 for(const point of [[33.0,44.7],[34.5,44.0],[3.2,60.4]])assert.equal(hits(point).length,0,'Sea must not be selectable '+point);
 contains([19.04,47.5],p=>p.name==='Budapest','Budapest enclave');
-for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:28}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
+for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:27}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
 for(const [name,point]of [
   ['Bohemia',[14.421,50.088]],['Bohemia',[15.585,49.607]],['Moravia',[16.608,49.196]],['Moravia',[15.434,49.082]],
   ['Moravia',[15.590,49.396]],['Moravia',[16.468,49.758]],['Czech Silesia',[17.902,49.938]],['Czech Silesia',[17.205,50.229]],
@@ -84,7 +84,7 @@ for(const [id,point]of [
  ['FRA-OCCITANIA',[3.877,43.611]],['FRA-OCCITANIA',[4.36,43.837]],['FRA-OCCITANIA',[2.353,43.213]],['FRA-OCCITANIA',[3.5,44.518]],
  ['FRA-OCCITANIA',[1.6,42.965]],['FRA-OCCITANIA',[2.148,43.929]],['FRA-ROUSSILLON',[2.895,42.699]],['FRA-OCCITANIA',[0.586,43.646]],
  ['FRA-OCCITANIA',[0.078,43.233]],['FRA-OCCITANIA',[1.441,44.448]],['FRA-OCCITANIA',[2.575,44.35]],['FRA-OCCITANIA',[1.355,44.018]],
- ['FRA-AUVERGNE',[3.087,45.778]],['FRA-AUVERGNE',[2.445,44.927]],['FRA-AUVERGNE',[3.885,45.043]],['FRA-BOURBONNAIS',[3.333,46.566]],
+ ['FRA-AUVERGNE',[3.087,45.778]],['FRA-AUVERGNE',[2.445,44.927]],['FRA-AUVERGNE',[3.885,45.043]],['FRA-AUVERGNE',[3.333,46.566]],
  ['FRA-RHONE-ALPS',[4.835,45.764]],['FRA-RHONE-ALPS',[4.387,45.434]],['FRA-RHONE-ALPS',[5.724,45.188]],['FRA-RHONE-ALPS',[4.892,44.933]],
  ['FRA-SAVOY',[5.917,45.564]],['FRA-SAVOY',[6.129,45.899]],['FRA-RHONE-ALPS',[4.6,44.735]],['FRA-RHONE-ALPS',[5.225,46.205]],
  ['FRA-PROVENCE',[5.43,43.31]],['FRA-PROVENCE',[4.806,43.949]],['FRA-PROVENCE',[6.079,44.559]],['FRA-PROVENCE',[5.93,43.124]],
@@ -108,4 +108,4 @@ const crimea=data.features.find(f=>f.properties.id==='UKR-CRIMEA');
 const crimeaArea=geoArea(crimea)*6371.0088**2;
 // Former bounds: Crimea 24,500–27,000 km² plus Sevastopol 750–1,000 km², land only.
 assert.ok(crimeaArea>25250&&crimeaArea<28000,'Crimea with Sevastopol must be land area, without territorial waters');
-console.log(JSON.stringify({regions:457,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
+console.log(JSON.stringify({regions:456,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
