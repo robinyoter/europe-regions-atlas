@@ -2269,59 +2269,32 @@
       "sha256": "72a00cca495102d42cc09b0de9ffede079540704382eda0f538752b1eec1f65e",
       "processing": "Регион совпадает с исторической провинцией Иль-де-Франс; контур не изменён."
     },
-    "FRA-ORLEANAIS": {
-      "name": "Orléanais",
-      "file": "flags/fr/FRA-ORLEANAIS.png",
-      "variant": "Исторический флаг провинции Орлеане",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Orl%C3%A9anais.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Flag_of_Orl%C3%A9anais.svg/960px-Flag_of_Orl%C3%A9anais.svg.png",
+    "FRA-FRANKIA": {
+      "name": "Frankia",
+      "file": "flags/fr/FRA-FRANKIA.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arms_of_the_Kings_of_France_(France_Ancien).svg",
+      "author": "Saltspan, elements by Sodacan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Arms_of_the_Kings_of_France_%28France_Ancien%29.svg/1280px-Arms_of_the_Kings_of_France_%28France_Ancien%29.svg.png",
       "sourceName": "Wikimedia Commons",
-      "author": "Patricia.fidi",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "retrieved": "2026-12-04",
-      "sourceUpdated": "2007-01-03T10:43:11Z",
-      "width": 960,
-      "height": 578,
+      "sourceUpdated": "2023-03-01T19:56:37Z",
+      "width": 1200,
+      "height": 800,
       "format": "png",
-      "sha256": "03861a0b5c3d1d1228caa2c5f04250b97f47683cfd66686c350c4fd20460e118",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу герцогства Орлеанского."
-    },
-    "FRA-TOURAINE": {
-      "name": "Touraine",
-      "file": "flags/fr/FRA-TOURAINE.png",
-      "variant": "Исторический флаг провинции Турень",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Touraine.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Flag_of_Touraine.svg/960px-Flag_of_Touraine.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Patricia.fidi",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2012-04-09T08:33:25Z",
-      "width": 960,
-      "height": 576,
-      "format": "png",
-      "sha256": "beb05145d32cb5a0c1e67a4792b986e92a557f8ccfd9dcb93b98c34b5c641a9d",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу Турени."
-    },
-    "FRA-BERRY": {
-      "name": "Berry",
-      "file": "flags/fr/FRA-BERRY.png",
-      "variant": "Исторический флаг провинции Берри",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Berry.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Berry.svg/960px-Flag_of_Berry.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Patricia.fidi",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2012-04-09T01:51:42Z",
-      "width": 960,
-      "height": 618,
-      "format": "png",
-      "sha256": "e399e9ad93df296b54a1a7fef2d0792d17a6321281559a317027eb93f5b8fac0",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу герцогства Берри."
+      "sha256": "d888e1f9f224880fb5af3f2ce0c000d18232bed309a453bdc5583cb46a5c6cb0",
+      "variant": "Знамя «France ancien» · создано для карты",
+      "processing": "Неофициальный флаг создан для карты: знамя по старому гербу французских королей «France ancien» — лазурь, усеянная золотыми лилиями. Орлеане, Турень и Берри — ядро домена Капетингов, «Франкии» средневековых хроник. Взят прямоугольный фрагмент поля щита без контура из PNG-версии шириной 1280 пикселей.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arms_of_the_Kings_of_France_(France_Ancien).svg",
+          "author": "Saltspan, elements by Sodacan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sha256": "2c61982394cfea7eb1f3b27570083e1272e131e9c153a15a469a26c5b99392d7"
+        }
+      ]
     },
     "FRA-CHAMPAGNE": {
       "name": "Champagne",
@@ -2413,24 +2386,6 @@
       "sha256": "ec3d2245bc078303409ba50e18aa92b757574ffb06e4a959ebf5adeafb2290c2",
       "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу пфальцграфства Бургундия (Франш-Конте): золотой лев на синем поле с брусками."
     },
-    "FRA-MAINE": {
-      "name": "Maine",
-      "file": "flags/fr/FRA-MAINE.png",
-      "variant": "Исторический флаг провинции Мэн",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Maine_(province).svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Maine_%28province%29.svg/960px-Flag_of_Maine_%28province%29.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Patricia.fidi",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2025-08-12T00:28:23Z",
-      "width": 960,
-      "height": 581,
-      "format": "png",
-      "sha256": "5e5a529f11d267dc4b54ce65511f49c25e4e941513fc21cffaf661a784db0b8c",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу графства Мэн."
-    },
     "FRA-ANJOU": {
       "name": "Anjou",
       "file": "flags/fr/FRA-ANJOU.png",
@@ -2447,25 +2402,7 @@
       "height": 641,
       "format": "png",
       "sha256": "0b03c2b0153ef0938a1a2929892c3dca7b152fbf28b008a82c66d7ec331b8971",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу герцогства Анжуйского."
-    },
-    "FRA-NANTES": {
-      "name": "Pays Nantais",
-      "file": "flags/fr/FRA-NANTES.png",
-      "variant": "Флаг города Нанта",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nantes.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Flag_of_Nantes.svg/960px-Flag_of_Nantes.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "KelenArgos",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2024-09-11T06:51:28Z",
-      "width": 960,
-      "height": 641,
-      "format": "png",
-      "sha256": "8b7150440b3fed9c94b835d7dab26e8ecf908fc0843ae442d0629e5e101f29db",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Флаг исторической столицы герцогства Бретань: чёрный крест, горностаи и корабль. Атлантическая Луара исторически — часть Бретани, но входит в Pays de la Loire."
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу герцогства Анжуйского; Анжу — главная провинция объединённого региона, куда вошли также Мэн и Нантская область."
     },
     "FRA-VENDEE": {
       "name": "Vendée",
@@ -2614,10 +2551,10 @@
         }
       ]
     },
-    "FRA-LANGUEDOC": {
-      "name": "Languedoc",
+    "FRA-OCCITANIA": {
+      "name": "Occitania",
       "file": "flags/fr/FRA-LANGUEDOC.png",
-      "variant": "Исторический флаг Лангедока",
+      "variant": "Окситанский флаг",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Languedoc.svg",
       "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Languedoc.svg/960px-Flag_of_Languedoc.svg.png",
       "sourceName": "Wikimedia Commons",
@@ -2630,7 +2567,7 @@
       "height": 639,
       "format": "png",
       "sha256": "6b62eb57d93521beef3109b5d04b13d85c7bf4f3477c9a25e793526c661a4526",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Окситанский крест графов Тулузских на красном поле."
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Окситанский крест графов Тулузских на красном поле — общий флаг Окситании для Лангедока, Гаскони, Кверси и Руэрга."
     },
     "FRA-ROUSSILLON": {
       "name": "Roussillon",
@@ -2649,58 +2586,6 @@
       "format": "png",
       "sha256": "fc149e769be9cacc37d54ea2fbe409782b91effed97b83776b3ea7f1d55ab9a7",
       "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Четыре красные полосы на золотом поле — герб графов Барселонских, как у Каталонии."
-    },
-    "FRA-GASCONY": {
-      "name": "Gascony",
-      "file": "flags/fr/FRA-GASCONY.png",
-      "variant": "Исторический флаг Гаскони",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Gascogne.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Gascogne.svg/960px-Flag_of_Gascogne.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Saebhiar",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Gascogne.svg",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2009-04-04T02:25:46Z",
-      "width": 960,
-      "height": 600,
-      "format": "png",
-      "sha256": "4e3dde1dfbe21674450cde6a0e72a2cef91a5c6f5895e4c3ba55b038f0e60cbb",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу Гаскони: львы и снопы."
-    },
-    "FRA-UPPER-GUYENNE": {
-      "name": "Upper Guyenne",
-      "file": "flags/fr/FRA-UPPER-GUYENNE.png",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Aquitaine.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Aquitaine.svg/960px-Flag_of_Aquitaine.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Patricia Fidi",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2023-05-16T18:07:13Z",
-      "width": 1200,
-      "height": 800,
-      "format": "png",
-      "sha256": "e78c64a171438869d18e75332e1ea6f3401bffbd4bafc5c35faa6a750a2a4f56",
-      "variant": "Неофициальный флаг · создан для карты",
-      "processing": "Неофициальный флаг создан для карты: четверочастное знамя Верхней Гиени — леопард Гиени (1 и 4 четверти) и лев Руэрга (2 и 3). Кверси представлен гербом Гиени, частью которой он был. Красный цвет поля Руэрга приведён к оттенку Гиени.",
-      "components": [
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Aquitaine.svg",
-          "author": "Patricia Fidi",
-          "license": "CC0",
-          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-          "sha256": "5dffbe142494dcfccf86645768629edfebdc73a963ad31fc75ad5bfd67c22d3f"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Rouergue.svg",
-          "author": "Ec.Domnowall",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "sha256": "25605f95280155d184fc7112b112de0944c3bd2b38d8dd7b9424f507a37dd4fe"
-        }
-      ]
     },
     "FRA-AUVERGNE": {
       "name": "Auvergne",
@@ -2738,41 +2623,53 @@
       "sha256": "4ecfe1ba5c399da6881b1802e961b1a4ca74b32dd8976da7da6a426007be15e6",
       "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу герцогов Бурбонских."
     },
-    "FRA-LYONNAIS": {
-      "name": "Lyonnais",
-      "file": "flags/fr/FRA-LYONNAIS.png",
-      "variant": "Исторический флаг Лионне",
+    "FRA-RHONE-ALPS": {
+      "name": "Rhône-Alps",
+      "file": "flags/fr/FRA-RHONE-ALPS.png",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Lyonnais.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Flag_of_Lyonnais.svg/960px-Flag_of_Lyonnais.svg.png",
-      "sourceName": "Wikimedia Commons",
       "author": "Saebhiar",
       "license": "Public domain",
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Lyonnais.svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Flag_of_Lyonnais.svg/960px-Flag_of_Lyonnais.svg.png",
+      "sourceName": "Wikimedia Commons",
       "retrieved": "2026-12-04",
       "sourceUpdated": "2009-04-04T04:18:40Z",
-      "width": 960,
-      "height": 624,
+      "width": 1200,
+      "height": 800,
       "format": "png",
-      "sha256": "c6965397d9ff72d59770a4d7d9a385a59d56e909981948808015644d0b7c64b4",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу Лиона и Лионне."
-    },
-    "FRA-DAUPHINE": {
-      "name": "Dauphiné",
-      "file": "flags/fr/FRA-DAUPHINE.png",
-      "variant": "Исторический флаг Дофине",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Dauphin%C3%A9.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Dauphin%C3%A9.svg/960px-Flag_of_Dauphin%C3%A9.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Patricia.fidi",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2025-08-07T01:42:36Z",
-      "width": 960,
-      "height": 574,
-      "format": "png",
-      "sha256": "6102a2780f01d4e30ae56a6d4e28b6f97e36a56ddcbf912a378b42fb54457d6e",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу Дофине: французские лилии и дельфины."
+      "sha256": "4b9fc5ba32f8b0cfb71642c6fcb8ad74e9fee93efac01d84e117aada06ee21cd",
+      "variant": "Неофициальный флаг · создан для карты",
+      "processing": "Неофициальный флаг создан для карты: четверочастное знамя по флагам четырёх провинций — Лионне (1 четверть), Дофине (2), Виваре (3) и Бресса (4). Каждая четверть — центральный фрагмент флага провинции в пропорции 3:2. Единого исторического флага у этой области нет.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Lyonnais.svg",
+          "author": "Saebhiar",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Lyonnais.svg",
+          "sha256": "1ac2bd1361e83f91d879df05196b7483e236ce5bf8ec36da1cbf32d1db09ae55"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Dauphin%C3%A9.svg",
+          "author": "Patricia.fidi",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "sha256": "b9d1a1f3048d290dcad00ca3ade46a91ea6221b0e4cba599e986d099fd7404f9"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Ard%C3%A8che.svg",
+          "author": "Spedona",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "sha256": "6c4b6e5d73ae550d43ecf306cfe3fe0a0d0b5b63029b9d851f66c2e1d4804942"
+        },
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bresse.svg",
+          "author": "Chabe01",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sha256": "ef84a8f6a88c96d82f5ac77b9a8f8aa66203bd4bdd3f0cf3b6bd78c6d57982c3"
+        }
+      ]
     },
     "FRA-SAVOY": {
       "name": "Savoy",
@@ -2791,42 +2688,6 @@
       "format": "png",
       "sha256": "2f52e1170689649fbc63dabf7b1c0ffadeb51f81a152a1804584977b10e67552",
       "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Белый крест на красном поле — герб Савойского дома."
-    },
-    "FRA-VIVARAIS": {
-      "name": "Vivarais",
-      "file": "flags/fr/FRA-VIVARAIS.png",
-      "variant": "Исторический герб Виваре",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drapeau_fr_d%C3%A9partement_Ard%C3%A8che.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Drapeau_fr_d%C3%A9partement_Ard%C3%A8che.svg/960px-Drapeau_fr_d%C3%A9partement_Ard%C3%A8che.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Spedona",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2015-12-12T15:37:34Z",
-      "width": 960,
-      "height": 640,
-      "format": "png",
-      "sha256": "a580064c2aa69ecdc5b065e3ed5f2b26a8ed92d4a60785e17e24ef28f8ec269f",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Флаг департамента Ардеш повторяет старый герб Виваре: лилии в кайме со щитками."
-    },
-    "FRA-BRESSE": {
-      "name": "Bresse",
-      "file": "flags/fr/FRA-BRESSE.png",
-      "variant": "Исторический флаг Бресса",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Bresse.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Flag_of_Bresse.svg/960px-Flag_of_Bresse.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Chabe01",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2018-03-29T17:18:14Z",
-      "width": 960,
-      "height": 576,
-      "format": "png",
-      "sha256": "c98e8140de67aa0b3067aebe62d5407e67907d843871917ca93232cf9400afa2",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу Бресса."
     },
     "FRA-PROVENCE": {
       "name": "Provence",
