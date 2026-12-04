@@ -662,5 +662,169 @@
         "sha256": "6724e4ce6b102ee3e6e295e8233bdb685e7e8805ec9a0eb4a9a8649b275a1a30"
       }
     ]
+  },
+  "FRA-CHARENTES": {
+    "output": "flags/fr/FRA-CHARENTES.png",
+    "background": "#ffffff",
+    "variant": "Неофициальный флаг · создан для карты",
+    "processing": "Неофициальный флаг создан для карты: четверочастное знамя по гербам трёх провинций — Сентонжа (1 и 4 четверти), Ангумуа (2) и Ониса (3). Единого исторического флага у Шаранты нет.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/fr/FRA-CHARENTES-SAINTONGE.png",
+        "box": [
+          0,
+          0,
+          600,
+          400
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Saintonge.svg",
+        "author": "Saebhiar",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Saintonge.svg",
+        "sha256": "974a96bb7b6162a5f3dd0732fea42a7f6f32fb045a34816edac79b219dc57f3c"
+      },
+      {
+        "file": "data/flags/coat-sources/fr/FRA-CHARENTES-ANGOUMOIS.png",
+        "box": [
+          600,
+          0,
+          600,
+          400
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Angoumois.svg",
+        "author": "Saebhiar",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Angoumois.svg",
+        "sha256": "73d969ecd824a448919118b88ed53ba065ac04c3896d2d8ef58fa083ddf69b95"
+      },
+      {
+        "file": "data/flags/coat-sources/fr/FRA-CHARENTES-AUNIS.png",
+        "box": [
+          0,
+          400,
+          600,
+          400
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Aunis.svg",
+        "author": "Saebhiar",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Aunis.svg",
+        "sha256": "10e78d34297e56d80a9a5695d41b1f187ea278b88f3e28e7eba3a750f926d2b2"
+      },
+      {
+        "file": "data/flags/coat-sources/fr/FRA-CHARENTES-SAINTONGE.png",
+        "box": [
+          600,
+          400,
+          600,
+          400
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Saintonge.svg",
+        "author": "Saebhiar",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Saintonge.svg",
+        "sha256": "974a96bb7b6162a5f3dd0732fea42a7f6f32fb045a34816edac79b219dc57f3c"
+      }
+    ]
+  },
+  "FRA-UPPER-GUYENNE": {
+    "output": "flags/fr/FRA-UPPER-GUYENNE.png",
+    "background": "#ffffff",
+    "variant": "Неофициальный флаг · создан для карты",
+    "processing": "Неофициальный флаг создан для карты: четверочастное знамя Верхней Гиени — леопард Гиени (1 и 4 четверти) и лев Руэрга (2 и 3). Кверси представлен гербом Гиени, частью которой он был. Красный цвет поля Руэрга приведён к оттенку Гиени.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/fr/FRA-UPPER-GUYENNE-GUYENNE.png",
+        "box": [
+          0,
+          0,
+          600,
+          400
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Aquitaine.svg",
+        "author": "Patricia Fidi",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sha256": "5dffbe142494dcfccf86645768629edfebdc73a963ad31fc75ad5bfd67c22d3f"
+      },
+      {
+        "file": "data/flags/coat-sources/fr/FRA-UPPER-GUYENNE-ROUERGUE.png",
+        "box": [
+          600,
+          0,
+          600,
+          400
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Rouergue.svg",
+        "author": "Ec.Domnowall",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sha256": "25605f95280155d184fc7112b112de0944c3bd2b38d8dd7b9424f507a37dd4fe"
+      },
+      {
+        "file": "data/flags/coat-sources/fr/FRA-UPPER-GUYENNE-ROUERGUE.png",
+        "box": [
+          0,
+          400,
+          600,
+          400
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Rouergue.svg",
+        "author": "Ec.Domnowall",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sha256": "25605f95280155d184fc7112b112de0944c3bd2b38d8dd7b9424f507a37dd4fe"
+      },
+      {
+        "file": "data/flags/coat-sources/fr/FRA-UPPER-GUYENNE-GUYENNE.png",
+        "box": [
+          600,
+          400,
+          600,
+          400
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Aquitaine.svg",
+        "author": "Patricia Fidi",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sha256": "5dffbe142494dcfccf86645768629edfebdc73a963ad31fc75ad5bfd67c22d3f"
+      }
+    ]
+  },
+  "FRA-BEARN-BASQUE": {
+    "output": "flags/fr/FRA-BEARN-BASQUE.png",
+    "background": "#ffffff",
+    "variant": "Неофициальный флаг · создан для карты",
+    "processing": "Неофициальный флаг создан для карты: рассечённое полотнище — икурринья Страны Басков у древка и коровы Беарна. Департамент Атлантические Пиренеи объединяет обе исторические области.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/fr/FRA-BEARN-BASQUE-BASQUE.png",
+        "box": [
+          0,
+          0,
+          600,
+          800
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Basque_Country.svg",
+        "author": "Daniele Schirmo aka Frankie688",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "sha256": "3a165df1fb4dd4e79a11db618bed5a2ffaf965d82944efc578dd296c2880562e"
+      },
+      {
+        "file": "data/flags/coat-sources/fr/FRA-BEARN-BASQUE-BEARN.png",
+        "box": [
+          600,
+          0,
+          600,
+          800
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_B%C3%A9arn.svg",
+        "author": "Patricia.fidi",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sha256": "883916872c121ae212283949585c14da8534ec30a15c15794bad07f5054269f8"
+      }
+    ]
   }
 }

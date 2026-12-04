@@ -32,7 +32,8 @@ for(const [key,design]of selected){
  entry.file=design.output??'flags/ro/'+key+'.png';entry.width=1200;entry.height=800;entry.format='png';
  entry.sha256=createHash('sha256').update(bytes).digest('hex');entry.variant=design.variant??'Неофициальный геральдический флаг · создан для карты';
  entry.processing=design.processing??'Полотнище создано для карты на основе исторических гербов; фон и композиция являются проектным вариантом.';
- entry.components=design.components.map(({box,file,...metadata})=>metadata);
+ // A source placed in several quarters is listed once.
+ entry.components=[...new Map(design.components.map(({box,file,...metadata})=>[metadata.sourceUrl,metadata])).values()];
  await fs.writeFile(new URL('public/'+entry.file,root),bytes);
 }
 await fs.writeFile(new URL('data/flags/catalog.json',root),JSON.stringify(catalog,null,2));
