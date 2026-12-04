@@ -60,7 +60,23 @@ export async function applyCustomRegions(regions,sources,population){
     if(old.length===layout.groups.length&&old.every(f=>layout.groups.some(g=>g.key===f.properties.sourceId)))continue;
     const source=sources.sources.find(s=>s.iso===layout.iso);
     let grouped;
-    if(layout.historical||layout.masked){
+    if(layout.nested){
+      // Regions assembled from whole départements must stay inside the current
+      // region that holds them, so each current region is partitioned on its own.
+      // A current region with a single group keeps its geometry unchanged.
+      const masks=historical.features.filter(f=>f.properties.countryCode===layout.iso);
+      const parts=[];
+      for(const parent of old){
+        const code=parent.properties[layout.parentField];
+        const groups=layout.groups.filter(g=>g.parent===code);
+        if(!groups.length)throw Error(`${layout.iso}: no groups for ${code}`);
+        if(groups.length===1){parts.push({type:'Feature',properties:{key:groups[0].key},geometry:parent.geometry});continue;}
+        const own=masks.filter(f=>f.properties.parent===code);
+        if(own.length!==groups.length||!groups.every(g=>own.some(f=>f.properties.key===g.key)))throw Error(`${layout.iso}: masks of ${code}`);
+        parts.push(...(await partition(fc([parent]),fc(own))).features);
+      }
+      grouped=fc(parts);
+    }else if(layout.historical||layout.masked){
       grouped=await partition(fc(old),fc(historical.features.filter(f=>f.properties.countryCode===layout.iso)));
     }else{
       const input=structuredClone(old);
