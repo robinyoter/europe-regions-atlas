@@ -1113,20 +1113,12 @@
         "name": "Auvergne",
         "parent": "FR-ARA",
         "members": [
+          "FRK11",
           "FRK12",
           "FRK13",
           "FRK14"
         ],
-        "description": "Исторический регион · Канталь, Верхняя Луара и Пюи-де-Дом"
-      },
-      {
-        "key": "BOURBONNAIS",
-        "name": "Bourbonnais",
-        "parent": "FR-ARA",
-        "members": [
-          "FRK11"
-        ],
-        "description": "Исторический регион · департамент Алье"
+        "description": "Овернь и Бурбонне · Алье, Канталь, Верхняя Луара и Пюи-де-Дом"
       },
       {
         "key": "RHONE-ALPS",

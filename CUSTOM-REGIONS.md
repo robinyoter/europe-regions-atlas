@@ -4,7 +4,7 @@
 
 Обновление 4 декабря 2026: 27 единиц Украины (24 области, АР Крым, Киев и Севастополь) объединены в 13 исторических регионов. Всего на карте 442 региона и 46 стран.
 
-Обновление 4 декабря 2026: 13 регионов Франции заменены 28 историческими регионами из целых департаментов. Всего на карте 457 регионов и 46 стран.
+Обновление 4 декабря 2026: 13 регионов Франции заменены 27 историческими регионами из целых департаментов. Всего на карте 456 регионов и 46 стран.
 
 | Страна | Деление |
 | --- | --- |
@@ -17,7 +17,7 @@
 | Мальта | Одна страна, включая Гозо и Комино |
 | Португалия | Norte, Centro, Lisboa, Alentejo, Algarve, Açores, Madeira |
 | Хорватия | Istria, Kvarner, Dalmatia, Slavonia, Continental Croatia |
-| Франция | Flanders, Artois, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Bourbonnais, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
+| Франция | Flanders, Artois, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
 | Украина | Galicia, Volhynia, Podolia, Bukovina, Zakarpattia, Siveria, Sloboda Ukraine, Dnieper Ukraine, Kyiv, Donbas, Zaporizhzhia, Chornomorya, Crimea |
 
 Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения границы и записи населения остальных 42 стран проверены по SHA-256 и сохранены.
@@ -122,7 +122,7 @@ Strandzha и побережье объединены, поскольку оба 
 
 ## Франция
 
-Деление выбрано пользователем и затем укрупнено по его просьбе: Орлеане, Турень и Берри объединены в Frankia; Мэн, Анжу и Нантская область — в Anjou; Лангедок, Гасконь и Верхняя Гиень — в Occitania; Лионне, Бресс, Дофине и Виваре — в Rhône-Alps. Каждый исторический регион собран из целых департаментов (NUTS 3) и полностью лежит внутри одного нынешнего региона. Поэтому статистику по департаментам можно складывать и в исторические, и в нынешние регионы без пересчёта. Bretagne, Normandie, Île-de-France и Corse близки к одноимённым историческим провинциям; их контуры не изменены, обновлены только английские названия. Frankia совпадает с Centre-Val de Loire, поэтому её контур тоже прежний.
+Деление выбрано пользователем и затем укрупнено по его просьбе: Орлеане, Турень и Берри объединены в Frankia; Мэн, Анжу и Нантская область — в Anjou; Лангедок, Гасконь и Верхняя Гиень — в Occitania; Лионне, Бресс, Дофине и Виваре — в Rhône-Alps; Бурбонне присоединено к Auvergne. Каждый исторический регион собран из целых департаментов (NUTS 3) и полностью лежит внутри одного нынешнего региона. Поэтому статистику по департаментам можно складывать и в исторические, и в нынешние регионы без пересчёта. Bretagne, Normandie, Île-de-France и Corse близки к одноимённым историческим провинциям; их контуры не изменены, обновлены только английские названия. Frankia совпадает с Centre-Val de Loire, поэтому её контур тоже прежний.
 
 Внешние границы нынешних регионов сохранены из прежнего слоя (IGN Admin Express через geoBoundaries). Внутри региона границы между историческими частями проведены по департаментам Eurostat GISCO NUTS 2024 (1:1 000 000). Расхождения двух источников у границ региона (от 32 до 116 км² на регион) отнесены к ближайшей части, площадь каждого нынешнего региона сохранена.
 
@@ -149,8 +149,7 @@ Strandzha и побережье объединены, поскольку оба 
 | Nouvelle-Aquitaine | Béarn and Basque Country | Pyrénées-Atlantiques |
 | Occitanie | Occitania | Ariège, Aude, Aveyron, Gard, Haute-Garonne, Gers, Hérault, Lot, Lozère, Hautes-Pyrénées, Tarn, Tarn-et-Garonne |
 | Occitanie | Roussillon | Pyrénées-Orientales |
-| Auvergne-Rhône-Alpes | Auvergne | Cantal, Haute-Loire, Puy-de-Dôme |
-| Auvergne-Rhône-Alpes | Bourbonnais | Allier |
+| Auvergne-Rhône-Alpes | Auvergne | Allier, Cantal, Haute-Loire, Puy-de-Dôme |
 | Auvergne-Rhône-Alpes | Rhône-Alps | Ain, Ardèche, Drôme, Isère, Loire, Rhône |
 | Auvergne-Rhône-Alpes | Savoy | Savoie, Haute-Savoie |
 | Provence-Alpes-Côte d'Azur | Provence | Alpes-de-Haute-Provence, Hautes-Alpes, Bouches-du-Rhône, Var, Vaucluse |
@@ -163,6 +162,6 @@ Strandzha и побережье объединены, поскольку оба 
 - Верхние Альпы исторически относились к Дофине, но находятся в Provence-Alpes-Côte d'Azur и включены в Provence.
 - Ланды исторически гасконские, но находятся в Nouvelle-Aquitaine и вместе с Перигором, Бордле и Ажене входят в Guyenne. Гасконская часть Occitanie (Жер и Верхние Пиренеи — Арманьяк и Бигорр) вошла в Occitania.
 - Occitania объединяет Лангедок, Гасконь и Верхнюю Гиень (Кверси и Руэрг) — весь регион Occitanie, кроме Восточных Пиренеев (Roussillon).
-- Frankia — Орлеане, Турень и Берри, ядро королевского домена Капетингов. Rhône-Alps — Лионне, Бресс, Дофине и Виваре.
+- Frankia — Орлеане, Турень и Берри, ядро королевского домена Капетингов. Rhône-Alps — Лионне, Бресс, Дофине и Виваре. Auvergne включает Бурбонне (Алье).
 - Приморские Альпы к западу от Вара исторически были частью Прованса; департамент целиком показан как County of Nice.
 - Йонна и Ньевр включены в Burgundy, Арьеж (графство Фуа) — в Occitania, Верхняя Луара (Веле) — в Auvergne.

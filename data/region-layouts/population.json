@@ -1238,24 +1238,15 @@
       "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
     },
     "FRA-AUVERGNE": {
-      "value": 1037232,
+      "value": 1368441,
       "year": 2025,
       "referenceDate": "2025-01-01",
       "source": "eurostat",
       "statisticalCodes": [
+        "FRK11",
         "FRK12",
         "FRK13",
         "FRK14"
-      ],
-      "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
-    },
-    "FRA-BOURBONNAIS": {
-      "value": 331209,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FRK11"
       ],
       "definition": "Население на 1 января 2025 года; сумма департаментов (NUTS 3), входящих в регион."
     },
