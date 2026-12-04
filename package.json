@@ -20,6 +20,7 @@
     "data:check:population": "node scripts/check-population.mjs",
     "data:flags": "node scripts/prepare-flags.mjs",
     "export:html": "node scripts/export-standalone.mjs",
+    "export:site": "node scripts/export-site.mjs",
     "data:heraldic-flags": "node scripts/render-heraldic-flags.mjs"
   },
   "dependencies": {

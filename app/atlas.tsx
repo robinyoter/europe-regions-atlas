@@ -12,21 +12,31 @@ type Region = { properties:Properties; bounds:Bounds|null; point:[number,number]
 const regionContext=(region:Region)=>region.properties.description?`${region.properties.country} · ${region.properties.description}`:region.properties.sourceLevel==='ADM0'?'Страна · единый регион':region.properties.parentName?`${region.properties.country} · ${region.properties.parentName}`:region.properties.country;
 type Source = { iso:string; country:string; source:string; download:string; license:string; year:string; level:string; units:number };
 type Coastline = { source:string; url:string; license:string; licenseText:string; attribution:string };
-type RenderData = { regions:Region[]; world:{bounds:Bounds|null;paths:string[]}[]; graticule:string };
+// The light site ships only level 0 inline; higher levels arrive in chunks by area.
+type Chunk = { level:number; url:string; bounds:Bounds };
+type RenderData = { regions:Region[]; world:{bounds:Bounds|null;paths:string[]}[]; graticule:string; chunks?:Chunk[] };
+type ChunkData = { regions?:Record<string,string>; world?:Record<string,string> };
 type MapData = RenderData & { sources:Source[]; coastline:Coastline };
 type Population = { value:number; year:number; referenceDate?:string; source:string; definition:string; coverage?:'partial'|'approximate'; note?:string };
 type PopulationSource = { name:string; url:string; originalUrl?:string; mirrorUrl?:string; supportingUrl?:string; supportingName?:string };
 type PopulationData = { records:Record<string,Population>; sources:Record<string,PopulationSource> };
-type Flag = { name:string; image:string; mapImage?:string; variant:string; displayVariant?:boolean; sourceUrl:string; sourceName:string; author:string; license:string; licenseUrl:string; referenceUrl?:string; components?:{sourceUrl:string;author:string;license:string;licenseUrl:string}[] };
+type Flag = { name:string; image:string; mapImage?:string; tiers?:[number,string][]; aspect?:number; variant:string; displayVariant?:boolean; sourceUrl:string; sourceName:string; author:string; license:string; licenseUrl:string; referenceUrl?:string; components?:{sourceUrl:string;author:string;license:string;licenseUrl:string}[] };
 type FlagData = { updated:string; description:string; records:Record<string,Flag>; colors?:Record<string,{name:string;color:string;note:string}> };
 type FlagLayout = { key:string; flag:Flag; bounds:Bounds };
 const flagKey=(region:Region)=>region.properties.isoCode&&/^[A-Z]{2}-[A-Z0-9]+$/.test(region.properties.isoCode)?region.properties.isoCode:region.properties.id;
 const flagPatternId=(prefix:string,key:string)=>`${prefix}-flag-${key}`;
+// Most detailed path already loaded at or below the requested level.
+const pathAt=(paths:string[],level:number)=>{for(let l=level;l>=0;l--)if(paths[l])return paths[l];return '';};
+const levelFor=(k:number)=>k<2.4?0:k<7?1:k<20?2:3;
+// Smallest texture that covers the requested width; the largest one otherwise.
+const tierFor=(flag:Flag,width:number)=>{const tiers=flag.tiers??[];const i=tiers.findIndex(([w])=>w>=width*.9);return i<0?tiers.length-1:i;};
+const flagTexture=(flag:Flag,tier:number)=>flag.tiers?.length?flag.tiers[Math.min(tier,flag.tiers.length-1)][1]:flag.mapImage??flag.image;
+const flagPicture=(flag:Flag,width:number)=>flag.tiers?.length?flag.tiers[tierFor(flag,width)][1]:flag.image;
 // Pattern placement stays in map coordinates, independent of zoom and LOD.
 // The existing region path clips its own fill; no extra geographic paths.
-const FlagPaintDefs=memo(function FlagPaintDefs({layouts,prefix}:{layouts:FlagLayout[];prefix:string}){
+const FlagPaintDefs=memo(function FlagPaintDefs({layouts,prefix,tiers}:{layouts:FlagLayout[];prefix:string;tiers:Record<string,number>}){
   return <defs>{layouts.map(({key,flag,bounds:[[x0,y0],[x1,y1]]})=><pattern key={key} id={flagPatternId(prefix,key)} patternUnits="userSpaceOnUse" x={x0} y={y0} width={x1-x0} height={y1-y0} viewBox={`0 0 ${x1-x0} ${y1-y0}`} preserveAspectRatio="none">
-    <image href={flag.mapImage??flag.image} width={x1-x0} height={y1-y0} preserveAspectRatio="xMidYMid slice"/>
+    <image href={flagTexture(flag,tiers[key]??0)} width={x1-x0} height={y1-y0} preserveAspectRatio="xMidYMid slice"/>
   </pattern>)}</defs>;
 });
 const populationFormat=new Intl.NumberFormat('ru-RU');
@@ -70,6 +80,11 @@ export default function Atlas(){
   const [transform,setTransform]=useState<ZoomTransform>(zoomIdentity);
   const [viewport,setViewport]=useState<Bounds>([[0,0],[W,H]]);
   const [sourcesOpen,setSourcesOpen]=useState(false);
+  const [geoVersion,setGeoVersion]=useState(0);
+  const [pxPerUnit,setPxPerUnit]=useState(1);
+  const [flagTiers,setFlagTiers]=useState<Record<string,number>>({});
+  const requestedChunks=useRef(new Set<string>());
+  const requestedTiers=useRef<Record<string,number>>({});
   const svgRef=useRef<SVGSVGElement>(null);
   const api=useRef<MapApi|null>(null);
   const previousSelected=useRef<string|null>(null);
@@ -82,6 +97,7 @@ export default function Atlas(){
   const selectedFlag=selected&&flags?.records[flagKey(selected)];
   const selectedColor=selected&&flags?.colors?.[flagKey(selected)];
   const miniFlags=useMemo(()=>selected?flagLayouts.filter(f=>f.key===flagKey(selected)):[],[selected,flagLayouts]);
+  const miniTiers=useMemo(()=>selectedFlag?{[flagKey(selected)]:tierFor(selectedFlag,520)}:{},[selected,selectedFlag]);
   const projection=useMemo(()=>geoAzimuthalEqualArea().rotate([-18,-54]).clipAngle(85).translate([W/2,H/2]).scale(1010).precision(.15),[]);
   const reset=useCallback(()=>{api.current?.reset();setSelected(null);setHover(null);},[]);
 
@@ -111,10 +127,67 @@ export default function Atlas(){
       const box=svg.getBoundingClientRect(),inverse=matrix.inverse();
       const top=new DOMPoint(box.left,box.top).matrixTransform(inverse),bottom=new DOMPoint(box.right,box.bottom).matrixTransform(inverse);
       setViewport([[top.x,top.y],[bottom.x,bottom.y]]);
+      setPxPerUnit(matrix.a||1);
     };
     const observer=new ResizeObserver(update);observer.observe(svg);update();
     return()=>observer.disconnect();
   },[]);
+
+  // Load detail chunks for the settled view and the selected region's card.
+  useEffect(()=>{
+    const chunks=data?.chunks;if(!chunks?.length)return;
+    const k=transform.k,x=transform.x,y=transform.y,pad=32;
+    const view:Bounds=[[(viewport[0][0]-pad-x)/k,(viewport[0][1]-pad-y)/k],[(viewport[1][0]+pad-x)/k,(viewport[1][1]+pad-y)/k]];
+    const meets=([[a0,b0],[a1,b1]]:Bounds,[[c0,d0],[c1,d1]]:Bounds)=>a1>=c0&&a0<=c1&&b1>=d0&&b0<=d1;
+    const wanted=chunks.filter(c=>c.level===levelFor(k)&&meets(c.bounds,view));
+    if(selected?.bounds){
+      const [[x0,y0],[x1,y1]]=selected.bounds,s=Math.min(236/Math.max(x1-x0,.0001),146/Math.max(y1-y0,.0001));
+      const miniLevel=Math.min(3,levelFor(s*2));
+      wanted.push(...chunks.filter(c=>c.level===miniLevel&&meets(c.bounds,selected.bounds!)));
+    }
+    // In-flight requests outlive view changes; only the pending start is cancelled.
+    const timer=setTimeout(()=>{
+      for(const chunk of wanted){
+        if(requestedChunks.current.has(chunk.url))continue;
+        requestedChunks.current.add(chunk.url);
+        fetch(chunk.url).then(r=>{if(!r.ok)throw Error(`Asset ${r.status}`);return r.json() as Promise<ChunkData>;}).then(part=>{
+          // Paths are attached in place so selected regions see them without remapping.
+          for(const [i,d] of Object.entries(part.regions??{}))data!.regions[+i].paths[chunk.level]=d;
+          for(const [i,d] of Object.entries(part.world??{}))data!.world[+i].paths[chunk.level]=d;
+          setGeoVersion(v=>v+1);
+        }).catch(()=>requestedChunks.current.delete(chunk.url));
+      }
+    },140);
+    return()=>clearTimeout(timer);
+  },[data,transform,viewport,selected]);
+
+  // Pick each visible flag's texture by its on-screen size; never step down.
+  useEffect(()=>{
+    if(!flagLayouts.some(f=>f.flag.tiers))return;
+    const k=transform.k,x=transform.x,y=transform.y,ratio=pxPerUnit*k*(window.devicePixelRatio||1),pad=32;
+    const wanted:Record<string,number>={};
+    for(const {key,flag,bounds:[[x0,y0],[x1,y1]]} of flagLayouts){
+      if(!(x1*k+x>=viewport[0][0]-pad&&x0*k+x<=viewport[1][0]+pad&&y1*k+y>=viewport[0][1]-pad&&y0*k+y<=viewport[1][1]+pad))continue;
+      const tier=tierFor(flag,Math.max(x1-x0,(y1-y0)*(flag.aspect??1.5))*ratio);
+      if(tier>(requestedTiers.current[key]??-1))wanted[key]=tier;
+    }
+    const keys=Object.keys(wanted);if(!keys.length)return;
+    const first=Object.keys(requestedTiers.current).length===0;
+    const timer=setTimeout(()=>{
+      const flagsByKey=new Map(flagLayouts.map(f=>[f.key,f.flag]));
+      if(first){
+        // First paint: point patterns straight at the small textures.
+        Object.assign(requestedTiers.current,wanted);setFlagTiers(t=>({...t,...wanted}));return;
+      }
+      for(const key of keys){
+        requestedTiers.current[key]=wanted[key];
+        // Decode the larger texture before swapping so the fill never blinks.
+        const image=new Image();image.src=flagTexture(flagsByKey.get(key)!,wanted[key]);
+        image.decode().catch(()=>{}).then(()=>setFlagTiers(t=>(t[key]??-1)>=wanted[key]?t:{...t,[key]:wanted[key]}));
+      }
+    },first?0:160);
+    return()=>clearTimeout(timer);
+  },[flagLayouts,transform,viewport,pxPerUnit]);
 
   useEffect(()=>{
     if(!data||!svgRef.current)return;
@@ -175,7 +248,7 @@ export default function Atlas(){
   },[data,reset]);
 
   // Higher detail is only useful when it occupies visible screen pixels.
-  const level=transform.k<2.4?0:transform.k<7?1:transform.k<20?2:3;
+  const level=levelFor(transform.k);
   function visible(bounds:Bounds|null){
     if(!bounds)return false;
     const [[x0,y0],[x1,y1]]=bounds,k=transform.k,x=transform.x,y=transform.y,pad=32;
@@ -185,8 +258,10 @@ export default function Atlas(){
     if(!selected?.bounds)return null;
     const [[x0,y0],[x1,y1]]=selected.bounds;
     const s=Math.min(236/Math.max(x1-x0,.0001),146/Math.max(y1-y0,.0001));
-    return {d:selected.paths[3],transform:`translate(${130-s*(x0+x1)/2},${85-s*(y0+y1)/2}) scale(${s})`};
-  },[selected]);
+    return {d:pathAt(selected.paths,3),transform:`translate(${130-s*(x0+x1)/2},${85-s*(y0+y1)/2}) scale(${s})`};
+  // geoVersion marks detail chunks attached to selected.paths in place.
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  },[selected,geoVersion]);
   function tooltip(e:React.PointerEvent<SVGPathElement>,region:Region){
     if(e.pointerType==='touch'||e.buttons)return;
     const width=tooltipRef.current?.offsetWidth??300,height=tooltipRef.current?.offsetHeight??180;
@@ -205,11 +280,11 @@ export default function Atlas(){
       <svg ref={svgRef} className="europe-map" viewBox={`0 0 ${W} ${H}`} tabIndex={0} aria-label="Карта: перетаскивание для перемещения; плюс и минус для масштаба"
         onKeyDown={e=>{if(e.target!==e.currentTarget)return;if(e.key==='+'||e.key==='='){e.preventDefault();api.current?.scale(1.6);}if(e.key==='-'){e.preventDefault();api.current?.scale(1/1.6);}if(e.key==='0'||e.key==='Home'){e.preventDefault();reset();}}}
         onClick={e=>{if(e.target===e.currentTarget){setSelected(null);setHover(null);}}}>
-        <FlagPaintDefs layouts={flagLayouts} prefix={flagPrefix}/>
+        <FlagPaintDefs layouts={flagLayouts} prefix={flagPrefix} tiers={flagTiers}/>
         <g className="map-layer" transform={transform.toString()}>
           <path className="graticule" d={data?.graticule??''}/>
-          <g className="world-land" aria-hidden="true">{data?.world.map((shape,i)=><path key={i} d={visible(shape.bounds)?shape.paths[level]:''}/>)}</g>
-          <g className="regions">{data?.regions.map(region=><path key={region.properties.id} className={`region${flags?.records[flagKey(region)]?' has-flag':flags?.colors?.[flagKey(region)]?' has-color':''}`} data-region-id={region.properties.id} data-country={region.properties.countryCode} data-flag-key={flags?.records[flagKey(region)]?flagKey(region):undefined} style={flags?.records[flagKey(region)]?{fill:`url(#${flagPatternId(flagPrefix,flagKey(region))})`}:flags?.colors?.[flagKey(region)]?{fill:flags.colors[flagKey(region)].color}:undefined} d={visible(region.bounds)?region.paths[level]:''} role="button" tabIndex={visible(region.bounds)?0:-1} aria-label={`${region.properties.name}, ${region.properties.country}`} aria-pressed={selected?.properties.id===region.properties.id}
+          <g className="world-land" aria-hidden="true">{data?.world.map((shape,i)=><path key={i} d={visible(shape.bounds)?pathAt(shape.paths,level):''}/>)}</g>
+          <g className="regions">{data?.regions.map(region=><path key={region.properties.id} className={`region${flags?.records[flagKey(region)]?' has-flag':flags?.colors?.[flagKey(region)]?' has-color':''}`} data-region-id={region.properties.id} data-country={region.properties.countryCode} data-flag-key={flags?.records[flagKey(region)]?flagKey(region):undefined} style={flags?.records[flagKey(region)]?{fill:`url(#${flagPatternId(flagPrefix,flagKey(region))})`}:flags?.colors?.[flagKey(region)]?{fill:flags.colors[flagKey(region)].color}:undefined} d={visible(region.bounds)?pathAt(region.paths,level):''} role="button" tabIndex={visible(region.bounds)?0:-1} aria-label={`${region.properties.name}, ${region.properties.country}`} aria-pressed={selected?.properties.id===region.properties.id}
             onPointerEnter={e=>tooltip(e,region)} onPointerMove={e=>tooltip(e,region)} onPointerLeave={()=>setHover(null)}
             onClick={e=>{e.stopPropagation();setHover(null);setSelected(region);}}
             onFocus={e=>{if(e.currentTarget.matches(':focus-visible')){setSelected(region);api.current?.focus(region);}}}
@@ -229,8 +304,8 @@ export default function Atlas(){
     <Sheet modal={false} open={!!selected} onOpenChange={open=>{if(!open)setSelected(null);}}><SheetContent className="region-sheet" showCloseButton={false} onOpenAutoFocus={e=>e.preventDefault()} onCloseAutoFocus={e=>e.preventDefault()} onInteractOutside={e=>e.preventDefault()}>
       <SheetHeader className="region-sheet-header"><p className="eyebrow">{selected?.properties.sourceLevel==='ADM0'?'ВЫБРАННАЯ СТРАНА':'ВЫБРАННЫЙ РЕГИОН'}</p><SheetTitle>{selected?.properties.name}</SheetTitle><SheetDescription>{selected?regionContext(selected):''}</SheetDescription></SheetHeader>
       <SheetClose asChild><Button variant="ghost" size="icon" className="close-region" aria-label="Снять выбор региона"><X/></Button></SheetClose>
-      {mini&&<svg className="region-silhouette" viewBox="0 0 260 170" aria-hidden="true"><FlagPaintDefs layouts={miniFlags} prefix={flagPrefix+'-mini'}/><path d={mini.d} transform={mini.transform} style={selectedFlag&&selected?{fill:`url(#${flagPatternId(flagPrefix+'-mini',flagKey(selected))})`}:selectedColor?{fill:selectedColor.color}:undefined}/></svg>}
-      {selectedFlag&&<div className="region-flag"><img src={selectedFlag.image} alt={`Флаг ${selectedFlag.name}`}/><span>{selectedFlag.displayVariant||selectedFlag.variant.includes('временная')||selectedFlag.variant.startsWith('Ulster Banner')||selectedFlag.variant.includes('создан для карты')?selectedFlag.variant:'Флаг региона'}</span></div>}
+      {mini&&<svg className="region-silhouette" viewBox="0 0 260 170" aria-hidden="true"><FlagPaintDefs layouts={miniFlags} prefix={flagPrefix+'-mini'} tiers={miniTiers}/><path d={mini.d} transform={mini.transform} style={selectedFlag&&selected?{fill:`url(#${flagPatternId(flagPrefix+'-mini',flagKey(selected))})`}:selectedColor?{fill:selectedColor.color}:undefined}/></svg>}
+      {selectedFlag&&<div className="region-flag"><img src={flagPicture(selectedFlag,256)} alt={`Флаг ${selectedFlag.name}`}/><span>{selectedFlag.displayVariant||selectedFlag.variant.includes('временная')||selectedFlag.variant.startsWith('Ulster Banner')||selectedFlag.variant.includes('создан для карты')?selectedFlag.variant:'Флаг региона'}</span></div>}
       {selected&&<PopulationInfo id={selected.properties.id} data={population} detail/>}
       <Button className="focus-region" onClick={()=>selected&&api.current?.focus(selected)}><Maximize2 size={16}/>Приблизить регион</Button>
     </SheetContent></Sheet>
@@ -240,7 +315,7 @@ export default function Atlas(){
       <div className="sources-body">
         <p>Наведите на регион, чтобы увидеть население и год данных. По клику открывается карточка с датой, источником и пояснениями. На телефоне нажмите на регион. Используйте колесо мыши или кнопки масштаба; на телефоне — жест двумя пальцами.</p>
         <div className="population-sources"><h2>Население</h2><p>Приоритет — данные за 2025 и 2024 годы. Если сопоставимой серии нет, показаны более ранние данные с явной подписью года. Значения относятся к указанной дате; разные страны используют разные определения населения.</p><p>Для составных регионов сложены опубликованные данные входящих территорий. Частичный охват и расхождения статистических границ отмечены в карточке региона. Данные сохранены в карте и доступны без интернета.</p>{population&&<ul>{Object.entries(population.sources).map(([id,s])=><li key={id}>{id==='eurostat'?<span>{s.name}</span>:<a href={s.url} target="_blank" rel="noreferrer">{s.name}</a>}</li>)}</ul>}</div>
-        {flags&&<div className="flag-sources"><h2>Флаги регионов</h2><p>{flags.description} Изображения сохранены в карте и доступны без интернета.</p><ul>{Object.entries(flags.records).map(([key,f])=><li key={key}><img src={f.image} alt=""/><div>{f.sourceUrl?<a href={f.sourceUrl} target="_blank" rel="noreferrer">{f.name}</a>:<span>{f.name}</span>}<span>{f.sourceName} · {f.licenseUrl?<a href={f.licenseUrl} target="_blank" rel="noreferrer">{f.license}</a>:<span>{f.license}</span>}</span>{f.author&&<span>{f.author}</span>}{f.components?.filter(c=>c.sourceUrl!==f.sourceUrl).map(c=><span key={c.sourceUrl}><a href={c.sourceUrl} target="_blank" rel="noreferrer">Дополнительный герб</a> · {c.author} · <a href={c.licenseUrl} target="_blank" rel="noreferrer">{c.license}</a></span>)}</div></li>)}</ul></div>}
+        {flags&&<div className="flag-sources"><h2>Флаги регионов</h2><p>{flags.description} {Object.values(flags.records).some(f=>f.tiers)?'Изображения хранятся вместе с картой и загружаются по мере приближения.':'Изображения сохранены в карте и доступны без интернета.'}</p><ul>{Object.entries(flags.records).map(([key,f])=><li key={key}><img src={flagPicture(f,96)} alt="" loading="lazy" decoding="async"/><div>{f.sourceUrl?<a href={f.sourceUrl} target="_blank" rel="noreferrer">{f.name}</a>:<span>{f.name}</span>}<span>{f.sourceName} · {f.licenseUrl?<a href={f.licenseUrl} target="_blank" rel="noreferrer">{f.license}</a>:<span>{f.license}</span>}</span>{f.author&&<span>{f.author}</span>}{f.components?.filter(c=>c.sourceUrl!==f.sourceUrl).map(c=><span key={c.sourceUrl}><a href={c.sourceUrl} target="_blank" rel="noreferrer">Дополнительный герб</a> · {c.author} · <a href={c.licenseUrl} target="_blank" rel="noreferrer">{c.license}</a></span>)}</div></li>)}</ul></div>}
         <p>На карте представлены страны Европы. Для каждой страны выбран административный уровень, соответствующий её устройству. Ватикан показан целиком; соседние территории показаны серым фоном.</p>
         <p>Словения, Латвия, Литва, Эстония, Черногория, Северная Македония, Люксембург, Косово, Мальта, Исландия, Албания, Андорра, Лихтенштейн, Сан-Марино, Ватикан и Монако показаны цельными странами без внутренних границ. Англия разделена на 48 церемониальных графств; Шотландия, Уэльс и Северная Ирландия показаны целиком.</p>
         <p>Республика Ирландия разделена на Leinster, Connacht, Munster и Ulster. В Ulster входят только Donegal, Cavan и Monaghan; Северная Ирландия остаётся отдельным регионом Великобритании.</p>
