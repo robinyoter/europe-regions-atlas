@@ -861,7 +861,7 @@
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
       "license": "Region outlines: Etalab Open License 2.0; département interior: Eurostat GISCO reuse conditions",
       "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
-      "note": "User-selected historical regions built from whole départements. Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
+      "note": "User-selected historical regions built from whole départements (28 after merging Frankia, Anjou, Occitania and Rhône-Alps). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
     },
     "groups": [
       {
@@ -935,34 +935,18 @@
         "description": "Исторический регион · совпадает с регионом Иль-де-Франс"
       },
       {
-        "key": "ORLEANAIS",
-        "name": "Orléanais",
-        "parent": "FR-CVL",
-        "members": [
-          "FRB02",
-          "FRB05",
-          "FRB06"
-        ],
-        "description": "Исторический регион · Эр и Луар, Луар и Шер, Луаре"
-      },
-      {
-        "key": "TOURAINE",
-        "name": "Touraine",
-        "parent": "FR-CVL",
-        "members": [
-          "FRB04"
-        ],
-        "description": "Исторический регион · департамент Эндр и Луара"
-      },
-      {
-        "key": "BERRY",
-        "name": "Berry",
+        "key": "FRANKIA",
+        "name": "Frankia",
         "parent": "FR-CVL",
         "members": [
           "FRB01",
-          "FRB03"
+          "FRB02",
+          "FRB03",
+          "FRB04",
+          "FRB05",
+          "FRB06"
         ],
-        "description": "Исторический регион · Шер и Эндр"
+        "description": "Орлеане, Турень и Берри · совпадает с регионом Центр — Долина Луары"
       },
       {
         "key": "CHAMPAGNE",
@@ -1023,32 +1007,16 @@
         "description": "Исторический регион · Ду, Юра, Верхняя Сона и Бельфор"
       },
       {
-        "key": "MAINE",
-        "name": "Maine",
-        "parent": "FR-PDL",
-        "members": [
-          "FRG03",
-          "FRG04"
-        ],
-        "description": "Исторический регион · Майенн и Сарта"
-      },
-      {
         "key": "ANJOU",
         "name": "Anjou",
         "parent": "FR-PDL",
         "members": [
-          "FRG02"
+          "FRG01",
+          "FRG02",
+          "FRG03",
+          "FRG04"
         ],
-        "description": "Исторический регион · департамент Мен и Луара"
-      },
-      {
-        "key": "NANTES",
-        "name": "Pays Nantais",
-        "parent": "FR-PDL",
-        "members": [
-          "FRG01"
-        ],
-        "description": "Историческая часть Бретани · департамент Атлантическая Луара"
+        "description": "Анжу, Мэн и Нантская область · Атлантическая Луара, Мен и Луара, Майенн и Сарта"
       },
       {
         "key": "VENDEE",
@@ -1112,8 +1080,8 @@
         "description": "Беарн и Северная Страна Басков · департамент Атлантические Пиренеи"
       },
       {
-        "key": "LANGUEDOC",
-        "name": "Languedoc",
+        "key": "OCCITANIA",
+        "name": "Occitania",
         "parent": "FR-OCC",
         "members": [
           "FRJ11",
@@ -1121,10 +1089,15 @@
           "FRJ13",
           "FRJ14",
           "FRJ21",
+          "FRJ22",
           "FRJ23",
-          "FRJ27"
+          "FRJ24",
+          "FRJ25",
+          "FRJ26",
+          "FRJ27",
+          "FRJ28"
         ],
-        "description": "Исторический регион · Од, Гар, Эро, Лозер, Арьеж, Верхняя Гаронна и Тарн"
+        "description": "Лангедок, Гасконь, Кверси и Руэрг · регион Окситания без Восточных Пиренеев"
       },
       {
         "key": "ROUSSILLON",
@@ -1134,27 +1107,6 @@
           "FRJ15"
         ],
         "description": "Северная Каталония · департамент Восточные Пиренеи"
-      },
-      {
-        "key": "GASCONY",
-        "name": "Gascony",
-        "parent": "FR-OCC",
-        "members": [
-          "FRJ24",
-          "FRJ26"
-        ],
-        "description": "Историческая Гасконь: Арманьяк и Бигорр · Жер и Верхние Пиренеи"
-      },
-      {
-        "key": "UPPER-GUYENNE",
-        "name": "Upper Guyenne",
-        "parent": "FR-OCC",
-        "members": [
-          "FRJ22",
-          "FRJ25",
-          "FRJ28"
-        ],
-        "description": "Кверси и Руэрг · Аверон, Ло, Тарн и Гаронна"
       },
       {
         "key": "AUVERGNE",
@@ -1177,24 +1129,18 @@
         "description": "Исторический регион · департамент Алье"
       },
       {
-        "key": "LYONNAIS",
-        "name": "Lyonnais",
+        "key": "RHONE-ALPS",
+        "name": "Rhône-Alps",
         "parent": "FR-ARA",
         "members": [
+          "FRK21",
+          "FRK22",
+          "FRK23",
+          "FRK24",
           "FRK25",
           "FRK26"
         ],
-        "description": "Лионне, Форе и Божоле · Луара и Рона"
-      },
-      {
-        "key": "DAUPHINE",
-        "name": "Dauphiné",
-        "parent": "FR-ARA",
-        "members": [
-          "FRK23",
-          "FRK24"
-        ],
-        "description": "Исторический регион · Дром и Изер"
+        "description": "Лионне, Бресс, Дофине и Виваре · Эн, Ардеш, Дром, Изер, Луара и Рона"
       },
       {
         "key": "SAVOY",
@@ -1205,24 +1151,6 @@
           "FRK28"
         ],
         "description": "Исторический регион · Савойя и Верхняя Савойя"
-      },
-      {
-        "key": "VIVARAIS",
-        "name": "Vivarais",
-        "parent": "FR-ARA",
-        "members": [
-          "FRK22"
-        ],
-        "description": "Исторический регион · департамент Ардеш"
-      },
-      {
-        "key": "BRESSE",
-        "name": "Bresse",
-        "parent": "FR-ARA",
-        "members": [
-          "FRK21"
-        ],
-        "description": "Бресс, Бюже, Домб и Жекс · департамент Эн"
       },
       {
         "key": "PROVENCE",

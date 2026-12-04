@@ -4,8 +4,8 @@ import {geoArea,geoContains} from 'd3';
 
 const data=JSON.parse(await fs.readFile('public/data/regions.geojson','utf8'));
 const sources=JSON.parse(await fs.readFile('public/data/sources.json','utf8'));
-assert.equal(data.features.length,466);
-assert.equal(new Set(data.features.map(f=>f.properties.id)).size,466);
+assert.equal(data.features.length,457);
+assert.equal(new Set(data.features.map(f=>f.properties.id)).size,457);
 assert.equal(sources.sources.length,46);
 for(const source of sources.sources)assert.equal(data.features.filter(f=>f.properties.countryCode===source.iso).length,source.units,source.iso);
 for(const f of data.features){
@@ -39,7 +39,7 @@ for(const [iso,points]of Object.entries({
 for(const point of [[33.522,44.60],[33.595,44.50],[33.538,44.777],[34.10,44.95],[34.157,44.501],[36.47,45.36]])contains(point,p=>p.id==='UKR-CRIMEA','Crimea '+point);
 for(const point of [[33.0,44.7],[34.5,44.0],[3.2,60.4]])assert.equal(hits(point).length,0,'Sea must not be selectable '+point);
 contains([19.04,47.5],p=>p.name==='Budapest','Budapest enclave');
-for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:37}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
+for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:28}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
 for(const [name,point]of [
   ['Bohemia',[14.421,50.088]],['Bohemia',[15.585,49.607]],['Moravia',[16.608,49.196]],['Moravia',[15.434,49.082]],
   ['Moravia',[15.590,49.396]],['Moravia',[16.468,49.758]],['Czech Silesia',[17.902,49.938]],['Czech Silesia',[17.205,50.229]],
@@ -72,21 +72,21 @@ for(const [id,point]of [
  // French historical regions: prefectures and main towns.
  ['FRA-FLANDERS',[3.063,50.637]],['FRA-ARTOIS',[2.777,50.291]],['FRA-ARTOIS',[1.858,50.951]],['FRA-PICARDY',[2.296,49.894]],
  ['FRA-PICARDY',[2.08,49.43]],['FRA-PICARDY',[3.62,49.564]],['FRA-NORMANDY',[1.099,49.443]],['FRA-BRITTANY',[-1.678,48.117]],
- ['FRA-ILE-DE-FRANCE',[2.352,48.857]],['FRA-ORLEANAIS',[1.909,47.902]],['FRA-ORLEANAIS',[1.489,48.446]],['FRA-ORLEANAIS',[1.335,47.586]],
- ['FRA-TOURAINE',[0.689,47.394]],['FRA-BERRY',[2.398,47.081]],['FRA-BERRY',[1.69,46.81]],['FRA-CHAMPAGNE',[4.031,49.258]],
+ ['FRA-ILE-DE-FRANCE',[2.352,48.857]],['FRA-FRANKIA',[1.909,47.902]],['FRA-FRANKIA',[1.489,48.446]],['FRA-FRANKIA',[1.335,47.586]],
+ ['FRA-FRANKIA',[0.689,47.394]],['FRA-FRANKIA',[2.398,47.081]],['FRA-FRANKIA',[1.69,46.81]],['FRA-CHAMPAGNE',[4.031,49.258]],
  ['FRA-CHAMPAGNE',[4.074,48.297]],['FRA-CHAMPAGNE',[4.72,49.77]],['FRA-LORRAINE',[6.184,48.692]],['FRA-LORRAINE',[6.176,49.119]],
  ['FRA-ALSACE',[7.752,48.573]],['FRA-ALSACE',[7.339,47.75]],['FRA-BURGUNDY',[5.041,47.322]],['FRA-BURGUNDY',[3.159,46.99]],
- ['FRA-BURGUNDY',[3.57,47.8]],['FRA-FRANCHE-COMTE',[6.024,47.238]],['FRA-FRANCHE-COMTE',[6.863,47.638]],['FRA-MAINE',[0.199,48.006]],
- ['FRA-MAINE',[-0.77,48.07]],['FRA-ANJOU',[-0.554,47.478]],['FRA-NANTES',[-1.554,47.218]],['FRA-VENDEE',[-1.426,46.67]],
+ ['FRA-BURGUNDY',[3.57,47.8]],['FRA-FRANCHE-COMTE',[6.024,47.238]],['FRA-FRANCHE-COMTE',[6.863,47.638]],['FRA-ANJOU',[0.199,48.006]],
+ ['FRA-ANJOU',[-0.77,48.07]],['FRA-ANJOU',[-0.554,47.478]],['FRA-ANJOU',[-1.554,47.218]],['FRA-VENDEE',[-1.426,46.67]],
  ['FRA-POITOU',[0.34,46.58]],['FRA-POITOU',[-0.459,46.323]],['FRA-CHARENTES',[-1.152,46.16]],['FRA-CHARENTES',[0.156,45.648]],
  ['FRA-LIMOUSIN',[1.261,45.833]],['FRA-GUYENNE',[-0.579,44.837]],['FRA-GUYENNE',[0.721,45.184]],['FRA-GUYENNE',[0.62,44.2]],
- ['FRA-GUYENNE',[-0.5,43.89]],['FRA-BEARN-BASQUE',[-0.37,43.295]],['FRA-BEARN-BASQUE',[-1.474,43.493]],['FRA-LANGUEDOC',[1.444,43.604]],
- ['FRA-LANGUEDOC',[3.877,43.611]],['FRA-LANGUEDOC',[4.36,43.837]],['FRA-LANGUEDOC',[2.353,43.213]],['FRA-LANGUEDOC',[3.5,44.518]],
- ['FRA-LANGUEDOC',[1.6,42.965]],['FRA-LANGUEDOC',[2.148,43.929]],['FRA-ROUSSILLON',[2.895,42.699]],['FRA-GASCONY',[0.586,43.646]],
- ['FRA-GASCONY',[0.078,43.233]],['FRA-UPPER-GUYENNE',[1.441,44.448]],['FRA-UPPER-GUYENNE',[2.575,44.35]],['FRA-UPPER-GUYENNE',[1.355,44.018]],
+ ['FRA-GUYENNE',[-0.5,43.89]],['FRA-BEARN-BASQUE',[-0.37,43.295]],['FRA-BEARN-BASQUE',[-1.474,43.493]],['FRA-OCCITANIA',[1.444,43.604]],
+ ['FRA-OCCITANIA',[3.877,43.611]],['FRA-OCCITANIA',[4.36,43.837]],['FRA-OCCITANIA',[2.353,43.213]],['FRA-OCCITANIA',[3.5,44.518]],
+ ['FRA-OCCITANIA',[1.6,42.965]],['FRA-OCCITANIA',[2.148,43.929]],['FRA-ROUSSILLON',[2.895,42.699]],['FRA-OCCITANIA',[0.586,43.646]],
+ ['FRA-OCCITANIA',[0.078,43.233]],['FRA-OCCITANIA',[1.441,44.448]],['FRA-OCCITANIA',[2.575,44.35]],['FRA-OCCITANIA',[1.355,44.018]],
  ['FRA-AUVERGNE',[3.087,45.778]],['FRA-AUVERGNE',[2.445,44.927]],['FRA-AUVERGNE',[3.885,45.043]],['FRA-BOURBONNAIS',[3.333,46.566]],
- ['FRA-LYONNAIS',[4.835,45.764]],['FRA-LYONNAIS',[4.387,45.434]],['FRA-DAUPHINE',[5.724,45.188]],['FRA-DAUPHINE',[4.892,44.933]],
- ['FRA-SAVOY',[5.917,45.564]],['FRA-SAVOY',[6.129,45.899]],['FRA-VIVARAIS',[4.6,44.735]],['FRA-BRESSE',[5.225,46.205]],
+ ['FRA-RHONE-ALPS',[4.835,45.764]],['FRA-RHONE-ALPS',[4.387,45.434]],['FRA-RHONE-ALPS',[5.724,45.188]],['FRA-RHONE-ALPS',[4.892,44.933]],
+ ['FRA-SAVOY',[5.917,45.564]],['FRA-SAVOY',[6.129,45.899]],['FRA-RHONE-ALPS',[4.6,44.735]],['FRA-RHONE-ALPS',[5.225,46.205]],
  ['FRA-PROVENCE',[5.43,43.31]],['FRA-PROVENCE',[4.806,43.949]],['FRA-PROVENCE',[6.079,44.559]],['FRA-PROVENCE',[5.93,43.124]],
  ['FRA-NICE',[7.262,43.71]],['FRA-CORSICA',[8.738,41.919]],
 ])contains(point,p=>p.id===id,id+' '+point);
@@ -108,4 +108,4 @@ const crimea=data.features.find(f=>f.properties.id==='UKR-CRIMEA');
 const crimeaArea=geoArea(crimea)*6371.0088**2;
 // Former bounds: Crimea 24,500–27,000 km² plus Sevastopol 750–1,000 km², land only.
 assert.ok(crimeaArea>25250&&crimeaArea<28000,'Crimea with Sevastopol must be land area, without territorial waters');
-console.log(JSON.stringify({regions:466,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
+console.log(JSON.stringify({regions:457,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));

@@ -4,7 +4,7 @@
 
 Обновление 4 декабря 2026: 27 единиц Украины (24 области, АР Крым, Киев и Севастополь) объединены в 13 исторических регионов. Всего на карте 442 региона и 46 стран.
 
-Обновление 4 декабря 2026: 13 регионов Франции заменены 37 историческими регионами из целых департаментов. Всего на карте 466 регионов и 46 стран.
+Обновление 4 декабря 2026: 13 регионов Франции заменены 28 историческими регионами из целых департаментов. Всего на карте 457 регионов и 46 стран.
 
 | Страна | Деление |
 | --- | --- |
@@ -17,7 +17,7 @@
 | Мальта | Одна страна, включая Гозо и Комино |
 | Португалия | Norte, Centro, Lisboa, Alentejo, Algarve, Açores, Madeira |
 | Хорватия | Istria, Kvarner, Dalmatia, Slavonia, Continental Croatia |
-| Франция | Flanders, Artois, Picardy, Normandy, Brittany, Île-de-France, Orléanais, Touraine, Berry, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Maine, Anjou, Pays Nantais, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Languedoc, Roussillon, Gascony, Upper Guyenne, Auvergne, Bourbonnais, Lyonnais, Dauphiné, Savoy, Vivarais, Bresse, Provence, County of Nice, Corsica |
+| Франция | Flanders, Artois, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Bourbonnais, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
 | Украина | Galicia, Volhynia, Podolia, Bukovina, Zakarpattia, Siveria, Sloboda Ukraine, Dnieper Ukraine, Kyiv, Donbas, Zaporizhzhia, Chornomorya, Crimea |
 
 Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения границы и записи населения остальных 42 стран проверены по SHA-256 и сохранены.
@@ -122,7 +122,7 @@ Strandzha и побережье объединены, поскольку оба 
 
 ## Франция
 
-Деление выбрано пользователем. Каждый исторический регион собран из целых департаментов (NUTS 3) и полностью лежит внутри одного нынешнего региона. Поэтому статистику по департаментам можно складывать и в исторические, и в нынешние регионы без пересчёта. Bretagne, Normandie, Île-de-France и Corse близки к одноимённым историческим провинциям; их контуры не изменены, обновлены только английские названия.
+Деление выбрано пользователем и затем укрупнено по его просьбе: Орлеане, Турень и Берри объединены в Frankia; Мэн, Анжу и Нантская область — в Anjou; Лангедок, Гасконь и Верхняя Гиень — в Occitania; Лионне, Бресс, Дофине и Виваре — в Rhône-Alps. Каждый исторический регион собран из целых департаментов (NUTS 3) и полностью лежит внутри одного нынешнего региона. Поэтому статистику по департаментам можно складывать и в исторические, и в нынешние регионы без пересчёта. Bretagne, Normandie, Île-de-France и Corse близки к одноимённым историческим провинциям; их контуры не изменены, обновлены только английские названия. Frankia совпадает с Centre-Val de Loire, поэтому её контур тоже прежний.
 
 Внешние границы нынешних регионов сохранены из прежнего слоя (IGN Admin Express через geoBoundaries). Внутри региона границы между историческими частями проведены по департаментам Eurostat GISCO NUTS 2024 (1:1 000 000). Расхождения двух источников у границ региона (от 32 до 116 км² на регион) отнесены к ближайшей части, площадь каждого нынешнего региона сохранена.
 
@@ -134,43 +134,35 @@ Strandzha и побережье объединены, поскольку оба 
 | Normandie | Normandy | Calvados, Manche, Orne, Eure, Seine-Maritime |
 | Bretagne | Brittany | Côtes-d’Armor, Finistère, Ille-et-Vilaine, Morbihan |
 | Île-de-France | Île-de-France | Paris, Seine-et-Marne, Yvelines, Essonne, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne, Val-d’Oise |
-| Centre-Val de Loire | Orléanais | Eure-et-Loir, Loir-et-Cher, Loiret |
-| Centre-Val de Loire | Touraine | Indre-et-Loire |
-| Centre-Val de Loire | Berry | Cher, Indre |
+| Centre-Val de Loire | Frankia | Cher, Eure-et-Loir, Indre, Indre-et-Loire, Loir-et-Cher, Loiret |
 | Grand Est | Champagne | Ardennes, Aube, Marne, Haute-Marne |
 | Grand Est | Lorraine | Meurthe-et-Moselle, Meuse, Moselle, Vosges |
 | Grand Est | Alsace | Bas-Rhin, Haut-Rhin |
 | Bourgogne-Franche-Comté | Burgundy | Côte-d’Or, Nièvre, Saône-et-Loire, Yonne |
 | Bourgogne-Franche-Comté | Franche-Comté | Doubs, Jura, Haute-Saône, Territoire de Belfort |
-| Pays de la Loire | Maine | Mayenne, Sarthe |
-| Pays de la Loire | Anjou | Maine-et-Loire |
-| Pays de la Loire | Pays Nantais | Loire-Atlantique |
+| Pays de la Loire | Anjou | Loire-Atlantique, Maine-et-Loire, Mayenne, Sarthe |
 | Pays de la Loire | Vendée | Vendée |
 | Nouvelle-Aquitaine | Poitou | Deux-Sèvres, Vienne |
 | Nouvelle-Aquitaine | Charentes | Charente, Charente-Maritime |
 | Nouvelle-Aquitaine | Limousin | Corrèze, Creuse, Haute-Vienne |
 | Nouvelle-Aquitaine | Guyenne | Dordogne, Gironde, Landes, Lot-et-Garonne |
 | Nouvelle-Aquitaine | Béarn and Basque Country | Pyrénées-Atlantiques |
-| Occitanie | Languedoc | Aude, Gard, Hérault, Lozère, Ariège, Haute-Garonne, Tarn |
+| Occitanie | Occitania | Ariège, Aude, Aveyron, Gard, Haute-Garonne, Gers, Hérault, Lot, Lozère, Hautes-Pyrénées, Tarn, Tarn-et-Garonne |
 | Occitanie | Roussillon | Pyrénées-Orientales |
-| Occitanie | Gascony | Gers, Hautes-Pyrénées |
-| Occitanie | Upper Guyenne | Aveyron, Lot, Tarn-et-Garonne |
 | Auvergne-Rhône-Alpes | Auvergne | Cantal, Haute-Loire, Puy-de-Dôme |
 | Auvergne-Rhône-Alpes | Bourbonnais | Allier |
-| Auvergne-Rhône-Alpes | Lyonnais | Loire, Rhône |
-| Auvergne-Rhône-Alpes | Dauphiné | Drôme, Isère |
+| Auvergne-Rhône-Alpes | Rhône-Alps | Ain, Ardèche, Drôme, Isère, Loire, Rhône |
 | Auvergne-Rhône-Alpes | Savoy | Savoie, Haute-Savoie |
-| Auvergne-Rhône-Alpes | Vivarais | Ardèche |
-| Auvergne-Rhône-Alpes | Bresse | Ain |
 | Provence-Alpes-Côte d'Azur | Provence | Alpes-de-Haute-Provence, Hautes-Alpes, Bouches-du-Rhône, Var, Vaucluse |
 | Provence-Alpes-Côte d'Azur | County of Nice | Alpes-Maritimes |
 | Corse | Corsica | Corse-du-Sud, Haute-Corse |
 
 Исторические провинции не совпадают с департаментами точно, а часть провинций разделена границами нынешних регионов. Поэтому:
 
-- Атлантическая Луара (исторически Бретань) не присоединена к Brittany: она в Pays de la Loire. Она показана отдельно как Pays Nantais. Вандея, бывший Нижний Пуату, тоже показана отдельно.
+- Атлантическая Луара (исторически Бретань) не присоединена к Brittany: она в Pays de la Loire. Вместе с Мэном она вошла в Anjou. Вандея, бывший Нижний Пуату, показана отдельно.
 - Верхние Альпы исторически относились к Дофине, но находятся в Provence-Alpes-Côte d'Azur и включены в Provence.
-- Ланды исторически гасконские, но вместе с Перигором, Бордле и Ажене входят в Guyenne: Гасконь в рамках Occitanie представлена Жером и Верхними Пиренеями (Арманьяк и Бигорр, центр — Ош).
-- Upper Guyenne — провинциальное собрание Верхней Гиени 1779 года: Кверси и Руэрг.
+- Ланды исторически гасконские, но находятся в Nouvelle-Aquitaine и вместе с Перигором, Бордле и Ажене входят в Guyenne. Гасконская часть Occitanie (Жер и Верхние Пиренеи — Арманьяк и Бигорр) вошла в Occitania.
+- Occitania объединяет Лангедок, Гасконь и Верхнюю Гиень (Кверси и Руэрг) — весь регион Occitanie, кроме Восточных Пиренеев (Roussillon).
+- Frankia — Орлеане, Турень и Берри, ядро королевского домена Капетингов. Rhône-Alps — Лионне, Бресс, Дофине и Виваре.
 - Приморские Альпы к западу от Вара исторически были частью Прованса; департамент целиком показан как County of Nice.
-- Йонна и Ньевр включены в Burgundy, Арьеж (графство Фуа) — в Languedoc, Верхняя Луара (Веле) — в Auvergne.
+- Йонна и Ньевр включены в Burgundy, Арьеж (графство Фуа) — в Occitania, Верхняя Луара (Веле) — в Auvergne.
