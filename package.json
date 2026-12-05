@@ -18,6 +18,7 @@
     "data:regions": "node scripts/custom-regions.mjs",
     "data:check": "node scripts/check-geography.mjs",
     "data:check:population": "node scripts/check-population.mjs",
+    "data:check:gdp": "node scripts/check-gdp.mjs",
     "data:flags": "node scripts/prepare-flags.mjs",
     "export:html": "node scripts/export-standalone.mjs",
     "export:site": "node scripts/export-site.mjs",
