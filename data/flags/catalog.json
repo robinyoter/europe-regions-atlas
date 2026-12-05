@@ -3198,65 +3198,22 @@
     },
     "GBR-ENG-WESTERN-HOME-COUNTIES": {
       "name": "Western Home Counties",
-      "file": "flags/gb/GBR-ENG-WESTERN-HOME-COUNTIES.png",
-      "variant": "Флаг шести графств · создан для карты",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Surrey.svg",
+      "file": "flags/gb/GBR-ENG-WESTERN-HOME-COUNTIES.svg",
+      "variant": "Неофициальный флаг · выбран для карты",
+      "displayVariant": true,
+      "sourceUrl": "",
       "downloadUrl": null,
-      "sourceName": "Wikimedia Commons",
-      "author": "Авторы флагов графств; композиция для карты",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceName": "Образец, предоставленный пользователем",
+      "author": "Перерисовано для карты в SVG",
+      "license": "Простая геометрическая композиция",
+      "licenseUrl": "",
       "retrieved": "2026-12-05",
       "sourceUpdated": "2026-12-05T00:00:00Z",
-      "width": 1500,
-      "height": 900,
-      "format": "png",
-      "sha256": "cf99826aa422b2ec67dab563a55945a3a8ad21596f3cb9b043510b10f23c47ab",
-      "processing": "Неофициальный флаг создан для карты. Поле 3×2 из флагов шести графств, разделённых золотыми полосами: Суррей, Беркшир, Оксфордшир (верхний ряд), Бакингемшир, Бедфордшир, Хартфордшир (нижний ряд).",
-      "components": [
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Surrey.svg",
-          "author": "Hogweard",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-          "sha256": "a37064650615aa31b73d86db4d271031ce48cb6c7f8542ceda2e5fcfeb2eb386"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Berkshire.svg",
-          "author": "The Flag Institute Vexilo Hogweard",
-          "license": "Public domain",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Berkshire.svg",
-          "sha256": "13ad6c05dee00fde4688083c952c4edaa0cc13f1544d4a4fcfc386b8f4b76134"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Oxfordshire.svg",
-          "author": "Vexilo",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "sha256": "85c3a1e01e05938728872ea21e8f6055d7764ac777138bdfa15294196d8a07dd"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Buckinghamshire.svg",
-          "author": "The Flag Institute",
-          "license": "Attribution",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Buckinghamshire.svg",
-          "sha256": "23e3ed4c07b432e75907549cceb11da73884abe56a6341bc2b6361925b90e845"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedfordshire_County_Flag.svg",
-          "author": "Hogweard",
-          "license": "Public domain",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bedfordshire_County_Flag.svg",
-          "sha256": "443cfa16de698cdec29ac6ebf86d49d24678cb00357827cd3b980dfba96ac11b"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:County_Flag_of_Hertfordshire.svg",
-          "author": "FlagOfHertfordshire.PNG : The College of Arms derivative work: Malyszkz ( talk )",
-          "license": "Public domain",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:County_Flag_of_Hertfordshire.svg",
-          "sha256": "8882bd25c26d24cc382167ac8eafd7187dd3a09815101e3b520ba0c4ea7876a6"
-        }
-      ]
+      "width": 745,
+      "height": 433,
+      "format": "svg",
+      "sha256": "f4c10ec04d9fd02cb0f1589a35525cd2c9f6760ecd7cbbcc5be3c876d2ce32ce",
+      "processing": "Флаг по образцу пользователя (data/flags/coat-sources/gb/western-home-counties-user-reference.png): тёмно-синее поле с шестью золотыми звёздами (по числу графств), кремовая волна и зелёная нижняя часть. Перерисован в векторе по замерам образца: цвета #173b59, #e5be63, #f2f0df и #397451, положение звёзд и форма волны как у образца. Заменил прежнее полотнище из флагов шести графств."
     },
     "GBR-ENG-YORKSHIRE": {
       "name": "Yorkshire",
