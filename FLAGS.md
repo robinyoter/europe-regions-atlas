@@ -307,3 +307,19 @@
 
 Знамёна собраны так же, как датские: фигуры гербов вырезаны по цвету без контура щита (у Саво и Карелии — без короны над щитом) из PNG-версий SVG шириной 1920 пикселей и перенесены на полотнище 3:2 цвета поля. Исходные вырезки лежат в `data/flags/coat-sources/fi/` и `data/flags/coat-sources/no/`. Сборка: `npm run data:heraldic-flags -- FIN-SAVONIA FIN-KARELIA NOR-VIKEN NOR-HALOGALAND`. Итого 427 флагов и одна пастельная заливка (Кварнер).
 
+
+## Англия: объединённые графства
+
+5 декабря 2026 года 15 церемониальных графств Англии объединены в четыре региона, а метрополитенское графство West Midlands переименовано в Birmingham. Шестнадцать прежних флагов графств удалены из каталога; на карте 416 флагов и одна пастельная заливка (Кварнер).
+
+| Регион | Флаг | Автор и лицензия |
+| --- | --- | --- |
+| Sussex | Флаг Сассекса: шесть золотых ласточек (мартлетов) на синем — герб графства, известный с 1611 года | Unknown author, Public domain |
+| Yorkshire | Флаг Йоркшира: белая роза на голубом | The Yorkshire Ridings Society and The Flag Institute, Public domain |
+| West Country | Флаг Уэссекса: золотой виверн на красном | 121.92.79.135, CC BY-SA 3.0 |
+| West Midlands | Флаг Мерсии: золотой косой крест на синем, в виде из UK Flags Register | Hogweard, Public domain |
+| Birmingham | Флаг города Бирмингем — знамя герба города (с 1976 года) | JimmyGuano, CC0 |
+
+- Gloucestershire, Wiltshire и Dorset — земли исторического королевства Уэссекс, а Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire и Warwickshire — Мерсии, поэтому для новых регионов выбраны флаги этих королевств. В карточке у West Country, West Midlands и Birmingham указано название флага («Flag of Wessex», «Flag of Mercia», «Flag of the City of Birmingham»), потому что это не собственные флаги регионов.
+- Birmingham вместо флага метрополитенского графства West Midlands получил флаг города, по новому названию региона.
+- Изображения — стандартные PNG-версии SVG-оригиналов шириной 1280 пикселей из Wikimedia Commons, без изменений.

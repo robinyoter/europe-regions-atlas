@@ -2908,6 +2908,30 @@
       "perCapita": 88343,
       "populationYear": 2025
     },
+    "GBR-ENG-BIRMINGHAM": {
+      "value": 139638700000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "ons-regional"
+      ],
+      "share": 0.034803,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "E08000025",
+        "E08000026",
+        "E08000027",
+        "E08000028",
+        "E08000029",
+        "E08000030",
+        "E08000031"
+      ],
+      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
+      "perCapita": 46128,
+      "populationYear": 2025
+    },
     "GBR-ENG-BRISTOL": {
       "value": 34674600000,
       "year": 2025,
@@ -2966,27 +2990,6 @@
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
       "perCapita": 63702,
-      "populationYear": 2025
-    },
-    "GBR-ENG-CHESHIRE": {
-      "value": 76564200000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.019083,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000006",
-        "E06000007",
-        "E06000049",
-        "E06000050"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 66766,
       "populationYear": 2025
     },
     "GBR-ENG-CITY-OF-LONDON": {
@@ -3098,25 +3101,6 @@
       "perCapita": 45488,
       "populationYear": 2025
     },
-    "GBR-ENG-DORSET": {
-      "value": 36730600000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.009155,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000058",
-        "E06000059"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 46094,
-      "populationYear": 2025
-    },
     "GBR-ENG-DURHAM": {
       "value": 35426200000,
       "year": 2025,
@@ -3138,48 +3122,6 @@
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024. Stockton-on-Tees is split between regions in proportion to population.",
       "perCapita": 39626,
       "populationYear": 2024
-    },
-    "GBR-ENG-EAST-RIDING-OF-YORKSHIRE": {
-      "value": 27691100000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.006902,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000010",
-        "E06000011"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 43705,
-      "populationYear": 2025
-    },
-    "GBR-ENG-EAST-SUSSEX": {
-      "value": 39479900000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.00984,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000043",
-        "E07000061",
-        "E07000062",
-        "E07000063",
-        "E07000064",
-        "E07000065"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 46665,
-      "populationYear": 2025
     },
     "GBR-ENG-ESSEX": {
       "value": 89019700000,
@@ -3210,30 +3152,6 @@
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
       "perCapita": 45816,
-      "populationYear": 2025
-    },
-    "GBR-ENG-GLOUCESTERSHIRE": {
-      "value": 66065200000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.016466,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000025",
-        "E07000078",
-        "E07000079",
-        "E07000080",
-        "E07000081",
-        "E07000082",
-        "E07000083"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 67366,
       "populationYear": 2025
     },
     "GBR-ENG-GREATER-LONDON": {
@@ -3340,24 +3258,6 @@
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
       "perCapita": 60279,
-      "populationYear": 2025
-    },
-    "GBR-ENG-HEREFORDSHIRE": {
-      "value": 8626900000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.00215,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000019"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 44806,
       "populationYear": 2025
     },
     "GBR-ENG-HERTFORDSHIRE": {
@@ -3563,29 +3463,6 @@
       "perCapita": 42851,
       "populationYear": 2025
     },
-    "GBR-ENG-NORTH-YORKSHIRE": {
-      "value": 57502100000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.014332,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000002",
-        "E06000003",
-        "E06000004",
-        "E06000014",
-        "E06000065"
-      ],
-      "coverage": "approximate",
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024. Stockton-on-Tees is split between regions in proportion to population.",
-      "perCapita": 47862,
-      "populationYear": 2024
-    },
     "GBR-ENG-NORTHAMPTONSHIRE": {
       "value": 39830800000,
       "year": 2025,
@@ -3688,25 +3565,6 @@
       "perCapita": 44096,
       "populationYear": 2025
     },
-    "GBR-ENG-SHROPSHIRE": {
-      "value": 23715200000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.005911,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000020",
-        "E06000051"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 44532,
-      "populationYear": 2025
-    },
     "GBR-ENG-SOMERSET": {
       "value": 45295800000,
       "year": 2025,
@@ -3725,53 +3583,6 @@
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
       "perCapita": 44450,
-      "populationYear": 2025
-    },
-    "GBR-ENG-SOUTH-YORKSHIRE": {
-      "value": 59535000000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.014838,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E08000016",
-        "E08000017",
-        "E08000018",
-        "E08000019"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 41503,
-      "populationYear": 2025
-    },
-    "GBR-ENG-STAFFORDSHIRE": {
-      "value": 51170500000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.012754,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000021",
-        "E07000192",
-        "E07000193",
-        "E07000194",
-        "E07000195",
-        "E07000196",
-        "E07000197",
-        "E07000198",
-        "E07000199"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 43169,
       "populationYear": 2025
     },
     "GBR-ENG-SUFFOLK": {
@@ -3824,6 +3635,36 @@
       "perCapita": 69902,
       "populationYear": 2025
     },
+    "GBR-ENG-SUSSEX": {
+      "value": 87602200000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "ons-regional"
+      ],
+      "share": 0.021834,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "E06000043",
+        "E07000061",
+        "E07000062",
+        "E07000063",
+        "E07000064",
+        "E07000065",
+        "E07000223",
+        "E07000224",
+        "E07000225",
+        "E07000226",
+        "E07000227",
+        "E07000228",
+        "E07000229"
+      ],
+      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
+      "perCapita": 49569,
+      "populationYear": 2025
+    },
     "GBR-ENG-TYNE-AND-WEAR": {
       "value": 56893700000,
       "year": 2025,
@@ -3846,8 +3687,8 @@
       "perCapita": 48335,
       "populationYear": 2025
     },
-    "GBR-ENG-WARWICKSHIRE": {
-      "value": 42442600000,
+    "GBR-ENG-WEST-COUNTRY": {
+      "value": 150042300000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -3855,120 +3696,58 @@
         "imf",
         "ons-regional"
       ],
-      "share": 0.010578,
+      "share": 0.037396,
       "shareYear": 2024,
       "statisticalCodes": [
+        "E06000025",
+        "E06000030",
+        "E06000054",
+        "E06000058",
+        "E06000059",
+        "E07000078",
+        "E07000079",
+        "E07000080",
+        "E07000081",
+        "E07000082",
+        "E07000083"
+      ],
+      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
+      "perCapita": 58858,
+      "populationYear": 2025
+    },
+    "GBR-ENG-WEST-MIDLANDS": {
+      "value": 231891900000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "ons-regional"
+      ],
+      "share": 0.057796,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "E06000006",
+        "E06000007",
+        "E06000019",
+        "E06000020",
+        "E06000021",
+        "E06000049",
+        "E06000050",
+        "E06000051",
+        "E07000192",
+        "E07000193",
+        "E07000194",
+        "E07000195",
+        "E07000196",
+        "E07000197",
+        "E07000198",
+        "E07000199",
         "E07000218",
         "E07000219",
         "E07000220",
         "E07000221",
-        "E07000222"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 65902,
-      "populationYear": 2025
-    },
-    "GBR-ENG-WEST-MIDLANDS": {
-      "value": 139638700000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.034803,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E08000025",
-        "E08000026",
-        "E08000027",
-        "E08000028",
-        "E08000029",
-        "E08000030",
-        "E08000031"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 46128,
-      "populationYear": 2025
-    },
-    "GBR-ENG-WEST-SUSSEX": {
-      "value": 48122300000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.011994,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E07000223",
-        "E07000224",
-        "E07000225",
-        "E07000226",
-        "E07000227",
-        "E07000228",
-        "E07000229"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 52236,
-      "populationYear": 2025
-    },
-    "GBR-ENG-WEST-YORKSHIRE": {
-      "value": 121335100000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.030241,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E08000032",
-        "E08000033",
-        "E08000034",
-        "E08000035",
-        "E08000036"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 50049,
-      "populationYear": 2025
-    },
-    "GBR-ENG-WILTSHIRE": {
-      "value": 47246500000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.011776,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000030",
-        "E06000054"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 61226,
-      "populationYear": 2025
-    },
-    "GBR-ENG-WORCESTERSHIRE": {
-      "value": 29372400000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.007321,
-      "shareYear": 2024,
-      "statisticalCodes": [
+        "E07000222",
         "E07000234",
         "E07000235",
         "E07000236",
@@ -3977,7 +3756,41 @@
         "E07000239"
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 47055,
+      "perCapita": 53612,
+      "populationYear": 2025
+    },
+    "GBR-ENG-YORKSHIRE": {
+      "value": 266063300000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "ons-regional"
+      ],
+      "share": 0.066313,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "E06000002",
+        "E06000003",
+        "E06000004",
+        "E06000010",
+        "E06000011",
+        "E06000014",
+        "E06000065",
+        "E08000016",
+        "E08000017",
+        "E08000018",
+        "E08000019",
+        "E08000032",
+        "E08000033",
+        "E08000034",
+        "E08000035",
+        "E08000036"
+      ],
+      "coverage": "approximate",
+      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024. Stockton-on-Tees is split between regions in proportion to population.",
+      "perCapita": 46723,
       "populationYear": 2025
     },
     "GBR-SCT-ALBA": {

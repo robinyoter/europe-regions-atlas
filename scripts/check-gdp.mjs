@@ -48,7 +48,7 @@ export async function checkGdp(){
   assert.ok(Math.abs(total('UKR')-crimea.value-occupied-data.national.UKR)<=2e6,'Ukraine without Crimea and occupied parts = IMF Ukraine');
   const iso=code=>data.records[geo.features.find(f=>f.properties.isoCode===code).properties.id];
   assert.ok(iso('RU-MOW').value>iso('RU-SPE').value&&iso('RU-SPE').value>iso('RU-MOS').value,'Moscow > Saint Petersburg > Moscow Oblast');
-  assert.ok(data.records['GBR-ENG-GREATER-LONDON'].value>data.records['GBR-ENG-WEST-MIDLANDS'].value);
+  assert.ok(data.records['GBR-ENG-GREATER-LONDON'].value>data.records['GBR-ENG-BIRMINGHAM'].value);
   assert.equal(data.records['VAT-52476719B53484862947726'].value,null);
   return {regions:ids.length,methods,approximate:Object.values(data.records).filter(g=>g.coverage).length,sources:Object.keys(data.sources).length};
 }

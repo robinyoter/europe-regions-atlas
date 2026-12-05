@@ -16,6 +16,8 @@
 
 Обновление 5 декабря 2026: 19 регионов Финляндии заменены девятью историческими провинциями — Lapland (современная область без изменений), Ostrobothnia, Karelia, Savonia, Tavastia, Satakunta, Finland Proper, Uusimaa и Åland; 15 фюльке Норвегии объединены в пять исторических регионов — Viken, Opplandene, Vestlandet, Trøndelag и Hålogaland. Всего на карте 428 регионов и 46 стран.
 
+Обновление 5 декабря 2026: в Англии 15 церемониальных графств объединены в четыре региона — Sussex, Yorkshire, West Country и West Midlands; метрополитенское графство West Midlands переименовано в Birmingham. В Англии 37 регионов, всего на карте 417 регионов и 46 стран.
+
 | Страна | Деление |
 | --- | --- |
 | Румыния | Sătmar și Maramureș, Bucovina, Moldova, Crișana, Transilvania, Banat, Oltenia, Muntenia, Dobrogea |
@@ -29,14 +31,15 @@
 | Хорватия | Istria, Kvarner, Dalmatia, Slavonia, Continental Croatia |
 | Франция | Nord, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
 | Германия | Baden, Württemberg, Franconia, Bavaria, Swabia, Rhineland, Westphalia; остальные 13 земель без изменений |
-| Великобритания (Шотландия) | Pictland, Alba, Strathclyde, Lothian, Galloway; Англия, Уэльс и Северная Ирландия без изменений |
+| Великобритания (Шотландия) | Pictland, Alba, Strathclyde, Lothian, Galloway; Уэльс и Северная Ирландия без изменений |
+| Великобритания (Англия) | Sussex, Yorkshire, West Country, West Midlands, Birmingham; остальные 32 церемониальных графства без изменений |
 | Швеция | Norrland, Svealand, Götaland, Skåne, Gotland |
 | Норвегия | Viken, Opplandene, Vestlandet, Trøndelag, Hålogaland |
 | Финляндия | Lapland, Ostrobothnia, Karelia, Savonia, Tavastia, Satakunta, Finland Proper, Uusimaa, Åland |
 | Дания | Hovedstaden и Bornholm; остальные четыре региона без изменений |
 | Украина | Galicia, Volhynia, Podolia, Bukovina, Zakarpattia, Siveria, Sloboda Ukraine, Dnieper Ukraine, Kyiv, Donbas, Zaporizhzhia, Chornomorya, Crimea |
 
-Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения геометрия и записи населения остальных 414 регионов проверены побайтно и сохранены.
+Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения (Англия) геометрия и записи населения остальных 412 регионов проверены побайтно и сохранены; контур Birmingham совпадает с прежним West Midlands.
 
 ## Границы
 
@@ -213,7 +216,7 @@ Strandzha и побережье объединены, поскольку оба 
 
 - Единица UKM63 включает Арран и Камбрей, поэтому эти острова, как и Аргайл, входят в Pictland.
 - Площади: Pictland — 47 431 км², Alba — 11 629, Strathclyde — 6678, Lothian — 6445, Galloway — 6450 км².
-- Northumbria с карты пользователя лежит в Англии; английские графства не изменены.
+- Northumbria с карты пользователя лежит в Англии; английские графства этим делением не затронуты.
 
 ## Швеция
 
@@ -275,3 +278,19 @@ Strandzha и побережье объединены, поскольку оба 
 - Сёрланн (Агдер) не выделен в отдельный регион: в пятичастном делении он слишком мал и исторически моложе остальных частей.
 - Шпицберген и Ян-Майен в географическом наборе карты отсутствуют, как и раньше.
 
+## Англия
+
+Деление выбрано пользователем: соседние церемониальные графства объединены целиком, их внешние границы (Ordnance Survey Boundary-Line) не менялись. Это частичный слой `GBR` в `data/region-layouts/layouts.json`: группа без `parent` перечисляет в `members` графства (по `sourceId`), которые сливаются в один полигон; новый регион сохраняет `parentCode` и `parentName` (England).
+
+| Регион | Состав | Площадь | Население, середина 2025 |
+| --- | --- | --- | --- |
+| Sussex | East Sussex и West Sussex — историческое графство Сассекс | 3797 км² | 1 767 265 |
+| Yorkshire | North Yorkshire, West Yorkshire, South Yorkshire, East Riding of Yorkshire — историческое графство Йоркшир | 14 691 км² | 5 694 541 |
+| West Country | Gloucestershire, Wiltshire, Dorset | 9281 км² | 2 549 238 |
+| West Midlands | Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire, Warwickshire | 14 402 км² | 4 325 411 |
+| Birmingham | Метрополитенское графство West Midlands (Бирмингем, Ковентри, Вулвергемптон, Дадли, Сандуэлл, Солихалл, Уолсолл), переименовано | 899 км² | 3 027 190 |
+
+- Площадь каждого нового региона равна сумме площадей входящих графств; дыр и щелей нет.
+- Birmingham — анклав внутри West Midlands: метрополитенское графство со всех сторон окружено Staffordshire, Worcestershire и Warwickshire.
+- В West Country по выбору пользователя вошли только Gloucestershire, Wiltshire и Dorset; Bristol, Somerset, Devon и Cornwall остаются отдельными регионами. Cheshire обычно относят к Северо-Западу Англии, но здесь он включён в West Midlands, как просил пользователь.
+- Прежние идентификаторы графств удалены; `GBR-ENG-WEST-MIDLANDS` теперь обозначает новый объединённый регион, а метрополитенское графство получило идентификатор `GBR-ENG-BIRMINGHAM`.

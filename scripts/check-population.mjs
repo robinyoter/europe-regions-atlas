@@ -5,7 +5,7 @@ export async function checkPopulation(){
   const [geo,data]=await Promise.all(['regions.geojson','population.json'].map(async file=>JSON.parse(await fs.readFile(new URL('../public/data/'+file,import.meta.url),'utf8'))));
   assertEnglish(data,'population.json');
   const ids=geo.features.map(f=>f.properties.id);
-  assert.equal(ids.length,428);
+  assert.equal(ids.length,417);
   assert.deepEqual(Object.keys(data.records).sort(),ids.slice().sort(),'Population must cover exactly the selectable regions');
   const years={};
   for(const [id,p]of Object.entries(data.records)){
@@ -32,7 +32,8 @@ export async function checkPopulation(){
   assert.equal(iso('RU-ARK').value,947528);assert.equal(iso('RU-TYU').value,1626809);
   assert.equal(data.records['GBR-ENG-CITY-OF-LONDON'].year,2025);
   assert.equal(data.records['GBR-ENG-DURHAM'].year,2024);
-  assert.equal(data.records['GBR-ENG-NORTH-YORKSHIRE'].year,2024);
+  // Merged English regions: sums of ONS mid-2025 local authority estimates.
+  for(const [id,value]of [['GBR-ENG-SUSSEX',1767265],['GBR-ENG-YORKSHIRE',5694541],['GBR-ENG-WEST-COUNTRY',2549238],['GBR-ENG-WEST-MIDLANDS',4325411],['GBR-ENG-BIRMINGHAM',3027190]]){const p=data.records[id];assert.equal(p.value,value,id);assert.equal(p.year,2025,id);}
   // Finnish historical provinces split NUTS 3 regions by municipal population; Lapland and Åland are whole units.
   for(const f of geo.features.filter(f=>f.properties.countryCode==='FIN')){const p=data.records[f.properties.id];assert.equal(p.year,2025);assert.equal(p.coverage,['FIN-LAPLAND','FIN-ALAND'].includes(f.properties.id)?undefined:'approximate',f.properties.id);}
   // Scotland's five regions share out the Nomis mid-2025 total.
