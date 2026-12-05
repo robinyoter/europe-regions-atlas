@@ -5,7 +5,7 @@ export async function checkPopulation(){
   const [geo,data]=await Promise.all(['regions.geojson','population.json'].map(async file=>JSON.parse(await fs.readFile(new URL('../public/data/'+file,import.meta.url),'utf8'))));
   assertEnglish(data,'population.json');
   const ids=geo.features.map(f=>f.properties.id);
-  assert.equal(ids.length,417);
+  assert.equal(ids.length,413);
   assert.deepEqual(Object.keys(data.records).sort(),ids.slice().sort(),'Population must cover exactly the selectable regions');
   const years={};
   for(const [id,p]of Object.entries(data.records)){
@@ -25,7 +25,7 @@ export async function checkPopulation(){
   const total=country=>geo.features.filter(f=>f.properties.countryCode===country).reduce((n,f)=>n+data.records[f.properties.id].value,0);
   // Independent published totals detect missing/duplicated municipalities and
   // double counting of Russia's nested autonomous okrugs.
-  for(const [country,expected]of Object.entries({RUS:143659377,BLR:9109280,MLT:574250,LIE:41228,AND:89058,SMR:34059,ALB:2363314,IRL:5149139,ISL:389444,PRT:11424031,HRV:3874350,HUN:9539502,SRB:6567783,BGR:6437360,CZE:10909500,ROU:19053815,DEU:83577140,SWE:10587710,DNK:5992734,FIN:5635971,NOR:5594340}))assert.equal(total(country),expected,`${country}: published population total`);
+  for(const [country,expected]of Object.entries({RUS:143659377,BLR:9109280,MLT:574250,LIE:41228,AND:89058,SMR:34059,ALB:2363314,IRL:5149139,ISL:389444,PRT:11424031,HRV:3874350,HUN:9539502,SRB:6567783,BGR:6437360,CZE:10909500,ROU:19053815,DEU:83577140,SWE:10587710,DNK:5992734,FIN:5635971,NOR:5594340,EST:1369995,LVA:1860565,LTU:2890664}))assert.equal(total(country),expected,`${country}: published population total`);
   // Romania uses the 2021 census; Czech historical totals use 2025 municipalities.
   for(const f of geo.features.filter(f=>['ROU','CZE'].includes(f.properties.countryCode))){const p=data.records[f.properties.id];assert.equal(p.year,f.properties.countryCode==='ROU'?2021:2025);assert.equal(p.coverage,'approximate');}
   const iso=code=>data.records[geo.features.find(f=>f.properties.isoCode===code).properties.id];
@@ -33,7 +33,9 @@ export async function checkPopulation(){
   assert.equal(data.records['GBR-ENG-CITY-OF-LONDON'].year,2025);
   assert.equal(data.records['GBR-ENG-DURHAM'].year,2024);
   // Merged English regions: sums of ONS mid-2025 local authority estimates.
-  for(const [id,value]of [['GBR-ENG-SUSSEX',1767265],['GBR-ENG-YORKSHIRE',5694541],['GBR-ENG-WEST-COUNTRY',2549238],['GBR-ENG-WEST-MIDLANDS',4325411],['GBR-ENG-BIRMINGHAM',3027190]]){const p=data.records[id];assert.equal(p.value,value,id);assert.equal(p.year,2025,id);}
+  for(const [id,value]of [['GBR-ENG-SUSSEX',1767265],['GBR-ENG-YORKSHIRE',5694541],['GBR-ENG-WEST-COUNTRY',2549238],['GBR-ENG-WEST-MIDLANDS',4325411],['GBR-ENG-BIRMINGHAM',3027190],['GBR-ENG-EAST-ANGLIA',1735277],['GBR-ENG-NORTHUMBRIA',847625],['GBR-ENG-LANCASHIRE',3094867],['GBR-ENG-EAST-MIDLANDS',5417163],['GBR-ENG-WESTERN-HOME-COUNTIES',5909709]]){const p=data.records[id];assert.equal(p.value,value,id);assert.equal(p.year,2025,id);}
+  // Italy: provinces on 1 January 2025; Latgale is the NUTS 3 region LV005; the Isle of Man is its own estimate.
+  for(const [id,value]of [['ITA-SOUTH-TYROL',539679],['ITA-TRENTINO',546573],['ITA-EMILIA',3341050],['ITA-ROMAGNA',1120948],['LVA-LATGALE',239362],['IMN-WHOLE',84975]])assert.equal(data.records[id].value,value,id);
   // Finnish historical provinces split NUTS 3 regions by municipal population; Lapland and Åland are whole units.
   for(const f of geo.features.filter(f=>f.properties.countryCode==='FIN')){const p=data.records[f.properties.id];assert.equal(p.year,2025);assert.equal(p.coverage,['FIN-LAPLAND','FIN-ALAND'].includes(f.properties.id)?undefined:'approximate',f.properties.id);}
   // Scotland's five regions share out the Nomis mid-2025 total.

@@ -18,6 +18,8 @@
 
 Обновление 5 декабря 2026: в Англии 15 церемониальных графств объединены в четыре региона — Sussex, Yorkshire, West Country и West Midlands; метрополитенское графство West Midlands переименовано в Birmingham. В Англии 37 регионов, всего на карте 417 регионов и 46 стран.
 
+Обновление 5 декабря 2026: в Англии ещё 18 графств объединены — East Anglia, Northumbria, East Midlands, Western Home Counties, а Merseyside присоединён к Lancashire (в Англии 24 региона); добавлен остров Мэн. Эстония разделена на Northern и Southern Estonia, Латвия — на Latgale и Central & Western Latvia, Литва — на Samogitia, Aukštaitija, Dainava–Sudovia и Lithuania Minor, Албания — на Gheg и Tosk Albania по реке Шкумбин; в Италии Трентино — Альто-Адидже разделён на South Tyrol и Trentino, Эмилия-Романья — на Emilia и Romagna. Всего на карте 413 регионов и 47 стран.
+
 | Страна | Деление |
 | --- | --- |
 | Румыния | Sătmar și Maramureș, Bucovina, Moldova, Crișana, Transilvania, Banat, Oltenia, Muntenia, Dobrogea |
@@ -32,14 +34,20 @@
 | Франция | Nord, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
 | Германия | Baden, Württemberg, Franconia, Bavaria, Swabia, Rhineland, Westphalia; остальные 13 земель без изменений |
 | Великобритания (Шотландия) | Pictland, Alba, Strathclyde, Lothian, Galloway; Уэльс и Северная Ирландия без изменений |
-| Великобритания (Англия) | Sussex, Yorkshire, West Country, West Midlands, Birmingham; остальные 32 церемониальных графства без изменений |
+| Великобритания (Англия) | Sussex, Yorkshire, West Country, West Midlands, Birmingham, East Anglia, Northumbria, Lancashire (с Merseyside), East Midlands, Western Home Counties; остальные 14 церемониальных графств без изменений |
+| Остров Мэн | Одна страна (коронное владение) |
+| Эстония | Northern Estonia, Southern Estonia |
+| Латвия | Latgale, Central & Western Latvia |
+| Литва | Samogitia, Aukštaitija, Dainava–Sudovia, Lithuania Minor |
+| Албания | Gheg Albania, Tosk Albania |
+| Италия | South Tyrol, Trentino, Emilia, Romagna; остальные 18 областей без изменений |
 | Швеция | Norrland, Svealand, Götaland, Skåne, Gotland |
 | Норвегия | Viken, Opplandene, Vestlandet, Trøndelag, Hålogaland |
 | Финляндия | Lapland, Ostrobothnia, Karelia, Savonia, Tavastia, Satakunta, Finland Proper, Uusimaa, Åland |
 | Дания | Hovedstaden и Bornholm; остальные четыре региона без изменений |
 | Украина | Galicia, Volhynia, Podolia, Bukovina, Zakarpattia, Siveria, Sloboda Ukraine, Dnieper Ukraine, Kyiv, Donbas, Zaporizhzhia, Chornomorya, Crimea |
 
-Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения (Англия) геометрия и записи населения остальных 412 регионов проверены побайтно и сохранены; контур Birmingham совпадает с прежним West Midlands.
+Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения геометрия остальных 393 регионов проверена побайтно и сохранена; площадь каждой изменённой страны совпадает с прежней.
 
 ## Границы
 
@@ -294,3 +302,60 @@ Strandzha и побережье объединены, поскольку оба 
 - Birmingham — анклав внутри West Midlands: метрополитенское графство со всех сторон окружено Staffordshire, Worcestershire и Warwickshire.
 - В West Country по выбору пользователя вошли только Gloucestershire, Wiltshire и Dorset; Bristol, Somerset, Devon и Cornwall остаются отдельными регионами. Cheshire обычно относят к Северо-Западу Англии, но здесь он включён в West Midlands, как просил пользователь.
 - Прежние идентификаторы графств удалены; `GBR-ENG-WEST-MIDLANDS` теперь обозначает новый объединённый регион, а метрополитенское графство получило идентификатор `GBR-ENG-BIRMINGHAM`.
+
+Второй этап (5 декабря 2026), тот же принцип:
+
+| Регион | Состав | Площадь | Население, середина 2025 |
+| --- | --- | --- | --- |
+| East Anglia | Norfolk и Suffolk | 9189 км² | 1 735 277 |
+| Northumbria | Cumbria и Northumberland | 11 831 км² | 847 625 |
+| Lancashire | Lancashire и Merseyside | 3726 км² | 3 094 867 |
+| East Midlands | Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire, Northamptonshire | 16 614 км² | 5 417 163 |
+| Western Home Counties | Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire, Hertfordshire | 10 257 км² | 5 909 709 |
+
+- Lancashire сохраняет идентификатор `GBR-ENG-LANCASHIRE` (новый `sourceId` — `ENG-LANCASHIRE`), поэтому повторное применение слоя его не трогает. Остальные 17 прежних идентификаторов графств удалены.
+- Durham, Tyne and Wear, Greater Manchester, Cambridgeshire, Essex и остальные графства не изменены. Northumbria — только Cumbria и Northumberland, как просил пользователь; исторически королевство включало и Durham с Tyne and Wear.
+
+## Остров Мэн
+
+Коронное владение британской короны, не входящее в Великобританию, добавлено отдельной страной `IMN` с одним регионом `IMN-WHOLE`. Раньше остров был только серым фоном (Natural Earth); теперь контур взят из Eurostat GISCO Countries 2024 (1:1 млн), а остров удалён из фонового слоя `world.geojson`. В `layouts.json` это слой с флагом `added`: `custom-regions.mjs` создаёт запись источника и полигон из `historical-masks.geojson`, если страны ещё нет. Площадь — 570 км².
+
+## Эстония, Латвия и Литва
+
+Прежде каждая страна была одним регионом. Теперь внутренние границы проведены по муниципалитетам Eurostat GISCO LAU 2024 (79 эстонских, 43 латвийских, 60 литовских), каждый отнесён к региону целиком; внешний контур страны прежний (geoBoundaries), расхождения у берега и границы согласованы по ближайшей маске, как для Финляндии (`masked`).
+
+| Регион | Состав | Площадь | Население, 1 января 2025 |
+| --- | --- | --- | --- |
+| Northern Estonia | уезды Харью, Хийу, Ида-Вирумаа, Ярвамаа, Йыгевамаа, Ляэнемаа, Ляэне-Вирумаа, Пярнумаа, Рапламаа, Сааремаа (56 самоуправлений) | 29 930 км² | 1 075 569 |
+| Southern Estonia | уезды Вильяндимаа, Тартумаа, Пылвамаа, Вырумаа, Валгамаа (23 самоуправления) | 13 215 км² | 294 426 |
+| Latgale | Augšdaugavas, Balvu, Krāslavas, Līvānu, Ludzas, Preiļu, Rēzeknes novads, Даугавпилс, Резекне | 14 478 км² | 239 362 |
+| Central & Western Latvia | остальные 34 края и государственных города, включая Ригу и Varakļānu novads | 49 773 км² | 1 621 203 |
+| Samogitia | 16 самоуправлений: Akmenė, Jurbarkas, Kelmė, Klaipėda (район), Kretinga, Mažeikiai, Palanga, Plungė, Raseiniai, Rietavas, Šiauliai (город и район), Šilalė, Skuodas, Tauragė, Telšiai | 17 364 км² | 576 610 |
+| Aukštaitija | 20 самоуправлений: Anykščiai, Biržai, Ignalina, Jonava, Joniškis, Kėdainiai, Kupiškis, Molėtai, Pakruojis, Panevėžys (город и район), Pasvalys, Radviliškis, Rokiškis, Širvintos, Švenčionys, Ukmergė, Utena, Visaginas, Zarasai | 25 671 км² | 561 019 |
+| Dainava–Sudovia | 20 самоуправлений Дзукии и Сувалкии с Вильнюсом и Каунасом: Alytus (город и район), Birštonas, Druskininkai, Elektrėnai, Kaišiadorys, Kalvarija, Kaunas (город и район), Kazlų Rūda, Lazdijai, Marijampolė, Prienai, Šakiai, Šalčininkai, Trakai, Varėna, Vilkaviškis, Vilnius (город и район) | 19 433 км² | 1 541 757 |
+| Lithuania Minor | Klaipėda (город), Neringa, Pagėgiai, Šilutė | 2124 км² | 211 278 |
+
+- Состав выбран пользователем. Latgale совпадает со статистическим регионом LV005; Varakļānu novads, восстановленный в 2024 году, в список не вошёл и относится к Central & Western Latvia.
+- Население — Eurostat на 1 января 2025 года по регионам NUTS 3. Если граница региона делит единицу NUTS 3 (в Эстонии Lõuna-Eesti с Йыгевамаа, в Литве уезды Вильнюсский, Каунасский, Клайпедский, Шяуляйский и Таурагский), её население разделено пропорционально населению самоуправлений из GISCO LAU 2024. Суммы регионов равны населению стран.
+
+## Албания: Gheg и Tosk
+
+Граница гегского и тоскского диалектов — река Шкумбин. Регион собран из 61 муниципалитета (GISCO LAU 2024) внутри прежнего контура страны:
+
+- Gheg Albania (14 620 км², 1 566 044 человек) — округа Шкодер, Кукес, Лежа, Дибра, Дуррес и Тирана и муниципалитеты Эльбасанского округа к северу от реки: Эльбасан, Либражд, Перреньяс, Пекин.
+- Tosk Albania (13 993 км², 797 270 человек) — округа Фиери, Берат, Корча, Гирокастра и Влёра и Белш, Черрик и Грамши к югу от реки.
+
+Муниципалитеты отнесены целиком, поэтому граница идёт по их краям, а не точно по руслу. Эльбасанский округ, единственный, который пересекает Шкумбин, разделён в статистике пропорционально населению муниципалитетов по переписи 2011 года (24,1 % — к Tosk): данные переписи 2023 года по муниципалитетам из среды подготовки были недоступны.
+
+## Италия
+
+Трентино — Альто-Адидже и Эмилия-Романья разделены по целым провинциям; границы провинций проведены по коммунам GISCO LAU 2024 внутри прежних контуров областей (вложенный частичный слой, `parentField: sourceId`).
+
+| Регион | Провинции | Площадь | Население, 1 января 2025 |
+| --- | --- | --- | --- |
+| South Tyrol | Больцано (автономная провинция) | 7378 км² | 539 679 |
+| Trentino | Тренто (автономная провинция) | 6192 км² | 546 573 |
+| Emilia | Пьяченца, Парма, Реджо-Эмилия, Модена, Болонья, Феррара | 17 306 км² | 3 341 050 |
+| Romagna | Равенна, Форли-Чезена, Римини | 5144 км² | 1 120 948 |
+
+Провинции распределены так: западная, историческая Эмилия — от Пьяченцы до Болоньи; Феррара исторически не была ни Эмилией, ни Романьей (герцогство Эсте), но обычно относится к Эмилии. Романья — Равенна, Форли-Чезена и Римини. Восточная часть Болонской метрополии вокруг Имолы исторически романьольская, но остаётся в Emilia, потому что деление идёт по целым провинциям.

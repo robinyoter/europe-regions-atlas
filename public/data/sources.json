@@ -5,15 +5,15 @@
     {
       "iso": "ALB",
       "country": "Albania",
-      "source": "Eurostat GISCO NUTS 2024, 1:1 million",
-      "url": "commons.wikimedia.org/wiki/File",
-      "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
+      "source": "Existing Albania outline (Eurostat GISCO NUTS 2024); interior split along the 61 municipalities (Eurostat GISCO LAU 2024)",
+      "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+      "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
       "license": "Eurostat GISCO reuse conditions",
-      "licenseUrl": "commons.wikimedia.org/wiki/File",
+      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
       "year": "2024",
-      "level": "ADM0",
-      "units": 1,
-      "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
+      "level": "GROUPED",
+      "units": 2,
+      "note": "Gheg and Tosk Albania are divided by the Shkumbin river, the traditional boundary between the two dialects. Whole municipalities: Gheg Albania is the counties of Shkodër, Kukës, Lezhë, Dibër, Durrës and Tirana and the municipalities of Elbasan county north of the river (Elbasan, Librazhd, Prrenjas, Peqin); Tosk Albania is the counties of Fier, Berat, Korçë, Gjirokastër and Vlorë with Belsh, Cërrik and Gramsh south of the river."
     },
     {
       "iso": "AND",
@@ -168,17 +168,15 @@
     {
       "iso": "EST",
       "country": "Estonia",
-      "source": "OpenStreetMap, Wambacher",
-      "url": "wambachers-osm.website/boundaries/",
-      "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/EST/ADM1/geoBoundaries-EST-ADM1.geojson",
-      "license": "Open Data Commons Open Database License 1.0",
-      "licenseUrl": "www.openstreetmap.org/copyright",
-      "year": "2016",
-      "level": "ADM0",
-      "units": 1,
-      "originalLevel": "ADM1",
-      "displayMode": "whole-country",
-      "note": "Administrative polygons merged into one country outline"
+      "source": "Existing Estonia outline (geoBoundaries, OpenStreetMap); interior split along municipalities (Eurostat GISCO LAU 2024) grouped by county",
+      "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+      "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+      "license": "Country outline: source conditions of the earlier outline; interior: Eurostat GISCO reuse conditions",
+      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+      "year": "2016 / 2024",
+      "level": "GROUPED",
+      "units": 2,
+      "note": "User-selected regions from whole counties: Southern Estonia is Viljandi, Tartu, Põlva, Võru and Valga counties; Northern Estonia is the other ten counties (Harju, Hiiu, Ida-Viru, Järva, Jõgeva, Lääne, Lääne-Viru, Pärnu, Rapla and Saare)."
     },
     {
       "iso": "FIN",
@@ -209,14 +207,14 @@
     {
       "iso": "GBR",
       "country": "United Kingdom",
-      "source": "England: 48 ceremonial counties; Scotland and Wales: merged outlines from Ordnance Survey Boundary-Line (edition date not stated, retrieved 2 October 2026). Northern Ireland: CSO, 2019; Scotland: 5 historical regions from Eurostat GISCO NUTS 3 2021 units; England: Sussex, Yorkshire, the West Country and the West Midlands are merged from 15 ceremonial counties; the West Midlands county is renamed Birmingham",
+      "source": "England: 48 ceremonial counties; Scotland and Wales: merged outlines from Ordnance Survey Boundary-Line (edition date not stated, retrieved 2 October 2026). Northern Ireland: CSO, 2019; Scotland: 5 historical regions from Eurostat GISCO NUTS 3 2021 units; England: Sussex, Yorkshire, the West Country and the West Midlands are merged from 15 ceremonial counties; the West Midlands county is renamed Birmingham; England: East Anglia, Northumbria, the East Midlands and the Western Home Counties are merged from 16 ceremonial counties; Merseyside joins Lancashire",
       "url": "ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/nuts",
       "download": "https://docs.os.uk/os-downloads/products/areas-and-zones-portfolio/boundary-line/boundary-line-downloads",
       "license": "OS: Open Government Licence v3.0; © Crown copyright and database right 2026. CSO: CC BY 4.0",
       "licenseUrl": "ec.europa.eu/info/legal-notice_en",
       "year": "2019 / OS",
       "level": "mixed",
-      "units": 44
+      "units": 31
     },
     {
       "iso": "GRC",
@@ -257,6 +255,20 @@
       "note": "Eight NUTS 2 regions, with Budapest and Pest separate"
     },
     {
+      "iso": "IMN",
+      "country": "Isle of Man",
+      "source": "Eurostat GISCO Countries 2024, 1:1 million",
+      "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units/countries",
+      "download": "https://gisco-services.ec.europa.eu/distribution/v2/countries/geojson/CNTR_RG_01M_2024_4326.geojson",
+      "license": "Eurostat GISCO reuse conditions",
+      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+      "note": "Crown Dependency, not part of the United Kingdom; one selectable region.",
+      "units": 1,
+      "level": "ADM0",
+      "year": "2024",
+      "displayMode": "whole-country"
+    },
+    {
       "iso": "IRL",
       "country": "Ireland",
       "source": "Central Statistics Office, Ireland — county boundaries grouped into historical provinces; Ulster: Donegal, Cavan, Monaghan only",
@@ -285,14 +297,14 @@
     {
       "iso": "ITA",
       "country": "Italy",
-      "source": "ISTAT, National Institute of Statistics",
+      "source": "ISTAT, National Institute of Statistics; Trentino-Alto Adige is split into South Tyrol and Trentino, Emilia-Romagna into Emilia and Romagna along provinces (Eurostat GISCO LAU 2024)",
       "url": "www.istat.it/it/archivio/222527",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ITA/ADM2/geoBoundaries-ITA-ADM2.geojson",
       "license": "Creative Commons Attribution 3.0 License",
       "licenseUrl": "www.istat.it/it/note-legali",
       "year": "2023",
       "level": "ADM2",
-      "units": 20
+      "units": 22
     },
     {
       "iso": "LIE",
@@ -310,17 +322,15 @@
     {
       "iso": "LTU",
       "country": "Lithuania",
-      "source": "OpenStreetMap, Wambacher",
-      "url": "wambachers-osm.website/boundaries/",
-      "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LTU/ADM1/geoBoundaries-LTU-ADM1.geojson",
-      "license": "Open Data Commons Open Database License 1.0",
-      "licenseUrl": "www.openstreetmap.org/copyright",
-      "year": "2017",
-      "level": "ADM0",
-      "units": 1,
-      "originalLevel": "ADM1",
-      "displayMode": "whole-country",
-      "note": "Administrative polygons merged into one country outline"
+      "source": "Existing Lithuania outline (geoBoundaries, OpenStreetMap); interior split along the 60 municipalities (Eurostat GISCO LAU 2024)",
+      "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+      "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+      "license": "Country outline: source conditions of the earlier outline; interior: Eurostat GISCO reuse conditions",
+      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+      "year": "2017 / 2024",
+      "level": "GROUPED",
+      "units": 4,
+      "note": "User-selected ethnographic regions from whole municipalities: Samogitia (16), Aukštaitija (20), Dainava–Sudovia (20, Dzūkija and Suvalkija together with Kaunas and Vilnius) and Lithuania Minor (4: Klaipėda city, Neringa, Pagėgiai and Šilutė)."
     },
     {
       "iso": "LUX",
@@ -340,17 +350,15 @@
     {
       "iso": "LVA",
       "country": "Latvia",
-      "source": "Geoportal of Latvia",
-      "url": "geolatvija.lv/geo/p/658",
-      "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LVA/ADM1/geoBoundaries-LVA-ADM1.geojson",
-      "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
-      "licenseUrl": "geolatvija.lv/geo/p/658",
-      "year": "2021",
-      "level": "ADM0",
-      "units": 1,
-      "originalLevel": "ADM1",
-      "displayMode": "whole-country",
-      "note": "Administrative polygons merged into one country outline"
+      "source": "Existing Latvia outline (geoBoundaries, Geoportal of Latvia); interior split along municipalities (Eurostat GISCO LAU 2024)",
+      "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+      "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+      "license": "Country outline: source conditions of the earlier outline; interior: Eurostat GISCO reuse conditions",
+      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+      "year": "2021 / 2024",
+      "level": "GROUPED",
+      "units": 2,
+      "note": "User-selected regions from whole municipalities: Latgale is Augšdaugava, Balvi, Krāslava, Līvāni, Ludza, Preiļi and Rēzekne municipalities with the cities of Daugavpils and Rēzekne; Central & Western Latvia is the other 34 municipalities and state cities, including Varakļāni."
     },
     {
       "iso": "MCO",
@@ -616,24 +624,29 @@
       "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2021_4326_LEVL_3.geojson",
       "license": "© EuroGeographics for the administrative boundaries; Eurostat GISCO reuse conditions",
       "retrieved": "2026-12-05"
+    },
+    {
+      "country": "ITA",
+      "source": "Eurostat GISCO LAU 2024 — municipalities grouped by province for the interior borders",
+      "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+      "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+      "license": "Eurostat GISCO reuse conditions",
+      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units"
     }
   ],
   "display": {
     "wholeCountries": [
       "SVN",
-      "LVA",
-      "LTU",
-      "EST",
       "MNE",
       "MKD",
       "LUX",
       "XKX",
       "MLT",
       "ISL",
-      "ALB",
       "AND",
       "LIE",
-      "SMR"
+      "SMR",
+      "IMN"
     ],
     "england": "48 ceremonial counties",
     "ireland": "Leinster, Connacht, Munster, Ulster (Donegal, Cavan, Monaghan)",
@@ -739,9 +752,10 @@
       },
       "ALB": {
         "regions": [
-          "Albania"
+          "Gheg Albania",
+          "Tosk Albania"
         ],
-        "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
+        "note": "Gheg and Tosk Albania are divided by the Shkumbin river, the traditional boundary between the two dialects. Whole municipalities: Gheg Albania is the counties of Shkodër, Kukës, Lezhë, Dibër, Durrës and Tirana and the municipalities of Elbasan county north of the river (Elbasan, Librazhd, Prrenjas, Peqin); Tosk Albania is the counties of Fier, Berat, Korçë, Gjirokastër and Vlorë with Belsh, Cërrik and Gramsh south of the river."
       },
       "AND": {
         "regions": [
@@ -846,9 +860,14 @@
           "Sussex",
           "Yorkshire",
           "West Country",
-          "West Midlands"
+          "West Midlands",
+          "East Anglia",
+          "Northumbria",
+          "Lancashire",
+          "East Midlands",
+          "Western Home Counties"
         ],
-        "note": "User-selected regions: Scotland is split into Pictland (Highlands, islands, Moray and Aberdeenshire), Alba (Fife, Angus, Perth, Stirling and Falkirk), Strathclyde (Glasgow, Lanarkshire, Renfrewshire, Dunbartonshire and Ayrshire), Lothian (Edinburgh, the Lothians and the Borders) and Galloway (Dumfries and Galloway), drawn from whole NUTS 3 2021 units inside the existing Scottish outline. Wales and Northern Ireland are unchanged. User-selected change: in England, East Sussex and West Sussex form Sussex; North, West and South Yorkshire and the East Riding of Yorkshire form Yorkshire; Gloucestershire, Wiltshire and Dorset form the West Country; Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire and Warwickshire form the West Midlands. The metropolitan county of the West Midlands is renamed Birmingham. The merged regions keep the outer boundaries of their ceremonial counties; the other English counties are unchanged."
+        "note": "User-selected regions: Scotland is split into Pictland (Highlands, islands, Moray and Aberdeenshire), Alba (Fife, Angus, Perth, Stirling and Falkirk), Strathclyde (Glasgow, Lanarkshire, Renfrewshire, Dunbartonshire and Ayrshire), Lothian (Edinburgh, the Lothians and the Borders) and Galloway (Dumfries and Galloway), drawn from whole NUTS 3 2021 units inside the existing Scottish outline. Wales and Northern Ireland are unchanged. User-selected change: in England, East Sussex and West Sussex form Sussex; North, West and South Yorkshire and the East Riding of Yorkshire form Yorkshire; Gloucestershire, Wiltshire and Dorset form the West Country; Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire and Warwickshire form the West Midlands. The metropolitan county of the West Midlands is renamed Birmingham. The merged regions keep the outer boundaries of their ceremonial counties; the other English counties are unchanged. User-selected change: Norfolk and Suffolk form East Anglia; Cumbria and Northumberland form Northumbria; Merseyside joins Lancashire; Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire and Northamptonshire form the East Midlands; Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire and Hertfordshire form the Western Home Counties. The merged regions keep the outer boundaries of their ceremonial counties."
       },
       "SWE": {
         "regions": [
@@ -890,6 +909,44 @@
           "Åland"
         ],
         "note": "User-selected historical provinces (reference: Historical provinces in Finland, Wikimedia Commons): Ostrobothnia, Karelia, Savonia, Tavastia, Satakunta, Finland Proper, Uusimaa and Åland, drawn from whole municipalities assigned by the reference map; Lapland keeps the modern region outline at the user's request (the historical province of Lapland is smaller). Karelia includes only the part that remains in Finland."
+      },
+      "ITA": {
+        "regions": [
+          "South Tyrol",
+          "Trentino",
+          "Emilia",
+          "Romagna"
+        ],
+        "note": "User-selected change: Trentino-Alto Adige is split into its two autonomous provinces, South Tyrol (Bolzano) and Trentino (Trento); Emilia-Romagna is split into its historical parts from whole provinces: Emilia (Piacenza, Parma, Reggio Emilia, Modena, Bologna and Ferrara) and Romagna (Ravenna, Forlì-Cesena and Rimini). The Romagnol part of the Metropolitan City of Bologna around Imola stays in Emilia because whole provinces are used. The other 18 regions are unchanged."
+      },
+      "EST": {
+        "regions": [
+          "Northern Estonia",
+          "Southern Estonia"
+        ],
+        "note": "User-selected regions from whole counties: Southern Estonia is Viljandi, Tartu, Põlva, Võru and Valga counties; Northern Estonia is the other ten counties (Harju, Hiiu, Ida-Viru, Järva, Jõgeva, Lääne, Lääne-Viru, Pärnu, Rapla and Saare)."
+      },
+      "LVA": {
+        "regions": [
+          "Latgale",
+          "Central & Western Latvia"
+        ],
+        "note": "User-selected regions from whole municipalities: Latgale is Augšdaugava, Balvi, Krāslava, Līvāni, Ludza, Preiļi and Rēzekne municipalities with the cities of Daugavpils and Rēzekne; Central & Western Latvia is the other 34 municipalities and state cities, including Varakļāni."
+      },
+      "LTU": {
+        "regions": [
+          "Samogitia",
+          "Aukštaitija",
+          "Dainava–Sudovia",
+          "Lithuania Minor"
+        ],
+        "note": "User-selected ethnographic regions from whole municipalities: Samogitia (16), Aukštaitija (20), Dainava–Sudovia (20, Dzūkija and Suvalkija together with Kaunas and Vilnius) and Lithuania Minor (4: Klaipėda city, Neringa, Pagėgiai and Šilutė)."
+      },
+      "IMN": {
+        "regions": [
+          "Isle of Man"
+        ],
+        "note": "Crown Dependency, not part of the United Kingdom; one selectable region."
       }
     }
   },

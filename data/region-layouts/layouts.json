@@ -1,3160 +1,3662 @@
 [
-  {
-    "iso": "HUN",
-    "level": "NUTS2",
-    "year": "2024",
-    "description": "Статистический регион",
-    "source": {
-      "source": "Eurostat GISCO NUTS 2024 — administrative units merged into larger regions",
-      "license": "Eurostat GISCO reuse conditions",
-      "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
-      "note": "Eight NUTS 2 regions, with Budapest and Pest separate",
-      "url": "https://www.ksh.hu/regionalatlas_regions"
-    },
-    "groups": [
-      {
-        "key": "HU11",
-        "name": "Budapest",
-        "members": [
-          "HU110"
-        ]
-      },
-      {
-        "key": "HU12",
-        "name": "Pest",
-        "members": [
-          "HU120"
-        ]
-      },
-      {
-        "key": "HU21",
-        "name": "Central Transdanubia",
-        "members": [
-          "HU211",
-          "HU212",
-          "HU213"
-        ]
-      },
-      {
-        "key": "HU22",
-        "name": "Western Transdanubia",
-        "members": [
-          "HU221",
-          "HU222",
-          "HU223"
-        ]
-      },
-      {
-        "key": "HU23",
-        "name": "Southern Transdanubia",
-        "members": [
-          "HU231",
-          "HU232",
-          "HU233"
-        ]
-      },
-      {
-        "key": "HU31",
-        "name": "Northern Hungary",
-        "members": [
-          "HU311",
-          "HU312",
-          "HU313"
-        ]
-      },
-      {
-        "key": "HU32",
-        "name": "Northern Great Plain",
-        "members": [
-          "HU321",
-          "HU322",
-          "HU323"
-        ]
-      },
-      {
-        "key": "HU33",
-        "name": "Southern Great Plain",
-        "members": [
-          "HU331",
-          "HU332",
-          "HU333"
-        ]
-      }
-    ]
+ {
+  "iso": "HUN",
+  "level": "NUTS2",
+  "year": "2024",
+  "description": "Статистический регион",
+  "source": {
+   "source": "Eurostat GISCO NUTS 2024 — administrative units merged into larger regions",
+   "license": "Eurostat GISCO reuse conditions",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
+   "note": "Eight NUTS 2 regions, with Budapest and Pest separate",
+   "url": "https://www.ksh.hu/regionalatlas_regions"
   },
-  {
-    "iso": "SRB",
-    "level": "NUTS2",
-    "year": "2024",
-    "description": "Статистический регион",
-    "source": {
-      "source": "Eurostat GISCO NUTS 2024 — administrative units merged into larger regions",
-      "license": "Eurostat GISCO reuse conditions",
-      "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
-      "note": "Four statistical regions of Serbia outside Kosovo; Kosovo retains its separate map feature",
-      "url": "https://www.stat.gov.rs/en-us/oblasti/nacionalni-racuni/regionalni-podaci/"
-    },
-    "groups": [
-      {
-        "key": "RS11",
-        "name": "Belgrade",
-        "members": [
-          "RS110"
-        ]
-      },
-      {
-        "key": "RS12",
-        "name": "Vojvodina",
-        "members": [
-          "RS121",
-          "RS122",
-          "RS123",
-          "RS124",
-          "RS125",
-          "RS126",
-          "RS127"
-        ]
-      },
-      {
-        "key": "RS21",
-        "name": "Šumadija and Western Serbia",
-        "members": [
-          "RS211",
-          "RS212",
-          "RS213",
-          "RS214",
-          "RS215",
-          "RS216",
-          "RS217",
-          "RS218"
-        ]
-      },
-      {
-        "key": "RS22",
-        "name": "Southern and Eastern Serbia",
-        "members": [
-          "RS221",
-          "RS222",
-          "RS223",
-          "RS224",
-          "RS225",
-          "RS226",
-          "RS227",
-          "RS228",
-          "RS229"
-        ]
-      }
+  "groups": [
+   {
+    "key": "HU11",
+    "name": "Budapest",
+    "members": [
+     "HU110"
     ]
+   },
+   {
+    "key": "HU12",
+    "name": "Pest",
+    "members": [
+     "HU120"
+    ]
+   },
+   {
+    "key": "HU21",
+    "name": "Central Transdanubia",
+    "members": [
+     "HU211",
+     "HU212",
+     "HU213"
+    ]
+   },
+   {
+    "key": "HU22",
+    "name": "Western Transdanubia",
+    "members": [
+     "HU221",
+     "HU222",
+     "HU223"
+    ]
+   },
+   {
+    "key": "HU23",
+    "name": "Southern Transdanubia",
+    "members": [
+     "HU231",
+     "HU232",
+     "HU233"
+    ]
+   },
+   {
+    "key": "HU31",
+    "name": "Northern Hungary",
+    "members": [
+     "HU311",
+     "HU312",
+     "HU313"
+    ]
+   },
+   {
+    "key": "HU32",
+    "name": "Northern Great Plain",
+    "members": [
+     "HU321",
+     "HU322",
+     "HU323"
+    ]
+   },
+   {
+    "key": "HU33",
+    "name": "Southern Great Plain",
+    "members": [
+     "HU331",
+     "HU332",
+     "HU333"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "SRB",
+  "level": "NUTS2",
+  "year": "2024",
+  "description": "Статистический регион",
+  "source": {
+   "source": "Eurostat GISCO NUTS 2024 — administrative units merged into larger regions",
+   "license": "Eurostat GISCO reuse conditions",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
+   "note": "Four statistical regions of Serbia outside Kosovo; Kosovo retains its separate map feature",
+   "url": "https://www.stat.gov.rs/en-us/oblasti/nacionalni-racuni/regionalni-podaci/"
   },
-  {
-    "iso": "BGR",
-    "level": "GROUPED",
-    "year": "2024",
-    "description": "Географический регион · объединение областей",
-    "source": {
-      "source": "Eurostat GISCO NUTS 2024 — administrative units merged into larger regions",
-      "license": "Eurostat GISCO reuse conditions",
-      "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
-      "note": "User-approved approximation using whole oblasts. Black Sea Coast and Strandzha combined because both occupy Burgas oblast; eight regions, not official statistical or tourist boundaries."
-    },
-    "groups": [
-      {
-        "key": "GEO-NORTH",
-        "name": "North Bulgaria",
-        "members": [
-          "BG311",
-          "BG312",
-          "BG313",
-          "BG314",
-          "BG315",
-          "BG321",
-          "BG323"
-        ]
-      },
-      {
-        "key": "GEO-DOBRUDJA",
-        "name": "Dobrudja",
-        "members": [
-          "BG324",
-          "BG325",
-          "BG332",
-          "BG333",
-          "BG334"
-        ]
-      },
-      {
-        "key": "GEO-BALKAN",
-        "name": "Balkan",
-        "members": [
-          "BG322",
-          "BG342"
-        ]
-      },
-      {
-        "key": "GEO-SHOPLUK",
-        "name": "Shopluk",
-        "members": [
-          "BG411",
-          "BG412",
-          "BG414",
-          "BG415"
-        ]
-      },
-      {
-        "key": "GEO-THRACE",
-        "name": "Northern Thrace",
-        "members": [
-          "BG421",
-          "BG422",
-          "BG423",
-          "BG343",
-          "BG344"
-        ]
-      },
-      {
-        "key": "GEO-RHODOPES",
-        "name": "Rhodope Mountains",
-        "members": [
-          "BG424",
-          "BG425"
-        ]
-      },
-      {
-        "key": "GEO-PIRIN",
-        "name": "Pirin Macedonia",
-        "members": [
-          "BG413"
-        ]
-      },
-      {
-        "key": "GEO-COAST-STRANDZHA",
-        "name": "Black Sea Coast and Strandzha",
-        "members": [
-          "BG331",
-          "BG341"
-        ]
-      }
+  "groups": [
+   {
+    "key": "RS11",
+    "name": "Belgrade",
+    "members": [
+     "RS110"
     ]
+   },
+   {
+    "key": "RS12",
+    "name": "Vojvodina",
+    "members": [
+     "RS121",
+     "RS122",
+     "RS123",
+     "RS124",
+     "RS125",
+     "RS126",
+     "RS127"
+    ]
+   },
+   {
+    "key": "RS21",
+    "name": "Šumadija and Western Serbia",
+    "members": [
+     "RS211",
+     "RS212",
+     "RS213",
+     "RS214",
+     "RS215",
+     "RS216",
+     "RS217",
+     "RS218"
+    ]
+   },
+   {
+    "key": "RS22",
+    "name": "Southern and Eastern Serbia",
+    "members": [
+     "RS221",
+     "RS222",
+     "RS223",
+     "RS224",
+     "RS225",
+     "RS226",
+     "RS227",
+     "RS228",
+     "RS229"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "BGR",
+  "level": "GROUPED",
+  "year": "2024",
+  "description": "Географический регион · объединение областей",
+  "source": {
+   "source": "Eurostat GISCO NUTS 2024 — administrative units merged into larger regions",
+   "license": "Eurostat GISCO reuse conditions",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
+   "note": "User-approved approximation using whole oblasts. Black Sea Coast and Strandzha combined because both occupy Burgas oblast; eight regions, not official statistical or tourist boundaries."
   },
-  {
-    "iso": "ROU",
-    "historical": true,
-    "level": "HISTORICAL",
-    "year": "1930 / 2017",
-    "description": "Исторический регион",
-    "source": {
-      "source": "RoHGIS — Andrei Nacu and Cezar Buterez: counties 1929–1938 (reference 1930), grouped into historical regions; clipped to the existing modern country outline",
-      "license": "Historical interior geometry: CC BY 4.0; modern outline: geoBoundaries source conditions",
-      "download": "https://geo-spatial.org/vechi/file_download/29579",
-      "url": "https://rohgis.ro/judete_plasi_1930/",
-      "note": "Nine historical regions matching the reference. Sătmar and Maramureș combined; Bucovina includes only its part inside modern Romania. Historical boundary survey accuracy varies."
-    },
-    "groups": [
-      {
-        "key": "HIST-SATMAR-MARAMURES",
-        "name": "Sătmar și Maramureș",
-        "members": []
-      },
-      {
-        "key": "HIST-BUCOVINA",
-        "name": "Bucovina",
-        "members": []
-      },
-      {
-        "key": "HIST-MOLDOVA",
-        "name": "Moldova",
-        "members": []
-      },
-      {
-        "key": "HIST-CRISANA",
-        "name": "Crișana",
-        "members": []
-      },
-      {
-        "key": "HIST-TRANSYLVANIA",
-        "name": "Transilvania",
-        "members": []
-      },
-      {
-        "key": "HIST-BANAT",
-        "name": "Banat",
-        "members": []
-      },
-      {
-        "key": "HIST-OLTENIA",
-        "name": "Oltenia",
-        "members": []
-      },
-      {
-        "key": "HIST-MUNTENIA",
-        "name": "Muntenia",
-        "members": []
-      },
-      {
-        "key": "HIST-DOBROGEA",
-        "name": "Dobrogea",
-        "members": []
-      }
+  "groups": [
+   {
+    "key": "GEO-NORTH",
+    "name": "North Bulgaria",
+    "members": [
+     "BG311",
+     "BG312",
+     "BG313",
+     "BG314",
+     "BG315",
+     "BG321",
+     "BG323"
     ]
+   },
+   {
+    "key": "GEO-DOBRUDJA",
+    "name": "Dobrudja",
+    "members": [
+     "BG324",
+     "BG325",
+     "BG332",
+     "BG333",
+     "BG334"
+    ]
+   },
+   {
+    "key": "GEO-BALKAN",
+    "name": "Balkan",
+    "members": [
+     "BG322",
+     "BG342"
+    ]
+   },
+   {
+    "key": "GEO-SHOPLUK",
+    "name": "Shopluk",
+    "members": [
+     "BG411",
+     "BG412",
+     "BG414",
+     "BG415"
+    ]
+   },
+   {
+    "key": "GEO-THRACE",
+    "name": "Northern Thrace",
+    "members": [
+     "BG421",
+     "BG422",
+     "BG423",
+     "BG343",
+     "BG344"
+    ]
+   },
+   {
+    "key": "GEO-RHODOPES",
+    "name": "Rhodope Mountains",
+    "members": [
+     "BG424",
+     "BG425"
+    ]
+   },
+   {
+    "key": "GEO-PIRIN",
+    "name": "Pirin Macedonia",
+    "members": [
+     "BG413"
+    ]
+   },
+   {
+    "key": "GEO-COAST-STRANDZHA",
+    "name": "Black Sea Coast and Strandzha",
+    "members": [
+     "BG331",
+     "BG341"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "ROU",
+  "historical": true,
+  "level": "HISTORICAL",
+  "year": "1930 / 2017",
+  "description": "Исторический регион",
+  "source": {
+   "source": "RoHGIS — Andrei Nacu and Cezar Buterez: counties 1929–1938 (reference 1930), grouped into historical regions; clipped to the existing modern country outline",
+   "license": "Historical interior geometry: CC BY 4.0; modern outline: geoBoundaries source conditions",
+   "download": "https://geo-spatial.org/vechi/file_download/29579",
+   "url": "https://rohgis.ro/judete_plasi_1930/",
+   "note": "Nine historical regions matching the reference. Sătmar and Maramureș combined; Bucovina includes only its part inside modern Romania. Historical boundary survey accuracy varies."
   },
-  {
-    "iso": "CZE",
-    "historical": true,
-    "level": "HISTORICAL",
-    "year": "1928 / 2021",
-    "description": "Историческая земля",
-    "source": {
-      "source": "Hranice Čech, Moravy a Slezska — Moravská národní obec and Společnost pro Moravu a Slezsko; clipped to the existing modern country outline",
-      "license": "Publicly available historical boundary coordinates; source does not state an explicit redistribution licence. Attribution retained. Country outline: geoBoundaries source conditions.",
-      "download": "https://hranice.moravy.eu/data/CMS.kml",
-      "url": "https://hranice.moravy.eu/ke-stazeni.html",
-      "note": "Bohemia, Moravia and Czech Silesia follow actual historical borders, not modern kraje. Mainland definition from source, excluding the historical Moravian enclaves except Butovice and Nové Vrbno."
-    },
-    "groups": [
-      {
-        "key": "HIST-BOHEMIA",
-        "name": "Bohemia",
-        "members": []
-      },
-      {
-        "key": "HIST-MORAVIA",
-        "name": "Moravia",
-        "members": []
-      },
-      {
-        "key": "HIST-SILESIA",
-        "name": "Czech Silesia",
-        "members": []
-      }
-    ]
+  "groups": [
+   {
+    "key": "HIST-SATMAR-MARAMURES",
+    "name": "Sătmar și Maramureș",
+    "members": []
+   },
+   {
+    "key": "HIST-BUCOVINA",
+    "name": "Bucovina",
+    "members": []
+   },
+   {
+    "key": "HIST-MOLDOVA",
+    "name": "Moldova",
+    "members": []
+   },
+   {
+    "key": "HIST-CRISANA",
+    "name": "Crișana",
+    "members": []
+   },
+   {
+    "key": "HIST-TRANSYLVANIA",
+    "name": "Transilvania",
+    "members": []
+   },
+   {
+    "key": "HIST-BANAT",
+    "name": "Banat",
+    "members": []
+   },
+   {
+    "key": "HIST-OLTENIA",
+    "name": "Oltenia",
+    "members": []
+   },
+   {
+    "key": "HIST-MUNTENIA",
+    "name": "Muntenia",
+    "members": []
+   },
+   {
+    "key": "HIST-DOBROGEA",
+    "name": "Dobrogea",
+    "members": []
+   }
+  ]
+ },
+ {
+  "iso": "CZE",
+  "historical": true,
+  "level": "HISTORICAL",
+  "year": "1928 / 2021",
+  "description": "Историческая земля",
+  "source": {
+   "source": "Hranice Čech, Moravy a Slezska — Moravská národní obec and Společnost pro Moravu a Slezsko; clipped to the existing modern country outline",
+   "license": "Publicly available historical boundary coordinates; source does not state an explicit redistribution licence. Attribution retained. Country outline: geoBoundaries source conditions.",
+   "download": "https://hranice.moravy.eu/data/CMS.kml",
+   "url": "https://hranice.moravy.eu/ke-stazeni.html",
+   "note": "Bohemia, Moravia and Czech Silesia follow actual historical borders, not modern kraje. Mainland definition from source, excluding the historical Moravian enclaves except Butovice and Nové Vrbno."
   },
-  {
-    "iso": "HRV",
-    "level": "GROUPED",
-    "year": "2017",
-    "description": "Географический регион · объединение жупаний",
-    "memberField": "isoCode",
-    "source": {
-      "source": "geoBoundaries gbOpen Croatia — counties dissolved into the five regions of the supplied reference",
-      "url": "https://www.geoboundaries.org/",
-      "note": "Istria; Kvarner including Lika-Senj; four Dalmatian counties; five Slavonian counties; nine counties including Zagreb city form Continental Croatia."
-    },
-    "groups": [
-      {
-        "key": "ISTRIA",
-        "name": "Istria",
-        "members": [
-          "HR-18"
-        ]
-      },
-      {
-        "key": "KVARNER",
-        "name": "Kvarner",
-        "members": [
-          "HR-08",
-          "HR-09"
-        ]
-      },
-      {
-        "key": "DALMATIA",
-        "name": "Dalmatia",
-        "members": [
-          "HR-13",
-          "HR-15",
-          "HR-17",
-          "HR-19"
-        ]
-      },
-      {
-        "key": "SLAVONIA",
-        "name": "Slavonia",
-        "members": [
-          "HR-10",
-          "HR-11",
-          "HR-12",
-          "HR-14",
-          "HR-16"
-        ]
-      },
-      {
-        "key": "CONTINENTAL",
-        "name": "Continental Croatia",
-        "members": [
-          "HR-01",
-          "HR-02",
-          "HR-03",
-          "HR-04",
-          "HR-05",
-          "HR-06",
-          "HR-07",
-          "HR-20",
-          "HR-21"
-        ]
-      }
-    ]
+  "groups": [
+   {
+    "key": "HIST-BOHEMIA",
+    "name": "Bohemia",
+    "members": []
+   },
+   {
+    "key": "HIST-MORAVIA",
+    "name": "Moravia",
+    "members": []
+   },
+   {
+    "key": "HIST-SILESIA",
+    "name": "Czech Silesia",
+    "members": []
+   }
+  ]
+ },
+ {
+  "iso": "HRV",
+  "level": "GROUPED",
+  "year": "2017",
+  "description": "Географический регион · объединение жупаний",
+  "memberField": "isoCode",
+  "source": {
+   "source": "geoBoundaries gbOpen Croatia — counties dissolved into the five regions of the supplied reference",
+   "url": "https://www.geoboundaries.org/",
+   "note": "Istria; Kvarner including Lika-Senj; four Dalmatian counties; five Slavonian counties; nine counties including Zagreb city form Continental Croatia."
   },
-  {
-    "iso": "MLT",
-    "level": "ADM0",
-    "year": "2023",
-    "wholeCountry": true,
-    "description": "",
-    "source": {
-      "source": "Research Innovation Unit Malta — six administrative regions dissolved into one country feature",
-      "note": "Malta, Gozo, Comino and smaller islands form one selectable region; internal boundaries removed."
-    },
-    "groups": [
-      {
-        "key": "WHOLE",
-        "name": "Мальта",
-        "members": [
-          "MLT-EASTERN",
-          "MLT-GOZO",
-          "MLT-NORTHERN",
-          "MLT-PORT",
-          "MLT-SOUTHERN",
-          "MLT-WESTERN"
-        ]
-      }
+  "groups": [
+   {
+    "key": "ISTRIA",
+    "name": "Istria",
+    "members": [
+     "HR-18"
     ]
+   },
+   {
+    "key": "KVARNER",
+    "name": "Kvarner",
+    "members": [
+     "HR-08",
+     "HR-09"
+    ]
+   },
+   {
+    "key": "DALMATIA",
+    "name": "Dalmatia",
+    "members": [
+     "HR-13",
+     "HR-15",
+     "HR-17",
+     "HR-19"
+    ]
+   },
+   {
+    "key": "SLAVONIA",
+    "name": "Slavonia",
+    "members": [
+     "HR-10",
+     "HR-11",
+     "HR-12",
+     "HR-14",
+     "HR-16"
+    ]
+   },
+   {
+    "key": "CONTINENTAL",
+    "name": "Continental Croatia",
+    "members": [
+     "HR-01",
+     "HR-02",
+     "HR-03",
+     "HR-04",
+     "HR-05",
+     "HR-06",
+     "HR-07",
+     "HR-20",
+     "HR-21"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "MLT",
+  "level": "ADM0",
+  "year": "2023",
+  "wholeCountry": true,
+  "description": "",
+  "source": {
+   "source": "Research Innovation Unit Malta — six administrative regions dissolved into one country feature",
+   "note": "Malta, Gozo, Comino and smaller islands form one selectable region; internal boundaries removed."
   },
-  {
-    "iso": "PRT",
-    "masked": true,
-    "level": "GROUPED",
-    "year": "2016 / 2024",
-    "description": "Регион по выбранной карте",
-    "source": {
-      "source": "geoBoundaries Portugal districts; Setúbal split by Eurostat GISCO NUTS 2024 Península de Setúbal and Alentejo Litoral masks",
-      "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/",
-      "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
-      "note": "Seven regions matching the supplied district-based reference, not the current nine NUTS 2 regions. Norte and Centro follow whole districts. Lisboa includes Lisbon district and nine northern Setúbal municipalities; Alentejo includes Santarém and four southern Setúbal municipalities. Azores and Madeira separate. Original national coastline retained.",
-      "license": "Country outline: geoBoundaries source ODbL 1.0; Setúbal interior: Eurostat GISCO reuse conditions"
-    },
-    "groups": [
-      {
-        "key": "NORTE",
-        "name": "Norte",
-        "members": [
-          "PT-03",
-          "PT-04",
-          "PT-13",
-          "PT-16",
-          "PT-17"
-        ]
-      },
-      {
-        "key": "CENTRO",
-        "name": "Centro",
-        "members": [
-          "PT-01",
-          "PT-05",
-          "PT-06",
-          "PT-09",
-          "PT-10",
-          "PT-18"
-        ]
-      },
-      {
-        "key": "LISBOA",
-        "name": "Lisboa",
-        "members": [
-          "PT-11"
-        ]
-      },
-      {
-        "key": "ALENTEJO",
-        "name": "Alentejo",
-        "members": [
-          "PT-02",
-          "PT-07",
-          "PT-12",
-          "PT-14"
-        ]
-      },
-      {
-        "key": "ALGARVE",
-        "name": "Algarve",
-        "members": [
-          "PT-08"
-        ]
-      },
-      {
-        "key": "ACORES",
-        "name": "Açores",
-        "members": [
-          "PT-20"
-        ]
-      },
-      {
-        "key": "MADEIRA",
-        "name": "Madeira",
-        "members": [
-          "PT-30"
-        ]
-      }
+  "groups": [
+   {
+    "key": "WHOLE",
+    "name": "Мальта",
+    "members": [
+     "MLT-EASTERN",
+     "MLT-GOZO",
+     "MLT-NORTHERN",
+     "MLT-PORT",
+     "MLT-SOUTHERN",
+     "MLT-WESTERN"
     ]
+   }
+  ]
+ },
+ {
+  "iso": "PRT",
+  "masked": true,
+  "level": "GROUPED",
+  "year": "2016 / 2024",
+  "description": "Регион по выбранной карте",
+  "source": {
+   "source": "geoBoundaries Portugal districts; Setúbal split by Eurostat GISCO NUTS 2024 Península de Setúbal and Alentejo Litoral masks",
+   "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
+   "note": "Seven regions matching the supplied district-based reference, not the current nine NUTS 2 regions. Norte and Centro follow whole districts. Lisboa includes Lisbon district and nine northern Setúbal municipalities; Alentejo includes Santarém and four southern Setúbal municipalities. Azores and Madeira separate. Original national coastline retained.",
+   "license": "Country outline: geoBoundaries source ODbL 1.0; Setúbal interior: Eurostat GISCO reuse conditions"
   },
-  {
-    "iso": "CYP",
-    "masked": true,
-    "level": "DEFACTO",
-    "year": "Natural Earth 1:10m",
-    "description": "Северная или южная часть острова",
-    "source": {
-      "source": "Natural Earth 1:10m Admin 0 de facto map units; partition clipped to the existing Cyprus island land outline",
-      "license": "Natural Earth public domain; country outline follows existing geoBoundaries and GSHHG conditions",
-      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
-      "note": "Exactly two selectable areas. Northern Cyprus includes the Kokkina/Erenköy enclave. UN buffer-zone and British base polygons are grouped with the southern cartographic area to avoid additional selectable regions; this grouping does not represent their sovereignty. The dividing line is generalized at Natural Earth 1:10m source scale.",
-      "download": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson",
-      "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
-    },
-    "groups": [
-      {
-        "key": "SOUTH",
-        "name": "Республика Кипр",
-        "members": []
-      },
-      {
-        "key": "NORTH",
-        "name": "Северный Кипр",
-        "members": []
-      }
+  "groups": [
+   {
+    "key": "NORTE",
+    "name": "Norte",
+    "members": [
+     "PT-03",
+     "PT-04",
+     "PT-13",
+     "PT-16",
+     "PT-17"
     ]
+   },
+   {
+    "key": "CENTRO",
+    "name": "Centro",
+    "members": [
+     "PT-01",
+     "PT-05",
+     "PT-06",
+     "PT-09",
+     "PT-10",
+     "PT-18"
+    ]
+   },
+   {
+    "key": "LISBOA",
+    "name": "Lisboa",
+    "members": [
+     "PT-11"
+    ]
+   },
+   {
+    "key": "ALENTEJO",
+    "name": "Alentejo",
+    "members": [
+     "PT-02",
+     "PT-07",
+     "PT-12",
+     "PT-14"
+    ]
+   },
+   {
+    "key": "ALGARVE",
+    "name": "Algarve",
+    "members": [
+     "PT-08"
+    ]
+   },
+   {
+    "key": "ACORES",
+    "name": "Açores",
+    "members": [
+     "PT-20"
+    ]
+   },
+   {
+    "key": "MADEIRA",
+    "name": "Madeira",
+    "members": [
+     "PT-30"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "CYP",
+  "masked": true,
+  "level": "DEFACTO",
+  "year": "Natural Earth 1:10m",
+  "description": "Северная или южная часть острова",
+  "source": {
+   "source": "Natural Earth 1:10m Admin 0 de facto map units; partition clipped to the existing Cyprus island land outline",
+   "license": "Natural Earth public domain; country outline follows existing geoBoundaries and GSHHG conditions",
+   "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
+   "note": "Exactly two selectable areas. Northern Cyprus includes the Kokkina/Erenköy enclave. UN buffer-zone and British base polygons are grouped with the southern cartographic area to avoid additional selectable regions; this grouping does not represent their sovereignty. The dividing line is generalized at Natural Earth 1:10m source scale.",
+   "download": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson",
+   "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
   },
-  {
-    "iso": "ISL",
-    "level": "ADM0",
-    "year": "2026",
-    "wholeCountry": true,
-    "description": "",
-    "source": {
-      "source": "National Land Survey of Iceland — IS 50V, 24 September 2026; 61 municipal polygons dissolved into one country feature",
-      "note": "Iceland and offshore islands form one selectable region; internal municipal boundaries removed."
-    },
-    "groups": [
-      {
-        "key": "WHOLE",
-        "name": "Исландия",
-        "members": [
-          "ISL-0",
-          "ISL-1000",
-          "ISL-1100",
-          "ISL-1300",
-          "ISL-1400",
-          "ISL-1604",
-          "ISL-1606",
-          "ISL-2000",
-          "ISL-2300",
-          "ISL-2506",
-          "ISL-2510",
-          "ISL-3000",
-          "ISL-3506",
-          "ISL-3511",
-          "ISL-3709",
-          "ISL-3713",
-          "ISL-3714",
-          "ISL-3716",
-          "ISL-3811",
-          "ISL-4100",
-          "ISL-4200",
-          "ISL-4502",
-          "ISL-4604",
-          "ISL-4803",
-          "ISL-4901",
-          "ISL-4902",
-          "ISL-4911",
-          "ISL-5508",
-          "ISL-5609",
-          "ISL-5613",
-          "ISL-5716",
-          "ISL-6000",
-          "ISL-6100",
-          "ISL-6250",
-          "ISL-6400",
-          "ISL-6513",
-          "ISL-6515",
-          "ISL-6601",
-          "ISL-6602",
-          "ISL-6611",
-          "ISL-6613",
-          "ISL-6710",
-          "ISL-7300",
-          "ISL-7400",
-          "ISL-7502",
-          "ISL-7505",
-          "ISL-8000",
-          "ISL-8200",
-          "ISL-8401",
-          "ISL-8508",
-          "ISL-8509",
-          "ISL-8610",
-          "ISL-8613",
-          "ISL-8614",
-          "ISL-8710",
-          "ISL-8716",
-          "ISL-8717",
-          "ISL-8719",
-          "ISL-8720",
-          "ISL-8721",
-          "ISL-8722"
-        ]
-      }
-    ]
+  "groups": [
+   {
+    "key": "SOUTH",
+    "name": "Республика Кипр",
+    "members": []
+   },
+   {
+    "key": "NORTH",
+    "name": "Северный Кипр",
+    "members": []
+   }
+  ]
+ },
+ {
+  "iso": "ISL",
+  "level": "ADM0",
+  "year": "2026",
+  "wholeCountry": true,
+  "description": "",
+  "source": {
+   "source": "National Land Survey of Iceland — IS 50V, 24 September 2026; 61 municipal polygons dissolved into one country feature",
+   "note": "Iceland and offshore islands form one selectable region; internal municipal boundaries removed."
   },
-  {
-    "iso": "ALB",
-    "level": "ADM0",
-    "year": "2024",
-    "wholeCountry": true,
-    "description": "",
-    "source": {
-      "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
-    },
-    "groups": [
-      {
-        "key": "WHOLE",
-        "name": "Албания",
-        "members": [
-          "ALB-AL011",
-          "ALB-AL012",
-          "ALB-AL013",
-          "ALB-AL014",
-          "ALB-AL015",
-          "ALB-AL021",
-          "ALB-AL022",
-          "ALB-AL031",
-          "ALB-AL032",
-          "ALB-AL033",
-          "ALB-AL034",
-          "ALB-AL035"
-        ]
-      }
+  "groups": [
+   {
+    "key": "WHOLE",
+    "name": "Исландия",
+    "members": [
+     "ISL-0",
+     "ISL-1000",
+     "ISL-1100",
+     "ISL-1300",
+     "ISL-1400",
+     "ISL-1604",
+     "ISL-1606",
+     "ISL-2000",
+     "ISL-2300",
+     "ISL-2506",
+     "ISL-2510",
+     "ISL-3000",
+     "ISL-3506",
+     "ISL-3511",
+     "ISL-3709",
+     "ISL-3713",
+     "ISL-3714",
+     "ISL-3716",
+     "ISL-3811",
+     "ISL-4100",
+     "ISL-4200",
+     "ISL-4502",
+     "ISL-4604",
+     "ISL-4803",
+     "ISL-4901",
+     "ISL-4902",
+     "ISL-4911",
+     "ISL-5508",
+     "ISL-5609",
+     "ISL-5613",
+     "ISL-5716",
+     "ISL-6000",
+     "ISL-6100",
+     "ISL-6250",
+     "ISL-6400",
+     "ISL-6513",
+     "ISL-6515",
+     "ISL-6601",
+     "ISL-6602",
+     "ISL-6611",
+     "ISL-6613",
+     "ISL-6710",
+     "ISL-7300",
+     "ISL-7400",
+     "ISL-7502",
+     "ISL-7505",
+     "ISL-8000",
+     "ISL-8200",
+     "ISL-8401",
+     "ISL-8508",
+     "ISL-8509",
+     "ISL-8610",
+     "ISL-8613",
+     "ISL-8614",
+     "ISL-8710",
+     "ISL-8716",
+     "ISL-8717",
+     "ISL-8719",
+     "ISL-8720",
+     "ISL-8721",
+     "ISL-8722"
     ]
+   }
+  ]
+ },
+ {
+  "iso": "ALB",
+  "masked": true,
+  "level": "GROUPED",
+  "year": "2024",
+  "source": {
+   "source": "Existing Albania outline (Eurostat GISCO NUTS 2024); interior split along the 61 municipalities (Eurostat GISCO LAU 2024)",
+   "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+   "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+   "license": "Eurostat GISCO reuse conditions",
+   "note": "Gheg and Tosk Albania are divided by the Shkumbin river, the traditional boundary between the two dialects. Whole municipalities: Gheg Albania is the counties of Shkodër, Kukës, Lezhë, Dibër, Durrës and Tirana and the municipalities of Elbasan county north of the river (Elbasan, Librazhd, Prrenjas, Peqin); Tosk Albania is the counties of Fier, Berat, Korçë, Gjirokastër and Vlorë with Belsh, Cërrik and Gramsh south of the river."
   },
-  {
-    "iso": "AND",
-    "level": "ADM0",
-    "year": "2007",
-    "wholeCountry": true,
-    "description": "",
-    "source": {
-      "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
-    },
-    "groups": [
-      {
-        "key": "WHOLE",
-        "name": "Андорра",
-        "members": [
-          "23515209B12259378502884",
-          "23515209B24107209170284",
-          "23515209B25074230340039",
-          "23515209B43580600008856",
-          "23515209B82836637605816",
-          "23515209B87138494217820",
-          "23515209B96881004874456"
-        ]
-      }
+  "groups": [
+   {
+    "key": "GHEG",
+    "name": "Gheg Albania",
+    "description": "Север · гегский диалект, к северу от реки Шкумбин",
+    "members": [
+     "AL141",
+     "AL142",
+     "AL143",
+     "AL151",
+     "AL152",
+     "AL153",
+     "AL154",
+     "AL155",
+     "AL213",
+     "AL215",
+     "AL216",
+     "AL217",
+     "AL221",
+     "AL222",
+     "AL223",
+     "AL224",
+     "AL225",
+     "AL111",
+     "AL112",
+     "AL113",
+     "AL114",
+     "AL121",
+     "AL122",
+     "AL123",
+     "AL131",
+     "AL132",
+     "AL133"
     ]
+   },
+   {
+    "key": "TOSK",
+    "name": "Tosk Albania",
+    "description": "Юг · тоскский диалект, к югу от реки Шкумбин",
+    "members": [
+     "AL211",
+     "AL212",
+     "AL214",
+     "AL323",
+     "AL324",
+     "AL325",
+     "AL326",
+     "AL331",
+     "AL332",
+     "AL333",
+     "AL334",
+     "AL335",
+     "AL336",
+     "AL337",
+     "AL311",
+     "AL312",
+     "AL313",
+     "AL314",
+     "AL315",
+     "AL321",
+     "AL322",
+     "AL341",
+     "AL342",
+     "AL343",
+     "AL344",
+     "AL345",
+     "AL346",
+     "AL351",
+     "AL352",
+     "AL353",
+     "AL354",
+     "AL355",
+     "AL356",
+     "AL357"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "AND",
+  "level": "ADM0",
+  "year": "2007",
+  "wholeCountry": true,
+  "description": "",
+  "source": {
+   "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
   },
-  {
-    "iso": "LIE",
-    "level": "ADM0",
-    "year": "2017",
-    "wholeCountry": true,
-    "description": "",
-    "source": {
-      "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
-    },
-    "groups": [
-      {
-        "key": "WHOLE",
-        "name": "Лихтенштейн",
-        "members": [
-          "41692755B18610673403937",
-          "41692755B23424129986871",
-          "41692755B26730620500431",
-          "41692755B33734108210637",
-          "41692755B54479018835512",
-          "41692755B54662867343220",
-          "41692755B63992629942054",
-          "41692755B66371769109520",
-          "41692755B68962474767900",
-          "41692755B90684947638296",
-          "41692755B941757218579"
-        ]
-      }
+  "groups": [
+   {
+    "key": "WHOLE",
+    "name": "Андорра",
+    "members": [
+     "23515209B12259378502884",
+     "23515209B24107209170284",
+     "23515209B25074230340039",
+     "23515209B43580600008856",
+     "23515209B82836637605816",
+     "23515209B87138494217820",
+     "23515209B96881004874456"
     ]
+   }
+  ]
+ },
+ {
+  "iso": "LIE",
+  "level": "ADM0",
+  "year": "2017",
+  "wholeCountry": true,
+  "description": "",
+  "source": {
+   "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
   },
-  {
-    "iso": "SMR",
-    "level": "ADM0",
-    "year": "2017",
-    "wholeCountry": true,
-    "description": "",
-    "source": {
-      "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
-    },
-    "groups": [
-      {
-        "key": "WHOLE",
-        "name": "Сан-Марино",
-        "members": [
-          "276375B17354965621201",
-          "276375B27851101452101",
-          "276375B66072919049103",
-          "276375B67153494303952",
-          "276375B67355364129568",
-          "276375B74977268893733",
-          "276375B76751821521009",
-          "276375B88489846739211",
-          "276375B96225212173401"
-        ]
-      }
+  "groups": [
+   {
+    "key": "WHOLE",
+    "name": "Лихтенштейн",
+    "members": [
+     "41692755B18610673403937",
+     "41692755B23424129986871",
+     "41692755B26730620500431",
+     "41692755B33734108210637",
+     "41692755B54479018835512",
+     "41692755B54662867343220",
+     "41692755B63992629942054",
+     "41692755B66371769109520",
+     "41692755B68962474767900",
+     "41692755B90684947638296",
+     "41692755B941757218579"
     ]
+   }
+  ]
+ },
+ {
+  "iso": "SMR",
+  "level": "ADM0",
+  "year": "2017",
+  "wholeCountry": true,
+  "description": "",
+  "source": {
+   "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
   },
-  {
-    "iso": "UKR",
-    "level": "GROUPED",
-    "year": "2017",
-    "description": "Исторический регион",
-    "memberField": "isoCode",
-    "source": {
-      "source": "geoBoundaries gbOpen Ukraine ADM1 (OpenStreetMap, Wambacher) — oblasts dissolved into historical regions",
-      "url": "wambachers-osm.website/boundaries/",
-      "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/UKR/ADM1/geoBoundaries-UKR-ADM1.geojson",
-      "license": "Open Data Commons Open Database License 1.0",
-      "licenseUrl": "www.openstreetmap.org/copyright",
-      "note": "User-selected grouping of whole oblasts into historical regions; historical borders differ from oblast borders. Kyiv city stays separate; Sevastopol is part of Crimea."
-    },
-    "groups": [
-      {
-        "key": "GALICIA",
-        "name": "Galicia",
-        "members": [
-          "UA-46",
-          "UA-26",
-          "UA-61"
-        ],
-        "description": "Исторический регион · Львовская, Ивано-Франковская и Тернопольская области"
-      },
-      {
-        "key": "VOLHYNIA",
-        "name": "Volhynia",
-        "members": [
-          "UA-07",
-          "UA-56",
-          "UA-18"
-        ],
-        "description": "Исторический регион · Волынская, Ровенская и Житомирская области"
-      },
-      {
-        "key": "PODOLIA",
-        "name": "Podolia",
-        "members": [
-          "UA-05",
-          "UA-68"
-        ],
-        "description": "Исторический регион · Винницкая и Хмельницкая области"
-      },
-      {
-        "key": "BUKOVINA",
-        "name": "Bukovina",
-        "members": [
-          "UA-77"
-        ],
-        "description": "Исторический регион · Черновицкая область"
-      },
-      {
-        "key": "ZAKARPATTIA",
-        "name": "Zakarpattia",
-        "members": [
-          "UA-21"
-        ],
-        "description": "Исторический регион · Закарпатская область"
-      },
-      {
-        "key": "SIVERIA",
-        "name": "Siveria",
-        "members": [
-          "UA-74",
-          "UA-59"
-        ],
-        "description": "Исторический регион · Черниговская и Сумская области"
-      },
-      {
-        "key": "SLOBODA",
-        "name": "Sloboda Ukraine",
-        "members": [
-          "UA-63"
-        ],
-        "description": "Исторический регион · Харьковская область"
-      },
-      {
-        "key": "DNIEPER",
-        "name": "Dnieper Ukraine",
-        "members": [
-          "UA-32",
-          "UA-71",
-          "UA-53"
-        ],
-        "description": "Исторический регион · Киевская, Черкасская и Полтавская области"
-      },
-      {
-        "key": "KYIV",
-        "name": "Kyiv",
-        "members": [
-          "UA-30"
-        ],
-        "description": "Город со специальным статусом"
-      },
-      {
-        "key": "DONBAS",
-        "name": "Donbas",
-        "members": [
-          "UA-14",
-          "UA-09"
-        ],
-        "description": "Исторический регион · Донецкая и Луганская области"
-      },
-      {
-        "key": "ZAPORIZHZHIA",
-        "name": "Zaporizhzhia",
-        "members": [
-          "UA-23",
-          "UA-12",
-          "UA-35"
-        ],
-        "description": "Исторический регион · Запорожская, Днепропетровская и Кировоградская области"
-      },
-      {
-        "key": "CHORNOMORYA",
-        "name": "Chornomorya",
-        "members": [
-          "UA-51",
-          "UA-48",
-          "UA-65"
-        ],
-        "description": "Исторический регион · Одесская, Николаевская и Херсонская области"
-      },
-      {
-        "key": "CRIMEA",
-        "name": "Crimea",
-        "members": [
-          "UA-43",
-          "UA-40"
-        ],
-        "description": "Исторический регион · Автономная Республика Крым и Севастополь"
-      }
+  "groups": [
+   {
+    "key": "WHOLE",
+    "name": "Сан-Марино",
+    "members": [
+     "276375B17354965621201",
+     "276375B27851101452101",
+     "276375B66072919049103",
+     "276375B67153494303952",
+     "276375B67355364129568",
+     "276375B74977268893733",
+     "276375B76751821521009",
+     "276375B88489846739211",
+     "276375B96225212173401"
     ]
+   }
+  ]
+ },
+ {
+  "iso": "UKR",
+  "level": "GROUPED",
+  "year": "2017",
+  "description": "Исторический регион",
+  "memberField": "isoCode",
+  "source": {
+   "source": "geoBoundaries gbOpen Ukraine ADM1 (OpenStreetMap, Wambacher) — oblasts dissolved into historical regions",
+   "url": "wambachers-osm.website/boundaries/",
+   "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/UKR/ADM1/geoBoundaries-UKR-ADM1.geojson",
+   "license": "Open Data Commons Open Database License 1.0",
+   "licenseUrl": "www.openstreetmap.org/copyright",
+   "note": "User-selected grouping of whole oblasts into historical regions; historical borders differ from oblast borders. Kyiv city stays separate; Sevastopol is part of Crimea."
   },
-  {
-    "iso": "FRA",
-    "nested": true,
-    "parentField": "isoCode",
-    "level": "GROUPED",
-    "year": "2022 / 2024",
-    "description": "Исторический регион",
-    "source": {
-      "source": "geoBoundaries France ADM1 (IGN Admin Express) regions; interior split along Eurostat GISCO NUTS 2024 NUTS 3 (départements)",
-      "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/",
-      "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
-      "license": "Region outlines: Etalab Open License 2.0; département interior: Eurostat GISCO reuse conditions",
-      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
-      "note": "User-selected historical regions built from whole départements (26 after merging Frankia, Anjou, Occitania, Rhône-Alps and Nord (Flanders with Artois) and adding Bourbonnais to Auvergne). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
-    },
-    "groups": [
-      {
-        "key": "NORD",
-        "name": "Nord",
-        "parent": "FR-HDF",
-        "members": [
-          "FRE11",
-          "FRE12"
-        ],
-        "description": "Французская Фландрия и Артуа · департаменты Нор и Па-де-Кале"
-      },
-      {
-        "key": "PICARDY",
-        "name": "Picardy",
-        "parent": "FR-HDF",
-        "members": [
-          "FRE21",
-          "FRE22",
-          "FRE23"
-        ],
-        "description": "Исторический регион · Эна, Уаза и Сомма"
-      },
-      {
-        "key": "NORMANDY",
-        "name": "Normandy",
-        "parent": "FR-NOR",
-        "members": [
-          "FRD11",
-          "FRD12",
-          "FRD13",
-          "FRD21",
-          "FRD22"
-        ],
-        "description": "Исторический регион · совпадает с регионом Нормандия"
-      },
-      {
-        "key": "BRITTANY",
-        "name": "Brittany",
-        "parent": "FR-BRE",
-        "members": [
-          "FRH01",
-          "FRH02",
-          "FRH03",
-          "FRH04"
-        ],
-        "description": "Исторический регион · совпадает с регионом Бретань"
-      },
-      {
-        "key": "ILE-DE-FRANCE",
-        "name": "Île-de-France",
-        "parent": "FR-IDF",
-        "members": [
-          "FR101",
-          "FR102",
-          "FR103",
-          "FR104",
-          "FR105",
-          "FR106",
-          "FR107",
-          "FR108"
-        ],
-        "description": "Исторический регион · совпадает с регионом Иль-де-Франс"
-      },
-      {
-        "key": "FRANKIA",
-        "name": "Frankia",
-        "parent": "FR-CVL",
-        "members": [
-          "FRB01",
-          "FRB02",
-          "FRB03",
-          "FRB04",
-          "FRB05",
-          "FRB06"
-        ],
-        "description": "Орлеане, Турень и Берри · совпадает с регионом Центр — Долина Луары"
-      },
-      {
-        "key": "CHAMPAGNE",
-        "name": "Champagne",
-        "parent": "FR-GES",
-        "members": [
-          "FRF21",
-          "FRF22",
-          "FRF23",
-          "FRF24"
-        ],
-        "description": "Исторический регион · Арденны, Об, Марна и Верхняя Марна"
-      },
-      {
-        "key": "LORRAINE",
-        "name": "Lorraine",
-        "parent": "FR-GES",
-        "members": [
-          "FRF31",
-          "FRF32",
-          "FRF33",
-          "FRF34"
-        ],
-        "description": "Исторический регион · Мёрт и Мозель, Мёз, Мозель и Вогезы"
-      },
-      {
-        "key": "ALSACE",
-        "name": "Alsace",
-        "parent": "FR-GES",
-        "members": [
-          "FRF11",
-          "FRF12"
-        ],
-        "description": "Исторический регион · Нижний и Верхний Рейн"
-      },
-      {
-        "key": "BURGUNDY",
-        "name": "Burgundy",
-        "parent": "FR-BFC",
-        "members": [
-          "FRC11",
-          "FRC12",
-          "FRC13",
-          "FRC14"
-        ],
-        "description": "Исторический регион · Кот-д’Ор, Ньевр, Сона и Луара, Йонна"
-      },
-      {
-        "key": "FRANCHE-COMTE",
-        "name": "Franche-Comté",
-        "parent": "FR-BFC",
-        "members": [
-          "FRC21",
-          "FRC22",
-          "FRC23",
-          "FRC24"
-        ],
-        "description": "Исторический регион · Ду, Юра, Верхняя Сона и Бельфор"
-      },
-      {
-        "key": "ANJOU",
-        "name": "Anjou",
-        "parent": "FR-PDL",
-        "members": [
-          "FRG01",
-          "FRG02",
-          "FRG03",
-          "FRG04"
-        ],
-        "description": "Анжу, Мэн и Нантская область · Атлантическая Луара, Мен и Луара, Майенн и Сарта"
-      },
-      {
-        "key": "VENDEE",
-        "name": "Vendée",
-        "parent": "FR-PDL",
-        "members": [
-          "FRG05"
-        ],
-        "description": "Исторический край, бывший Нижний Пуату · департамент Вандея"
-      },
-      {
-        "key": "POITOU",
-        "name": "Poitou",
-        "parent": "FR-NAQ",
-        "members": [
-          "FRI33",
-          "FRI34"
-        ],
-        "description": "Исторический регион · Дё-Севр и Вьенна"
-      },
-      {
-        "key": "CHARENTES",
-        "name": "Charentes",
-        "parent": "FR-NAQ",
-        "members": [
-          "FRI31",
-          "FRI32"
-        ],
-        "description": "Исторические провинции Ангумуа, Сентонж и Онис · Шаранта и Приморская Шаранта"
-      },
-      {
-        "key": "LIMOUSIN",
-        "name": "Limousin",
-        "parent": "FR-NAQ",
-        "members": [
-          "FRI21",
-          "FRI22",
-          "FRI23"
-        ],
-        "description": "Исторический регион · Коррез, Крёз и Верхняя Вьенна"
-      },
-      {
-        "key": "GUYENNE",
-        "name": "Guyenne",
-        "parent": "FR-NAQ",
-        "members": [
-          "FRI11",
-          "FRI12",
-          "FRI13",
-          "FRI14"
-        ],
-        "description": "Исторический регион · Дордонь (Перигор), Жиронда, Ланды, Ло и Гаронна"
-      },
-      {
-        "key": "BEARN-BASQUE",
-        "name": "Béarn and Basque Country",
-        "parent": "FR-NAQ",
-        "members": [
-          "FRI15"
-        ],
-        "description": "Беарн и Северная Страна Басков · департамент Атлантические Пиренеи"
-      },
-      {
-        "key": "OCCITANIA",
-        "name": "Occitania",
-        "parent": "FR-OCC",
-        "members": [
-          "FRJ11",
-          "FRJ12",
-          "FRJ13",
-          "FRJ14",
-          "FRJ21",
-          "FRJ22",
-          "FRJ23",
-          "FRJ24",
-          "FRJ25",
-          "FRJ26",
-          "FRJ27",
-          "FRJ28"
-        ],
-        "description": "Лангедок, Гасконь, Кверси и Руэрг · регион Окситания без Восточных Пиренеев"
-      },
-      {
-        "key": "ROUSSILLON",
-        "name": "Roussillon",
-        "parent": "FR-OCC",
-        "members": [
-          "FRJ15"
-        ],
-        "description": "Северная Каталония · департамент Восточные Пиренеи"
-      },
-      {
-        "key": "AUVERGNE",
-        "name": "Auvergne",
-        "parent": "FR-ARA",
-        "members": [
-          "FRK11",
-          "FRK12",
-          "FRK13",
-          "FRK14"
-        ],
-        "description": "Овернь и Бурбонне · Алье, Канталь, Верхняя Луара и Пюи-де-Дом"
-      },
-      {
-        "key": "RHONE-ALPS",
-        "name": "Rhône-Alps",
-        "parent": "FR-ARA",
-        "members": [
-          "FRK21",
-          "FRK22",
-          "FRK23",
-          "FRK24",
-          "FRK25",
-          "FRK26"
-        ],
-        "description": "Лионне, Бресс, Дофине и Виваре · Эн, Ардеш, Дром, Изер, Луара и Рона"
-      },
-      {
-        "key": "SAVOY",
-        "name": "Savoy",
-        "parent": "FR-ARA",
-        "members": [
-          "FRK27",
-          "FRK28"
-        ],
-        "description": "Исторический регион · Савойя и Верхняя Савойя"
-      },
-      {
-        "key": "PROVENCE",
-        "name": "Provence",
-        "parent": "FR-PAC",
-        "members": [
-          "FRL01",
-          "FRL02",
-          "FRL04",
-          "FRL05",
-          "FRL06"
-        ],
-        "description": "Исторический регион · Альпы Верхнего Прованса, Верхние Альпы, Буш-дю-Рон, Вар и Воклюз"
-      },
-      {
-        "key": "NICE",
-        "name": "County of Nice",
-        "parent": "FR-PAC",
-        "members": [
-          "FRL03"
-        ],
-        "description": "Историческое графство · департамент Приморские Альпы"
-      },
-      {
-        "key": "CORSICA",
-        "name": "Corsica",
-        "parent": "FR-20R",
-        "members": [
-          "FRM01",
-          "FRM02"
-        ],
-        "description": "Исторический регион · совпадает с Корсикой"
-      }
-    ]
+  "groups": [
+   {
+    "key": "GALICIA",
+    "name": "Galicia",
+    "members": [
+     "UA-46",
+     "UA-26",
+     "UA-61"
+    ],
+    "description": "Исторический регион · Львовская, Ивано-Франковская и Тернопольская области"
+   },
+   {
+    "key": "VOLHYNIA",
+    "name": "Volhynia",
+    "members": [
+     "UA-07",
+     "UA-56",
+     "UA-18"
+    ],
+    "description": "Исторический регион · Волынская, Ровенская и Житомирская области"
+   },
+   {
+    "key": "PODOLIA",
+    "name": "Podolia",
+    "members": [
+     "UA-05",
+     "UA-68"
+    ],
+    "description": "Исторический регион · Винницкая и Хмельницкая области"
+   },
+   {
+    "key": "BUKOVINA",
+    "name": "Bukovina",
+    "members": [
+     "UA-77"
+    ],
+    "description": "Исторический регион · Черновицкая область"
+   },
+   {
+    "key": "ZAKARPATTIA",
+    "name": "Zakarpattia",
+    "members": [
+     "UA-21"
+    ],
+    "description": "Исторический регион · Закарпатская область"
+   },
+   {
+    "key": "SIVERIA",
+    "name": "Siveria",
+    "members": [
+     "UA-74",
+     "UA-59"
+    ],
+    "description": "Исторический регион · Черниговская и Сумская области"
+   },
+   {
+    "key": "SLOBODA",
+    "name": "Sloboda Ukraine",
+    "members": [
+     "UA-63"
+    ],
+    "description": "Исторический регион · Харьковская область"
+   },
+   {
+    "key": "DNIEPER",
+    "name": "Dnieper Ukraine",
+    "members": [
+     "UA-32",
+     "UA-71",
+     "UA-53"
+    ],
+    "description": "Исторический регион · Киевская, Черкасская и Полтавская области"
+   },
+   {
+    "key": "KYIV",
+    "name": "Kyiv",
+    "members": [
+     "UA-30"
+    ],
+    "description": "Город со специальным статусом"
+   },
+   {
+    "key": "DONBAS",
+    "name": "Donbas",
+    "members": [
+     "UA-14",
+     "UA-09"
+    ],
+    "description": "Исторический регион · Донецкая и Луганская области"
+   },
+   {
+    "key": "ZAPORIZHZHIA",
+    "name": "Zaporizhzhia",
+    "members": [
+     "UA-23",
+     "UA-12",
+     "UA-35"
+    ],
+    "description": "Исторический регион · Запорожская, Днепропетровская и Кировоградская области"
+   },
+   {
+    "key": "CHORNOMORYA",
+    "name": "Chornomorya",
+    "members": [
+     "UA-51",
+     "UA-48",
+     "UA-65"
+    ],
+    "description": "Исторический регион · Одесская, Николаевская и Херсонская области"
+   },
+   {
+    "key": "CRIMEA",
+    "name": "Crimea",
+    "members": [
+     "UA-43",
+     "UA-40"
+    ],
+    "description": "Исторический регион · Автономная Республика Крым и Севастополь"
+   }
+  ]
+ },
+ {
+  "iso": "FRA",
+  "nested": true,
+  "parentField": "isoCode",
+  "level": "GROUPED",
+  "year": "2022 / 2024",
+  "description": "Исторический регион",
+  "source": {
+   "source": "geoBoundaries France ADM1 (IGN Admin Express) regions; interior split along Eurostat GISCO NUTS 2024 NUTS 3 (départements)",
+   "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
+   "license": "Region outlines: Etalab Open License 2.0; département interior: Eurostat GISCO reuse conditions",
+   "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+   "note": "User-selected historical regions built from whole départements (26 after merging Frankia, Anjou, Occitania, Rhône-Alps and Nord (Flanders with Artois) and adding Bourbonnais to Auvergne). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
   },
-  {
-    "iso": "DEU",
-    "nested": true,
-    "parentField": "isoCode",
-    "level": "GROUPED",
-    "year": "2021 / 2024",
-    "description": "Федеральная земля",
-    "source": {
-      "source": "geoBoundaries Germany ADM1 (BKG NUTS250) Länder; Baden-Württemberg split along municipalities (Eurostat GISCO LAU 2024) by the historical Baden–Württemberg border, Bavaria and North Rhine-Westphalia along Eurostat GISCO NUTS 2024 Regierungsbezirke",
-      "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
-      "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
-      "license": "Länder outlines: Data license Germany – Attribution – Version 2.0; interior: Eurostat GISCO reuse conditions",
-      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
-      "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, and North Rhine-Westphalia into Rhineland and Westphalia, both along Regierungsbezirke. The other 13 Länder keep their outlines."
-    },
-    "groups": [
-      {
-        "key": "BADEN",
-        "name": "Baden",
-        "parent": "DE-BW",
-        "members": [
-          "08125006",
-          "08125026",
-          "08125034",
-          "08125047",
-          "08125049",
-          "08125068",
-          "08125087",
-          "08126045",
-          "08128006",
-          "08128014",
-          "08128039",
-          "08128045",
-          "08128047",
-          "08128061",
-          "08128064",
-          "08128115",
-          "08128128",
-          "08128131",
-          "08128137",
-          "08128138",
-          "08128139",
-          "08211000",
-          "08212000",
-          "08215007",
-          "08215009",
-          "08215017",
-          "08215021",
-          "08215025",
-          "08215029",
-          "08215039",
-          "08215040",
-          "08215046",
-          "08215047",
-          "08215064",
-          "08215066",
-          "08215082",
-          "08215084",
-          "08215089",
-          "08215090",
-          "08215094",
-          "08215096",
-          "08215097",
-          "08215099",
-          "08215100",
-          "08215101",
-          "08215102",
-          "08215103",
-          "08215105",
-          "08215106",
-          "08215107",
-          "08215108",
-          "08215109",
-          "08215110",
-          "08215111",
-          "08216002",
-          "08216005",
-          "08216006",
-          "08216007",
-          "08216008",
-          "08216009",
-          "08216012",
-          "08216013",
-          "08216015",
-          "08216017",
-          "08216022",
-          "08216023",
-          "08216024",
-          "08216028",
-          "08216033",
-          "08216039",
-          "08216041",
-          "08216043",
-          "08216049",
-          "08216052",
-          "08216059",
-          "08216063",
-          "08221000",
-          "08222000",
-          "08225001",
-          "08225002",
-          "08225009",
-          "08225010",
-          "08225014",
-          "08225024",
-          "08225032",
-          "08225033",
-          "08225039",
-          "08225042",
-          "08225052",
-          "08225058",
-          "08225060",
-          "08225064",
-          "08225067",
-          "08225068",
-          "08225074",
-          "08225075",
-          "08225082",
-          "08225091",
-          "08225109",
-          "08225113",
-          "08225114",
-          "08225115",
-          "08225116",
-          "08225117",
-          "08225118",
-          "08226003",
-          "08226006",
-          "08226009",
-          "08226010",
-          "08226012",
-          "08226013",
-          "08226017",
-          "08226018",
-          "08226020",
-          "08226022",
-          "08226027",
-          "08226028",
-          "08226029",
-          "08226031",
-          "08226032",
-          "08226036",
-          "08226037",
-          "08226038",
-          "08226040",
-          "08226041",
-          "08226046",
-          "08226048",
-          "08226049",
-          "08226054",
-          "08226055",
-          "08226056",
-          "08226058",
-          "08226059",
-          "08226060",
-          "08226062",
-          "08226063",
-          "08226065",
-          "08226066",
-          "08226068",
-          "08226076",
-          "08226080",
-          "08226081",
-          "08226082",
-          "08226084",
-          "08226085",
-          "08226086",
-          "08226091",
-          "08226095",
-          "08226096",
-          "08226097",
-          "08226098",
-          "08226099",
-          "08226101",
-          "08226102",
-          "08226103",
-          "08226104",
-          "08226105",
-          "08226106",
-          "08226107",
-          "08231000",
-          "08236011",
-          "08236030",
-          "08236031",
-          "08236044",
-          "08236046",
-          "08236062",
-          "08236070",
-          "08236071",
-          "08236073",
-          "08236074",
-          "08236075",
-          "08236076",
-          "08237075",
-          "08311000",
-          "08315003",
-          "08315004",
-          "08315006",
-          "08315007",
-          "08315008",
-          "08315013",
-          "08315014",
-          "08315015",
-          "08315016",
-          "08315020",
-          "08315022",
-          "08315028",
-          "08315030",
-          "08315031",
-          "08315033",
-          "08315037",
-          "08315039",
-          "08315041",
-          "08315043",
-          "08315047",
-          "08315048",
-          "08315050",
-          "08315051",
-          "08315052",
-          "08315056",
-          "08315059",
-          "08315064",
-          "08315068",
-          "08315070",
-          "08315072",
-          "08315073",
-          "08315074",
-          "08315076",
-          "08315084",
-          "08315089",
-          "08315094",
-          "08315095",
-          "08315098",
-          "08315102",
-          "08315107",
-          "08315108",
-          "08315109",
-          "08315111",
-          "08315113",
-          "08315115",
-          "08315125",
-          "08315130",
-          "08315131",
-          "08315132",
-          "08315133",
-          "08316002",
-          "08316003",
-          "08316009",
-          "08316010",
-          "08316011",
-          "08316012",
-          "08316013",
-          "08316014",
-          "08316017",
-          "08316020",
-          "08316024",
-          "08316036",
-          "08316037",
-          "08316038",
-          "08316039",
-          "08316042",
-          "08316043",
-          "08316045",
-          "08316049",
-          "08316051",
-          "08316053",
-          "08316054",
-          "08316055",
-          "08316056",
-          "08317001",
-          "08317005",
-          "08317008",
-          "08317009",
-          "08317011",
-          "08317021",
-          "08317026",
-          "08317029",
-          "08317031",
-          "08317034",
-          "08317039",
-          "08317040",
-          "08317041",
-          "08317046",
-          "08317047",
-          "08317051",
-          "08317056",
-          "08317057",
-          "08317059",
-          "08317065",
-          "08317067",
-          "08317068",
-          "08317073",
-          "08317075",
-          "08317078",
-          "08317085",
-          "08317088",
-          "08317089",
-          "08317093",
-          "08317096",
-          "08317097",
-          "08317098",
-          "08317100",
-          "08317102",
-          "08317110",
-          "08317113",
-          "08317114",
-          "08317116",
-          "08317118",
-          "08317121",
-          "08317122",
-          "08317126",
-          "08317127",
-          "08317129",
-          "08317141",
-          "08317145",
-          "08317146",
-          "08317150",
-          "08317151",
-          "08317152",
-          "08317153",
-          "08317971",
-          "08325050",
-          "08325051",
-          "08326003",
-          "08326005",
-          "08326006",
-          "08326012",
-          "08326017",
-          "08326020",
-          "08326027",
-          "08326031",
-          "08326037",
-          "08326041",
-          "08326052",
-          "08326054",
-          "08326055",
-          "08326060",
-          "08326065",
-          "08326068",
-          "08326074",
-          "08326075",
-          "08327008",
-          "08327018",
-          "08327025",
-          "08327038",
-          "08327057",
-          "08335001",
-          "08335002",
-          "08335015",
-          "08335021",
-          "08335022",
-          "08335025",
-          "08335026",
-          "08335028",
-          "08335035",
-          "08335043",
-          "08335055",
-          "08335057",
-          "08335061",
-          "08335063",
-          "08335066",
-          "08335075",
-          "08335077",
-          "08335079",
-          "08335080",
-          "08335081",
-          "08335097",
-          "08335098",
-          "08335099",
-          "08335100",
-          "08336004",
-          "08336006",
-          "08336008",
-          "08336010",
-          "08336014",
-          "08336019",
-          "08336024",
-          "08336025",
-          "08336034",
-          "08336036",
-          "08336043",
-          "08336045",
-          "08336050",
-          "08336057",
-          "08336069",
-          "08336073",
-          "08336075",
-          "08336078",
-          "08336079",
-          "08336080",
-          "08336081",
-          "08336082",
-          "08336084",
-          "08336087",
-          "08336089",
-          "08336090",
-          "08336091",
-          "08336094",
-          "08336096",
-          "08336100",
-          "08336103",
-          "08336104",
-          "08336105",
-          "08336106",
-          "08336107",
-          "08337002",
-          "08337013",
-          "08337022",
-          "08337027",
-          "08337030",
-          "08337032",
-          "08337038",
-          "08337039",
-          "08337045",
-          "08337049",
-          "08337051",
-          "08337053",
-          "08337059",
-          "08337060",
-          "08337062",
-          "08337065",
-          "08337066",
-          "08337070",
-          "08337076",
-          "08337090",
-          "08337096",
-          "08337097",
-          "08337106",
-          "08337108",
-          "08337116",
-          "08337118",
-          "08337123",
-          "08337124",
-          "08337125",
-          "08337126",
-          "08337127",
-          "08337128",
-          "08435005",
-          "08435010",
-          "08435015",
-          "08435018",
-          "08435020",
-          "08435024",
-          "08435034",
-          "08435036",
-          "08435047",
-          "08435052",
-          "08435054",
-          "08435059",
-          "08435066",
-          "08435067",
-          "08437005",
-          "08437056",
-          "08437072",
-          "08437078",
-          "08437088",
-          "08437102",
-          "08437107",
-          "08437123",
-          "08437124"
-        ],
-        "description": "Историческая земля Баден · западная часть Баден-Вюртемберга; граница проведена по общинам"
-      },
-      {
-        "key": "WURTTEMBERG",
-        "name": "Württemberg",
-        "parent": "DE-BW",
-        "members": [
-          "08111000",
-          "08115001",
-          "08115002",
-          "08115003",
-          "08115004",
-          "08115010",
-          "08115013",
-          "08115015",
-          "08115016",
-          "08115021",
-          "08115022",
-          "08115024",
-          "08115028",
-          "08115029",
-          "08115034",
-          "08115037",
-          "08115041",
-          "08115042",
-          "08115044",
-          "08115045",
-          "08115046",
-          "08115048",
-          "08115050",
-          "08115051",
-          "08115052",
-          "08115053",
-          "08115054",
-          "08116004",
-          "08116005",
-          "08116006",
-          "08116007",
-          "08116008",
-          "08116011",
-          "08116012",
-          "08116014",
-          "08116015",
-          "08116016",
-          "08116018",
-          "08116019",
-          "08116020",
-          "08116022",
-          "08116027",
-          "08116029",
-          "08116033",
-          "08116035",
-          "08116036",
-          "08116037",
-          "08116041",
-          "08116042",
-          "08116043",
-          "08116046",
-          "08116047",
-          "08116048",
-          "08116049",
-          "08116050",
-          "08116053",
-          "08116054",
-          "08116056",
-          "08116058",
-          "08116063",
-          "08116068",
-          "08116070",
-          "08116071",
-          "08116072",
-          "08116073",
-          "08116076",
-          "08116077",
-          "08116078",
-          "08116079",
-          "08116080",
-          "08116081",
-          "08117001",
-          "08117002",
-          "08117003",
-          "08117006",
-          "08117007",
-          "08117009",
-          "08117010",
-          "08117011",
-          "08117012",
-          "08117014",
-          "08117015",
-          "08117016",
-          "08117017",
-          "08117018",
-          "08117019",
-          "08117020",
-          "08117023",
-          "08117024",
-          "08117025",
-          "08117026",
-          "08117028",
-          "08117029",
-          "08117030",
-          "08117031",
-          "08117033",
-          "08117035",
-          "08117037",
-          "08117038",
-          "08117042",
-          "08117043",
-          "08117044",
-          "08117049",
-          "08117051",
-          "08117053",
-          "08117055",
-          "08117058",
-          "08117060",
-          "08117061",
-          "08118001",
-          "08118003",
-          "08118006",
-          "08118007",
-          "08118010",
-          "08118011",
-          "08118012",
-          "08118014",
-          "08118015",
-          "08118016",
-          "08118018",
-          "08118019",
-          "08118021",
-          "08118027",
-          "08118028",
-          "08118040",
-          "08118046",
-          "08118047",
-          "08118048",
-          "08118049",
-          "08118050",
-          "08118051",
-          "08118053",
-          "08118054",
-          "08118059",
-          "08118060",
-          "08118063",
-          "08118067",
-          "08118068",
-          "08118070",
-          "08118071",
-          "08118073",
-          "08118074",
-          "08118076",
-          "08118077",
-          "08118078",
-          "08118079",
-          "08118080",
-          "08118081",
-          "08119001",
-          "08119003",
-          "08119004",
-          "08119006",
-          "08119008",
-          "08119018",
-          "08119020",
-          "08119024",
-          "08119037",
-          "08119038",
-          "08119041",
-          "08119042",
-          "08119044",
-          "08119053",
-          "08119055",
-          "08119061",
-          "08119067",
-          "08119068",
-          "08119069",
-          "08119075",
-          "08119076",
-          "08119079",
-          "08119083",
-          "08119084",
-          "08119085",
-          "08119086",
-          "08119087",
-          "08119089",
-          "08119090",
-          "08119091",
-          "08119093",
-          "08121000",
-          "08125001",
-          "08125005",
-          "08125007",
-          "08125008",
-          "08125013",
-          "08125017",
-          "08125021",
-          "08125024",
-          "08125027",
-          "08125030",
-          "08125038",
-          "08125039",
-          "08125046",
-          "08125048",
-          "08125056",
-          "08125057",
-          "08125058",
-          "08125059",
-          "08125061",
-          "08125063",
-          "08125065",
-          "08125066",
-          "08125069",
-          "08125074",
-          "08125078",
-          "08125079",
-          "08125081",
-          "08125084",
-          "08125086",
-          "08125094",
-          "08125096",
-          "08125098",
-          "08125102",
-          "08125103",
-          "08125107",
-          "08125108",
-          "08125110",
-          "08125111",
-          "08125113",
-          "08126011",
-          "08126020",
-          "08126028",
-          "08126039",
-          "08126046",
-          "08126047",
-          "08126056",
-          "08126058",
-          "08126060",
-          "08126066",
-          "08126069",
-          "08126072",
-          "08126085",
-          "08126086",
-          "08126094",
-          "08127008",
-          "08127009",
-          "08127012",
-          "08127013",
-          "08127014",
-          "08127023",
-          "08127025",
-          "08127032",
-          "08127043",
-          "08127046",
-          "08127047",
-          "08127052",
-          "08127056",
-          "08127059",
-          "08127062",
-          "08127063",
-          "08127071",
-          "08127073",
-          "08127075",
-          "08127076",
-          "08127079",
-          "08127086",
-          "08127089",
-          "08127091",
-          "08127099",
-          "08127100",
-          "08127101",
-          "08127102",
-          "08127103",
-          "08127104",
-          "08128007",
-          "08128020",
-          "08128058",
-          "08128082",
-          "08128126",
-          "08135010",
-          "08135015",
-          "08135016",
-          "08135019",
-          "08135020",
-          "08135021",
-          "08135025",
-          "08135026",
-          "08135027",
-          "08135031",
-          "08135032",
-          "08136002",
-          "08136003",
-          "08136007",
-          "08136009",
-          "08136010",
-          "08136015",
-          "08136018",
-          "08136019",
-          "08136020",
-          "08136021",
-          "08136024",
-          "08136027",
-          "08136028",
-          "08136029",
-          "08136033",
-          "08136034",
-          "08136035",
-          "08136037",
-          "08136038",
-          "08136040",
-          "08136042",
-          "08136043",
-          "08136044",
-          "08136045",
-          "08136046",
-          "08136049",
-          "08136050",
-          "08136060",
-          "08136061",
-          "08136062",
-          "08136065",
-          "08136066",
-          "08136068",
-          "08136070",
-          "08136071",
-          "08136075",
-          "08136079",
-          "08136082",
-          "08136084",
-          "08136087",
-          "08136088",
-          "08136089",
-          "08215059",
-          "08216029",
-          "08235006",
-          "08235007",
-          "08235008",
-          "08235018",
-          "08235020",
-          "08235022",
-          "08235025",
-          "08235029",
-          "08235032",
-          "08235033",
-          "08235035",
-          "08235046",
-          "08235047",
-          "08235050",
-          "08235055",
-          "08235057",
-          "08235060",
-          "08235065",
-          "08235066",
-          "08235067",
-          "08235073",
-          "08235079",
-          "08235080",
-          "08235084",
-          "08235085",
-          "08236004",
-          "08236013",
-          "08236019",
-          "08236025",
-          "08236028",
-          "08236033",
-          "08236038",
-          "08236039",
-          "08236040",
-          "08236043",
-          "08236050",
-          "08236061",
-          "08236065",
-          "08236067",
-          "08236068",
-          "08236072",
-          "08237002",
-          "08237004",
-          "08237019",
-          "08237024",
-          "08237027",
-          "08237028",
-          "08237030",
-          "08237032",
-          "08237040",
-          "08237045",
-          "08237054",
-          "08237061",
-          "08237072",
-          "08237073",
-          "08237074",
-          "08325001",
-          "08325009",
-          "08325011",
-          "08325012",
-          "08325014",
-          "08325015",
-          "08325024",
-          "08325036",
-          "08325045",
-          "08325049",
-          "08325053",
-          "08325057",
-          "08325060",
-          "08325061",
-          "08325064",
-          "08325069",
-          "08325070",
-          "08325071",
-          "08325072",
-          "08326010",
-          "08326061",
-          "08327002",
-          "08327004",
-          "08327005",
-          "08327006",
-          "08327007",
-          "08327009",
-          "08327010",
-          "08327011",
-          "08327012",
-          "08327013",
-          "08327016",
-          "08327017",
-          "08327019",
-          "08327020",
-          "08327023",
-          "08327027",
-          "08327029",
-          "08327030",
-          "08327033",
-          "08327036",
-          "08327040",
-          "08327041",
-          "08327046",
-          "08327048",
-          "08327049",
-          "08327050",
-          "08327051",
-          "08327054",
-          "08327055",
-          "08327056",
-          "08335096",
-          "08415014",
-          "08415019",
-          "08415027",
-          "08415028",
-          "08415029",
-          "08415034",
-          "08415039",
-          "08415048",
-          "08415050",
-          "08415053",
-          "08415058",
-          "08415059",
-          "08415060",
-          "08415061",
-          "08415062",
-          "08415073",
-          "08415078",
-          "08415080",
-          "08415085",
-          "08415087",
-          "08415088",
-          "08415089",
-          "08415090",
-          "08415091",
-          "08415092",
-          "08415093",
-          "08415971",
-          "08416006",
-          "08416009",
-          "08416011",
-          "08416015",
-          "08416018",
-          "08416022",
-          "08416023",
-          "08416025",
-          "08416026",
-          "08416031",
-          "08416036",
-          "08416041",
-          "08416048",
-          "08416049",
-          "08416050",
-          "08417002",
-          "08417008",
-          "08417010",
-          "08417013",
-          "08417014",
-          "08417015",
-          "08417016",
-          "08417022",
-          "08417023",
-          "08417025",
-          "08417029",
-          "08417031",
-          "08417036",
-          "08417044",
-          "08417045",
-          "08417047",
-          "08417051",
-          "08417052",
-          "08417054",
-          "08417057",
-          "08417063",
-          "08417071",
-          "08417075",
-          "08417078",
-          "08417079",
-          "08421000",
-          "08425002",
-          "08425004",
-          "08425005",
-          "08425008",
-          "08425011",
-          "08425013",
-          "08425014",
-          "08425017",
-          "08425019",
-          "08425020",
-          "08425022",
-          "08425024",
-          "08425028",
-          "08425031",
-          "08425033",
-          "08425035",
-          "08425036",
-          "08425039",
-          "08425050",
-          "08425052",
-          "08425055",
-          "08425062",
-          "08425064",
-          "08425066",
-          "08425071",
-          "08425072",
-          "08425073",
-          "08425075",
-          "08425079",
-          "08425081",
-          "08425083",
-          "08425084",
-          "08425085",
-          "08425088",
-          "08425090",
-          "08425091",
-          "08425092",
-          "08425093",
-          "08425097",
-          "08425098",
-          "08425104",
-          "08425108",
-          "08425110",
-          "08425112",
-          "08425123",
-          "08425124",
-          "08425125",
-          "08425130",
-          "08425134",
-          "08425135",
-          "08425137",
-          "08425138",
-          "08425139",
-          "08425140",
-          "08425141",
-          "08426001",
-          "08426005",
-          "08426006",
-          "08426008",
-          "08426011",
-          "08426013",
-          "08426014",
-          "08426019",
-          "08426020",
-          "08426021",
-          "08426028",
-          "08426031",
-          "08426035",
-          "08426036",
-          "08426038",
-          "08426043",
-          "08426044",
-          "08426045",
-          "08426058",
-          "08426062",
-          "08426064",
-          "08426065",
-          "08426066",
-          "08426067",
-          "08426070",
-          "08426071",
-          "08426073",
-          "08426074",
-          "08426078",
-          "08426087",
-          "08426090",
-          "08426097",
-          "08426100",
-          "08426108",
-          "08426109",
-          "08426113",
-          "08426117",
-          "08426118",
-          "08426120",
-          "08426121",
-          "08426124",
-          "08426125",
-          "08426128",
-          "08426134",
-          "08426135",
-          "08435013",
-          "08435016",
-          "08435029",
-          "08435030",
-          "08435035",
-          "08435042",
-          "08435045",
-          "08435053",
-          "08435057",
-          "08436001",
-          "08436003",
-          "08436004",
-          "08436005",
-          "08436006",
-          "08436008",
-          "08436009",
-          "08436010",
-          "08436011",
-          "08436012",
-          "08436013",
-          "08436014",
-          "08436018",
-          "08436019",
-          "08436024",
-          "08436027",
-          "08436032",
-          "08436039",
-          "08436040",
-          "08436047",
-          "08436049",
-          "08436052",
-          "08436053",
-          "08436055",
-          "08436064",
-          "08436067",
-          "08436069",
-          "08436077",
-          "08436078",
-          "08436079",
-          "08436081",
-          "08436082",
-          "08436083",
-          "08436085",
-          "08436087",
-          "08436093",
-          "08436094",
-          "08436095",
-          "08436096",
-          "08437008",
-          "08437031",
-          "08437044",
-          "08437047",
-          "08437053",
-          "08437059",
-          "08437065",
-          "08437076",
-          "08437082",
-          "08437086",
-          "08437100",
-          "08437101",
-          "08437104",
-          "08437105",
-          "08437114",
-          "08437118"
-        ],
-        "description": "Историческая земля Вюртемберг вместе с Гогенцоллерном · восточная часть Баден-Вюртемберга"
-      },
-      {
-        "key": "FRANCONIA",
-        "name": "Franconia",
-        "parent": "DE-BY",
-        "members": [
-          "DE24",
-          "DE25",
-          "DE26"
-        ],
-        "description": "Франкония · округа Верхняя, Средняя и Нижняя Франкония"
-      },
-      {
-        "key": "BAVARIA",
-        "name": "Bavaria",
-        "parent": "DE-BY",
-        "members": [
-          "DE21",
-          "DE22",
-          "DE23"
-        ],
-        "description": "Старая Бавария · округа Верхняя Бавария, Нижняя Бавария и Верхний Пфальц"
-      },
-      {
-        "key": "SWABIA",
-        "name": "Swabia",
-        "parent": "DE-BY",
-        "members": [
-          "DE27"
-        ],
-        "description": "Баварская Швабия · округ Швабия"
-      },
-      {
-        "key": "RHINELAND",
-        "name": "Rhineland",
-        "parent": "DE-NW",
-        "members": [
-          "DEA1",
-          "DEA2"
-        ],
-        "description": "Рейнланд · округа Дюссельдорф и Кёльн"
-      },
-      {
-        "key": "WESTPHALIA",
-        "name": "Westphalia",
-        "parent": "DE-NW",
-        "members": [
-          "DEA3",
-          "DEA4",
-          "DEA5"
-        ],
-        "description": "Вестфалия и Липпе · округа Мюнстер, Детмольд и Арнсберг"
-      },
-      {
-        "key": "BERLIN",
-        "name": "Berlin",
-        "parent": "DE-BE",
-        "members": [
-          "DE3"
-        ]
-      },
-      {
-        "key": "BRANDENBURG",
-        "name": "Brandenburg",
-        "parent": "DE-BB",
-        "members": [
-          "DE4"
-        ]
-      },
-      {
-        "key": "BREMEN",
-        "name": "Bremen",
-        "parent": "DE-HB",
-        "members": [
-          "DE5"
-        ]
-      },
-      {
-        "key": "HAMBURG",
-        "name": "Hamburg",
-        "parent": "DE-HH",
-        "members": [
-          "DE6"
-        ]
-      },
-      {
-        "key": "HESSEN",
-        "name": "Hessen",
-        "parent": "DE-HE",
-        "members": [
-          "DE7"
-        ]
-      },
-      {
-        "key": "MECKLENBURG-VORPOMMERN",
-        "name": "Mecklenburg-Vorpommern",
-        "parent": "DE-MV",
-        "members": [
-          "DE8"
-        ]
-      },
-      {
-        "key": "NIEDERSACHSEN",
-        "name": "Niedersachsen",
-        "parent": "DE-NI",
-        "members": [
-          "DE9"
-        ]
-      },
-      {
-        "key": "RHEINLAND-PFALZ",
-        "name": "Rheinland-Pfalz",
-        "parent": "DE-RP",
-        "members": [
-          "DEB"
-        ]
-      },
-      {
-        "key": "SAARLAND",
-        "name": "Saarland",
-        "parent": "DE-SL",
-        "members": [
-          "DEC"
-        ]
-      },
-      {
-        "key": "SACHSEN",
-        "name": "Sachsen",
-        "parent": "DE-SN",
-        "members": [
-          "DED"
-        ]
-      },
-      {
-        "key": "SACHSEN-ANHALT",
-        "name": "Sachsen-Anhalt",
-        "parent": "DE-ST",
-        "members": [
-          "DEE"
-        ]
-      },
-      {
-        "key": "SCHLESWIG-HOLSTEIN",
-        "name": "Schleswig-Holstein",
-        "parent": "DE-SH",
-        "members": [
-          "DEF"
-        ]
-      },
-      {
-        "key": "THURINGEN",
-        "name": "Thüringen",
-        "parent": "DE-TH",
-        "members": [
-          "DEG"
-        ]
-      }
-    ]
+  "groups": [
+   {
+    "key": "NORD",
+    "name": "Nord",
+    "parent": "FR-HDF",
+    "members": [
+     "FRE11",
+     "FRE12"
+    ],
+    "description": "Французская Фландрия и Артуа · департаменты Нор и Па-де-Кале"
+   },
+   {
+    "key": "PICARDY",
+    "name": "Picardy",
+    "parent": "FR-HDF",
+    "members": [
+     "FRE21",
+     "FRE22",
+     "FRE23"
+    ],
+    "description": "Исторический регион · Эна, Уаза и Сомма"
+   },
+   {
+    "key": "NORMANDY",
+    "name": "Normandy",
+    "parent": "FR-NOR",
+    "members": [
+     "FRD11",
+     "FRD12",
+     "FRD13",
+     "FRD21",
+     "FRD22"
+    ],
+    "description": "Исторический регион · совпадает с регионом Нормандия"
+   },
+   {
+    "key": "BRITTANY",
+    "name": "Brittany",
+    "parent": "FR-BRE",
+    "members": [
+     "FRH01",
+     "FRH02",
+     "FRH03",
+     "FRH04"
+    ],
+    "description": "Исторический регион · совпадает с регионом Бретань"
+   },
+   {
+    "key": "ILE-DE-FRANCE",
+    "name": "Île-de-France",
+    "parent": "FR-IDF",
+    "members": [
+     "FR101",
+     "FR102",
+     "FR103",
+     "FR104",
+     "FR105",
+     "FR106",
+     "FR107",
+     "FR108"
+    ],
+    "description": "Исторический регион · совпадает с регионом Иль-де-Франс"
+   },
+   {
+    "key": "FRANKIA",
+    "name": "Frankia",
+    "parent": "FR-CVL",
+    "members": [
+     "FRB01",
+     "FRB02",
+     "FRB03",
+     "FRB04",
+     "FRB05",
+     "FRB06"
+    ],
+    "description": "Орлеане, Турень и Берри · совпадает с регионом Центр — Долина Луары"
+   },
+   {
+    "key": "CHAMPAGNE",
+    "name": "Champagne",
+    "parent": "FR-GES",
+    "members": [
+     "FRF21",
+     "FRF22",
+     "FRF23",
+     "FRF24"
+    ],
+    "description": "Исторический регион · Арденны, Об, Марна и Верхняя Марна"
+   },
+   {
+    "key": "LORRAINE",
+    "name": "Lorraine",
+    "parent": "FR-GES",
+    "members": [
+     "FRF31",
+     "FRF32",
+     "FRF33",
+     "FRF34"
+    ],
+    "description": "Исторический регион · Мёрт и Мозель, Мёз, Мозель и Вогезы"
+   },
+   {
+    "key": "ALSACE",
+    "name": "Alsace",
+    "parent": "FR-GES",
+    "members": [
+     "FRF11",
+     "FRF12"
+    ],
+    "description": "Исторический регион · Нижний и Верхний Рейн"
+   },
+   {
+    "key": "BURGUNDY",
+    "name": "Burgundy",
+    "parent": "FR-BFC",
+    "members": [
+     "FRC11",
+     "FRC12",
+     "FRC13",
+     "FRC14"
+    ],
+    "description": "Исторический регион · Кот-д’Ор, Ньевр, Сона и Луара, Йонна"
+   },
+   {
+    "key": "FRANCHE-COMTE",
+    "name": "Franche-Comté",
+    "parent": "FR-BFC",
+    "members": [
+     "FRC21",
+     "FRC22",
+     "FRC23",
+     "FRC24"
+    ],
+    "description": "Исторический регион · Ду, Юра, Верхняя Сона и Бельфор"
+   },
+   {
+    "key": "ANJOU",
+    "name": "Anjou",
+    "parent": "FR-PDL",
+    "members": [
+     "FRG01",
+     "FRG02",
+     "FRG03",
+     "FRG04"
+    ],
+    "description": "Анжу, Мэн и Нантская область · Атлантическая Луара, Мен и Луара, Майенн и Сарта"
+   },
+   {
+    "key": "VENDEE",
+    "name": "Vendée",
+    "parent": "FR-PDL",
+    "members": [
+     "FRG05"
+    ],
+    "description": "Исторический край, бывший Нижний Пуату · департамент Вандея"
+   },
+   {
+    "key": "POITOU",
+    "name": "Poitou",
+    "parent": "FR-NAQ",
+    "members": [
+     "FRI33",
+     "FRI34"
+    ],
+    "description": "Исторический регион · Дё-Севр и Вьенна"
+   },
+   {
+    "key": "CHARENTES",
+    "name": "Charentes",
+    "parent": "FR-NAQ",
+    "members": [
+     "FRI31",
+     "FRI32"
+    ],
+    "description": "Исторические провинции Ангумуа, Сентонж и Онис · Шаранта и Приморская Шаранта"
+   },
+   {
+    "key": "LIMOUSIN",
+    "name": "Limousin",
+    "parent": "FR-NAQ",
+    "members": [
+     "FRI21",
+     "FRI22",
+     "FRI23"
+    ],
+    "description": "Исторический регион · Коррез, Крёз и Верхняя Вьенна"
+   },
+   {
+    "key": "GUYENNE",
+    "name": "Guyenne",
+    "parent": "FR-NAQ",
+    "members": [
+     "FRI11",
+     "FRI12",
+     "FRI13",
+     "FRI14"
+    ],
+    "description": "Исторический регион · Дордонь (Перигор), Жиронда, Ланды, Ло и Гаронна"
+   },
+   {
+    "key": "BEARN-BASQUE",
+    "name": "Béarn and Basque Country",
+    "parent": "FR-NAQ",
+    "members": [
+     "FRI15"
+    ],
+    "description": "Беарн и Северная Страна Басков · департамент Атлантические Пиренеи"
+   },
+   {
+    "key": "OCCITANIA",
+    "name": "Occitania",
+    "parent": "FR-OCC",
+    "members": [
+     "FRJ11",
+     "FRJ12",
+     "FRJ13",
+     "FRJ14",
+     "FRJ21",
+     "FRJ22",
+     "FRJ23",
+     "FRJ24",
+     "FRJ25",
+     "FRJ26",
+     "FRJ27",
+     "FRJ28"
+    ],
+    "description": "Лангедок, Гасконь, Кверси и Руэрг · регион Окситания без Восточных Пиренеев"
+   },
+   {
+    "key": "ROUSSILLON",
+    "name": "Roussillon",
+    "parent": "FR-OCC",
+    "members": [
+     "FRJ15"
+    ],
+    "description": "Северная Каталония · департамент Восточные Пиренеи"
+   },
+   {
+    "key": "AUVERGNE",
+    "name": "Auvergne",
+    "parent": "FR-ARA",
+    "members": [
+     "FRK11",
+     "FRK12",
+     "FRK13",
+     "FRK14"
+    ],
+    "description": "Овернь и Бурбонне · Алье, Канталь, Верхняя Луара и Пюи-де-Дом"
+   },
+   {
+    "key": "RHONE-ALPS",
+    "name": "Rhône-Alps",
+    "parent": "FR-ARA",
+    "members": [
+     "FRK21",
+     "FRK22",
+     "FRK23",
+     "FRK24",
+     "FRK25",
+     "FRK26"
+    ],
+    "description": "Лионне, Бресс, Дофине и Виваре · Эн, Ардеш, Дром, Изер, Луара и Рона"
+   },
+   {
+    "key": "SAVOY",
+    "name": "Savoy",
+    "parent": "FR-ARA",
+    "members": [
+     "FRK27",
+     "FRK28"
+    ],
+    "description": "Исторический регион · Савойя и Верхняя Савойя"
+   },
+   {
+    "key": "PROVENCE",
+    "name": "Provence",
+    "parent": "FR-PAC",
+    "members": [
+     "FRL01",
+     "FRL02",
+     "FRL04",
+     "FRL05",
+     "FRL06"
+    ],
+    "description": "Исторический регион · Альпы Верхнего Прованса, Верхние Альпы, Буш-дю-Рон, Вар и Воклюз"
+   },
+   {
+    "key": "NICE",
+    "name": "County of Nice",
+    "parent": "FR-PAC",
+    "members": [
+     "FRL03"
+    ],
+    "description": "Историческое графство · департамент Приморские Альпы"
+   },
+   {
+    "key": "CORSICA",
+    "name": "Corsica",
+    "parent": "FR-20R",
+    "members": [
+     "FRM01",
+     "FRM02"
+    ],
+    "description": "Исторический регион · совпадает с Корсикой"
+   }
+  ]
+ },
+ {
+  "iso": "DEU",
+  "nested": true,
+  "parentField": "isoCode",
+  "level": "GROUPED",
+  "year": "2021 / 2024",
+  "description": "Федеральная земля",
+  "source": {
+   "source": "geoBoundaries Germany ADM1 (BKG NUTS250) Länder; Baden-Württemberg split along municipalities (Eurostat GISCO LAU 2024) by the historical Baden–Württemberg border, Bavaria and North Rhine-Westphalia along Eurostat GISCO NUTS 2024 Regierungsbezirke",
+   "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+   "license": "Länder outlines: Data license Germany – Attribution – Version 2.0; interior: Eurostat GISCO reuse conditions",
+   "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+   "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, and North Rhine-Westphalia into Rhineland and Westphalia, both along Regierungsbezirke. The other 13 Länder keep their outlines."
   },
-  {
-    "iso": "GBR",
-    "partial": true,
-    "nested": true,
-    "parentField": "isoCode",
-    "level": "GROUPED",
-    "year": "2021",
-    "description": "Историческая область Шотландии",
-    "source": {
-      "text": "Шотландия: 5 исторических областей из единиц Eurostat GISCO NUTS 3 2021",
-      "note": "User-selected regions: Scotland is split into Pictland (Highlands, islands, Moray and Aberdeenshire), Alba (Fife, Angus, Perth, Stirling and Falkirk), Strathclyde (Glasgow, Lanarkshire, Renfrewshire, Dunbartonshire and Ayrshire), Lothian (Edinburgh, the Lothians and the Borders) and Galloway (Dumfries and Galloway), drawn from whole NUTS 3 2021 units inside the existing Scottish outline. Wales and Northern Ireland are unchanged.",
-      "additional": {
-        "country": "GBR",
-        "source": "Eurostat GISCO NUTS 2021 — Scottish NUTS 3 units grouped into five historical regions",
-        "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2021_4326_LEVL_3.geojson",
-        "license": "© EuroGeographics for the administrative boundaries; Eurostat GISCO reuse conditions",
-        "retrieved": "2026-12-05"
-      }
-    },
-    "groups": [
-      {
-        "key": "SCT-PICTLAND",
-        "name": "Pictland",
-        "parent": "GB-SCT",
-        "members": [
-          "UKM50",
-          "UKM61",
-          "UKM62",
-          "UKM63",
-          "UKM64",
-          "UKM65",
-          "UKM66"
-        ]
-      },
-      {
-        "key": "SCT-ALBA",
-        "name": "Alba",
-        "parent": "GB-SCT",
-        "members": [
-          "UKM71",
-          "UKM72",
-          "UKM76",
-          "UKM77"
-        ]
-      },
-      {
-        "key": "SCT-STRATHCLYDE",
-        "name": "Strathclyde",
-        "parent": "GB-SCT",
-        "members": [
-          "UKM81",
-          "UKM82",
-          "UKM83",
-          "UKM84",
-          "UKM93",
-          "UKM94",
-          "UKM95"
-        ]
-      },
-      {
-        "key": "SCT-LOTHIAN",
-        "name": "Lothian",
-        "parent": "GB-SCT",
-        "members": [
-          "UKM73",
-          "UKM75",
-          "UKM78",
-          "UKM91"
-        ]
-      },
-      {
-        "key": "SCT-GALLOWAY",
-        "name": "Galloway",
-        "parent": "GB-SCT",
-        "members": [
-          "UKM92"
-        ]
-      }
+  "groups": [
+   {
+    "key": "BADEN",
+    "name": "Baden",
+    "parent": "DE-BW",
+    "members": [
+     "08125006",
+     "08125026",
+     "08125034",
+     "08125047",
+     "08125049",
+     "08125068",
+     "08125087",
+     "08126045",
+     "08128006",
+     "08128014",
+     "08128039",
+     "08128045",
+     "08128047",
+     "08128061",
+     "08128064",
+     "08128115",
+     "08128128",
+     "08128131",
+     "08128137",
+     "08128138",
+     "08128139",
+     "08211000",
+     "08212000",
+     "08215007",
+     "08215009",
+     "08215017",
+     "08215021",
+     "08215025",
+     "08215029",
+     "08215039",
+     "08215040",
+     "08215046",
+     "08215047",
+     "08215064",
+     "08215066",
+     "08215082",
+     "08215084",
+     "08215089",
+     "08215090",
+     "08215094",
+     "08215096",
+     "08215097",
+     "08215099",
+     "08215100",
+     "08215101",
+     "08215102",
+     "08215103",
+     "08215105",
+     "08215106",
+     "08215107",
+     "08215108",
+     "08215109",
+     "08215110",
+     "08215111",
+     "08216002",
+     "08216005",
+     "08216006",
+     "08216007",
+     "08216008",
+     "08216009",
+     "08216012",
+     "08216013",
+     "08216015",
+     "08216017",
+     "08216022",
+     "08216023",
+     "08216024",
+     "08216028",
+     "08216033",
+     "08216039",
+     "08216041",
+     "08216043",
+     "08216049",
+     "08216052",
+     "08216059",
+     "08216063",
+     "08221000",
+     "08222000",
+     "08225001",
+     "08225002",
+     "08225009",
+     "08225010",
+     "08225014",
+     "08225024",
+     "08225032",
+     "08225033",
+     "08225039",
+     "08225042",
+     "08225052",
+     "08225058",
+     "08225060",
+     "08225064",
+     "08225067",
+     "08225068",
+     "08225074",
+     "08225075",
+     "08225082",
+     "08225091",
+     "08225109",
+     "08225113",
+     "08225114",
+     "08225115",
+     "08225116",
+     "08225117",
+     "08225118",
+     "08226003",
+     "08226006",
+     "08226009",
+     "08226010",
+     "08226012",
+     "08226013",
+     "08226017",
+     "08226018",
+     "08226020",
+     "08226022",
+     "08226027",
+     "08226028",
+     "08226029",
+     "08226031",
+     "08226032",
+     "08226036",
+     "08226037",
+     "08226038",
+     "08226040",
+     "08226041",
+     "08226046",
+     "08226048",
+     "08226049",
+     "08226054",
+     "08226055",
+     "08226056",
+     "08226058",
+     "08226059",
+     "08226060",
+     "08226062",
+     "08226063",
+     "08226065",
+     "08226066",
+     "08226068",
+     "08226076",
+     "08226080",
+     "08226081",
+     "08226082",
+     "08226084",
+     "08226085",
+     "08226086",
+     "08226091",
+     "08226095",
+     "08226096",
+     "08226097",
+     "08226098",
+     "08226099",
+     "08226101",
+     "08226102",
+     "08226103",
+     "08226104",
+     "08226105",
+     "08226106",
+     "08226107",
+     "08231000",
+     "08236011",
+     "08236030",
+     "08236031",
+     "08236044",
+     "08236046",
+     "08236062",
+     "08236070",
+     "08236071",
+     "08236073",
+     "08236074",
+     "08236075",
+     "08236076",
+     "08237075",
+     "08311000",
+     "08315003",
+     "08315004",
+     "08315006",
+     "08315007",
+     "08315008",
+     "08315013",
+     "08315014",
+     "08315015",
+     "08315016",
+     "08315020",
+     "08315022",
+     "08315028",
+     "08315030",
+     "08315031",
+     "08315033",
+     "08315037",
+     "08315039",
+     "08315041",
+     "08315043",
+     "08315047",
+     "08315048",
+     "08315050",
+     "08315051",
+     "08315052",
+     "08315056",
+     "08315059",
+     "08315064",
+     "08315068",
+     "08315070",
+     "08315072",
+     "08315073",
+     "08315074",
+     "08315076",
+     "08315084",
+     "08315089",
+     "08315094",
+     "08315095",
+     "08315098",
+     "08315102",
+     "08315107",
+     "08315108",
+     "08315109",
+     "08315111",
+     "08315113",
+     "08315115",
+     "08315125",
+     "08315130",
+     "08315131",
+     "08315132",
+     "08315133",
+     "08316002",
+     "08316003",
+     "08316009",
+     "08316010",
+     "08316011",
+     "08316012",
+     "08316013",
+     "08316014",
+     "08316017",
+     "08316020",
+     "08316024",
+     "08316036",
+     "08316037",
+     "08316038",
+     "08316039",
+     "08316042",
+     "08316043",
+     "08316045",
+     "08316049",
+     "08316051",
+     "08316053",
+     "08316054",
+     "08316055",
+     "08316056",
+     "08317001",
+     "08317005",
+     "08317008",
+     "08317009",
+     "08317011",
+     "08317021",
+     "08317026",
+     "08317029",
+     "08317031",
+     "08317034",
+     "08317039",
+     "08317040",
+     "08317041",
+     "08317046",
+     "08317047",
+     "08317051",
+     "08317056",
+     "08317057",
+     "08317059",
+     "08317065",
+     "08317067",
+     "08317068",
+     "08317073",
+     "08317075",
+     "08317078",
+     "08317085",
+     "08317088",
+     "08317089",
+     "08317093",
+     "08317096",
+     "08317097",
+     "08317098",
+     "08317100",
+     "08317102",
+     "08317110",
+     "08317113",
+     "08317114",
+     "08317116",
+     "08317118",
+     "08317121",
+     "08317122",
+     "08317126",
+     "08317127",
+     "08317129",
+     "08317141",
+     "08317145",
+     "08317146",
+     "08317150",
+     "08317151",
+     "08317152",
+     "08317153",
+     "08317971",
+     "08325050",
+     "08325051",
+     "08326003",
+     "08326005",
+     "08326006",
+     "08326012",
+     "08326017",
+     "08326020",
+     "08326027",
+     "08326031",
+     "08326037",
+     "08326041",
+     "08326052",
+     "08326054",
+     "08326055",
+     "08326060",
+     "08326065",
+     "08326068",
+     "08326074",
+     "08326075",
+     "08327008",
+     "08327018",
+     "08327025",
+     "08327038",
+     "08327057",
+     "08335001",
+     "08335002",
+     "08335015",
+     "08335021",
+     "08335022",
+     "08335025",
+     "08335026",
+     "08335028",
+     "08335035",
+     "08335043",
+     "08335055",
+     "08335057",
+     "08335061",
+     "08335063",
+     "08335066",
+     "08335075",
+     "08335077",
+     "08335079",
+     "08335080",
+     "08335081",
+     "08335097",
+     "08335098",
+     "08335099",
+     "08335100",
+     "08336004",
+     "08336006",
+     "08336008",
+     "08336010",
+     "08336014",
+     "08336019",
+     "08336024",
+     "08336025",
+     "08336034",
+     "08336036",
+     "08336043",
+     "08336045",
+     "08336050",
+     "08336057",
+     "08336069",
+     "08336073",
+     "08336075",
+     "08336078",
+     "08336079",
+     "08336080",
+     "08336081",
+     "08336082",
+     "08336084",
+     "08336087",
+     "08336089",
+     "08336090",
+     "08336091",
+     "08336094",
+     "08336096",
+     "08336100",
+     "08336103",
+     "08336104",
+     "08336105",
+     "08336106",
+     "08336107",
+     "08337002",
+     "08337013",
+     "08337022",
+     "08337027",
+     "08337030",
+     "08337032",
+     "08337038",
+     "08337039",
+     "08337045",
+     "08337049",
+     "08337051",
+     "08337053",
+     "08337059",
+     "08337060",
+     "08337062",
+     "08337065",
+     "08337066",
+     "08337070",
+     "08337076",
+     "08337090",
+     "08337096",
+     "08337097",
+     "08337106",
+     "08337108",
+     "08337116",
+     "08337118",
+     "08337123",
+     "08337124",
+     "08337125",
+     "08337126",
+     "08337127",
+     "08337128",
+     "08435005",
+     "08435010",
+     "08435015",
+     "08435018",
+     "08435020",
+     "08435024",
+     "08435034",
+     "08435036",
+     "08435047",
+     "08435052",
+     "08435054",
+     "08435059",
+     "08435066",
+     "08435067",
+     "08437005",
+     "08437056",
+     "08437072",
+     "08437078",
+     "08437088",
+     "08437102",
+     "08437107",
+     "08437123",
+     "08437124"
+    ],
+    "description": "Историческая земля Баден · западная часть Баден-Вюртемберга; граница проведена по общинам"
+   },
+   {
+    "key": "WURTTEMBERG",
+    "name": "Württemberg",
+    "parent": "DE-BW",
+    "members": [
+     "08111000",
+     "08115001",
+     "08115002",
+     "08115003",
+     "08115004",
+     "08115010",
+     "08115013",
+     "08115015",
+     "08115016",
+     "08115021",
+     "08115022",
+     "08115024",
+     "08115028",
+     "08115029",
+     "08115034",
+     "08115037",
+     "08115041",
+     "08115042",
+     "08115044",
+     "08115045",
+     "08115046",
+     "08115048",
+     "08115050",
+     "08115051",
+     "08115052",
+     "08115053",
+     "08115054",
+     "08116004",
+     "08116005",
+     "08116006",
+     "08116007",
+     "08116008",
+     "08116011",
+     "08116012",
+     "08116014",
+     "08116015",
+     "08116016",
+     "08116018",
+     "08116019",
+     "08116020",
+     "08116022",
+     "08116027",
+     "08116029",
+     "08116033",
+     "08116035",
+     "08116036",
+     "08116037",
+     "08116041",
+     "08116042",
+     "08116043",
+     "08116046",
+     "08116047",
+     "08116048",
+     "08116049",
+     "08116050",
+     "08116053",
+     "08116054",
+     "08116056",
+     "08116058",
+     "08116063",
+     "08116068",
+     "08116070",
+     "08116071",
+     "08116072",
+     "08116073",
+     "08116076",
+     "08116077",
+     "08116078",
+     "08116079",
+     "08116080",
+     "08116081",
+     "08117001",
+     "08117002",
+     "08117003",
+     "08117006",
+     "08117007",
+     "08117009",
+     "08117010",
+     "08117011",
+     "08117012",
+     "08117014",
+     "08117015",
+     "08117016",
+     "08117017",
+     "08117018",
+     "08117019",
+     "08117020",
+     "08117023",
+     "08117024",
+     "08117025",
+     "08117026",
+     "08117028",
+     "08117029",
+     "08117030",
+     "08117031",
+     "08117033",
+     "08117035",
+     "08117037",
+     "08117038",
+     "08117042",
+     "08117043",
+     "08117044",
+     "08117049",
+     "08117051",
+     "08117053",
+     "08117055",
+     "08117058",
+     "08117060",
+     "08117061",
+     "08118001",
+     "08118003",
+     "08118006",
+     "08118007",
+     "08118010",
+     "08118011",
+     "08118012",
+     "08118014",
+     "08118015",
+     "08118016",
+     "08118018",
+     "08118019",
+     "08118021",
+     "08118027",
+     "08118028",
+     "08118040",
+     "08118046",
+     "08118047",
+     "08118048",
+     "08118049",
+     "08118050",
+     "08118051",
+     "08118053",
+     "08118054",
+     "08118059",
+     "08118060",
+     "08118063",
+     "08118067",
+     "08118068",
+     "08118070",
+     "08118071",
+     "08118073",
+     "08118074",
+     "08118076",
+     "08118077",
+     "08118078",
+     "08118079",
+     "08118080",
+     "08118081",
+     "08119001",
+     "08119003",
+     "08119004",
+     "08119006",
+     "08119008",
+     "08119018",
+     "08119020",
+     "08119024",
+     "08119037",
+     "08119038",
+     "08119041",
+     "08119042",
+     "08119044",
+     "08119053",
+     "08119055",
+     "08119061",
+     "08119067",
+     "08119068",
+     "08119069",
+     "08119075",
+     "08119076",
+     "08119079",
+     "08119083",
+     "08119084",
+     "08119085",
+     "08119086",
+     "08119087",
+     "08119089",
+     "08119090",
+     "08119091",
+     "08119093",
+     "08121000",
+     "08125001",
+     "08125005",
+     "08125007",
+     "08125008",
+     "08125013",
+     "08125017",
+     "08125021",
+     "08125024",
+     "08125027",
+     "08125030",
+     "08125038",
+     "08125039",
+     "08125046",
+     "08125048",
+     "08125056",
+     "08125057",
+     "08125058",
+     "08125059",
+     "08125061",
+     "08125063",
+     "08125065",
+     "08125066",
+     "08125069",
+     "08125074",
+     "08125078",
+     "08125079",
+     "08125081",
+     "08125084",
+     "08125086",
+     "08125094",
+     "08125096",
+     "08125098",
+     "08125102",
+     "08125103",
+     "08125107",
+     "08125108",
+     "08125110",
+     "08125111",
+     "08125113",
+     "08126011",
+     "08126020",
+     "08126028",
+     "08126039",
+     "08126046",
+     "08126047",
+     "08126056",
+     "08126058",
+     "08126060",
+     "08126066",
+     "08126069",
+     "08126072",
+     "08126085",
+     "08126086",
+     "08126094",
+     "08127008",
+     "08127009",
+     "08127012",
+     "08127013",
+     "08127014",
+     "08127023",
+     "08127025",
+     "08127032",
+     "08127043",
+     "08127046",
+     "08127047",
+     "08127052",
+     "08127056",
+     "08127059",
+     "08127062",
+     "08127063",
+     "08127071",
+     "08127073",
+     "08127075",
+     "08127076",
+     "08127079",
+     "08127086",
+     "08127089",
+     "08127091",
+     "08127099",
+     "08127100",
+     "08127101",
+     "08127102",
+     "08127103",
+     "08127104",
+     "08128007",
+     "08128020",
+     "08128058",
+     "08128082",
+     "08128126",
+     "08135010",
+     "08135015",
+     "08135016",
+     "08135019",
+     "08135020",
+     "08135021",
+     "08135025",
+     "08135026",
+     "08135027",
+     "08135031",
+     "08135032",
+     "08136002",
+     "08136003",
+     "08136007",
+     "08136009",
+     "08136010",
+     "08136015",
+     "08136018",
+     "08136019",
+     "08136020",
+     "08136021",
+     "08136024",
+     "08136027",
+     "08136028",
+     "08136029",
+     "08136033",
+     "08136034",
+     "08136035",
+     "08136037",
+     "08136038",
+     "08136040",
+     "08136042",
+     "08136043",
+     "08136044",
+     "08136045",
+     "08136046",
+     "08136049",
+     "08136050",
+     "08136060",
+     "08136061",
+     "08136062",
+     "08136065",
+     "08136066",
+     "08136068",
+     "08136070",
+     "08136071",
+     "08136075",
+     "08136079",
+     "08136082",
+     "08136084",
+     "08136087",
+     "08136088",
+     "08136089",
+     "08215059",
+     "08216029",
+     "08235006",
+     "08235007",
+     "08235008",
+     "08235018",
+     "08235020",
+     "08235022",
+     "08235025",
+     "08235029",
+     "08235032",
+     "08235033",
+     "08235035",
+     "08235046",
+     "08235047",
+     "08235050",
+     "08235055",
+     "08235057",
+     "08235060",
+     "08235065",
+     "08235066",
+     "08235067",
+     "08235073",
+     "08235079",
+     "08235080",
+     "08235084",
+     "08235085",
+     "08236004",
+     "08236013",
+     "08236019",
+     "08236025",
+     "08236028",
+     "08236033",
+     "08236038",
+     "08236039",
+     "08236040",
+     "08236043",
+     "08236050",
+     "08236061",
+     "08236065",
+     "08236067",
+     "08236068",
+     "08236072",
+     "08237002",
+     "08237004",
+     "08237019",
+     "08237024",
+     "08237027",
+     "08237028",
+     "08237030",
+     "08237032",
+     "08237040",
+     "08237045",
+     "08237054",
+     "08237061",
+     "08237072",
+     "08237073",
+     "08237074",
+     "08325001",
+     "08325009",
+     "08325011",
+     "08325012",
+     "08325014",
+     "08325015",
+     "08325024",
+     "08325036",
+     "08325045",
+     "08325049",
+     "08325053",
+     "08325057",
+     "08325060",
+     "08325061",
+     "08325064",
+     "08325069",
+     "08325070",
+     "08325071",
+     "08325072",
+     "08326010",
+     "08326061",
+     "08327002",
+     "08327004",
+     "08327005",
+     "08327006",
+     "08327007",
+     "08327009",
+     "08327010",
+     "08327011",
+     "08327012",
+     "08327013",
+     "08327016",
+     "08327017",
+     "08327019",
+     "08327020",
+     "08327023",
+     "08327027",
+     "08327029",
+     "08327030",
+     "08327033",
+     "08327036",
+     "08327040",
+     "08327041",
+     "08327046",
+     "08327048",
+     "08327049",
+     "08327050",
+     "08327051",
+     "08327054",
+     "08327055",
+     "08327056",
+     "08335096",
+     "08415014",
+     "08415019",
+     "08415027",
+     "08415028",
+     "08415029",
+     "08415034",
+     "08415039",
+     "08415048",
+     "08415050",
+     "08415053",
+     "08415058",
+     "08415059",
+     "08415060",
+     "08415061",
+     "08415062",
+     "08415073",
+     "08415078",
+     "08415080",
+     "08415085",
+     "08415087",
+     "08415088",
+     "08415089",
+     "08415090",
+     "08415091",
+     "08415092",
+     "08415093",
+     "08415971",
+     "08416006",
+     "08416009",
+     "08416011",
+     "08416015",
+     "08416018",
+     "08416022",
+     "08416023",
+     "08416025",
+     "08416026",
+     "08416031",
+     "08416036",
+     "08416041",
+     "08416048",
+     "08416049",
+     "08416050",
+     "08417002",
+     "08417008",
+     "08417010",
+     "08417013",
+     "08417014",
+     "08417015",
+     "08417016",
+     "08417022",
+     "08417023",
+     "08417025",
+     "08417029",
+     "08417031",
+     "08417036",
+     "08417044",
+     "08417045",
+     "08417047",
+     "08417051",
+     "08417052",
+     "08417054",
+     "08417057",
+     "08417063",
+     "08417071",
+     "08417075",
+     "08417078",
+     "08417079",
+     "08421000",
+     "08425002",
+     "08425004",
+     "08425005",
+     "08425008",
+     "08425011",
+     "08425013",
+     "08425014",
+     "08425017",
+     "08425019",
+     "08425020",
+     "08425022",
+     "08425024",
+     "08425028",
+     "08425031",
+     "08425033",
+     "08425035",
+     "08425036",
+     "08425039",
+     "08425050",
+     "08425052",
+     "08425055",
+     "08425062",
+     "08425064",
+     "08425066",
+     "08425071",
+     "08425072",
+     "08425073",
+     "08425075",
+     "08425079",
+     "08425081",
+     "08425083",
+     "08425084",
+     "08425085",
+     "08425088",
+     "08425090",
+     "08425091",
+     "08425092",
+     "08425093",
+     "08425097",
+     "08425098",
+     "08425104",
+     "08425108",
+     "08425110",
+     "08425112",
+     "08425123",
+     "08425124",
+     "08425125",
+     "08425130",
+     "08425134",
+     "08425135",
+     "08425137",
+     "08425138",
+     "08425139",
+     "08425140",
+     "08425141",
+     "08426001",
+     "08426005",
+     "08426006",
+     "08426008",
+     "08426011",
+     "08426013",
+     "08426014",
+     "08426019",
+     "08426020",
+     "08426021",
+     "08426028",
+     "08426031",
+     "08426035",
+     "08426036",
+     "08426038",
+     "08426043",
+     "08426044",
+     "08426045",
+     "08426058",
+     "08426062",
+     "08426064",
+     "08426065",
+     "08426066",
+     "08426067",
+     "08426070",
+     "08426071",
+     "08426073",
+     "08426074",
+     "08426078",
+     "08426087",
+     "08426090",
+     "08426097",
+     "08426100",
+     "08426108",
+     "08426109",
+     "08426113",
+     "08426117",
+     "08426118",
+     "08426120",
+     "08426121",
+     "08426124",
+     "08426125",
+     "08426128",
+     "08426134",
+     "08426135",
+     "08435013",
+     "08435016",
+     "08435029",
+     "08435030",
+     "08435035",
+     "08435042",
+     "08435045",
+     "08435053",
+     "08435057",
+     "08436001",
+     "08436003",
+     "08436004",
+     "08436005",
+     "08436006",
+     "08436008",
+     "08436009",
+     "08436010",
+     "08436011",
+     "08436012",
+     "08436013",
+     "08436014",
+     "08436018",
+     "08436019",
+     "08436024",
+     "08436027",
+     "08436032",
+     "08436039",
+     "08436040",
+     "08436047",
+     "08436049",
+     "08436052",
+     "08436053",
+     "08436055",
+     "08436064",
+     "08436067",
+     "08436069",
+     "08436077",
+     "08436078",
+     "08436079",
+     "08436081",
+     "08436082",
+     "08436083",
+     "08436085",
+     "08436087",
+     "08436093",
+     "08436094",
+     "08436095",
+     "08436096",
+     "08437008",
+     "08437031",
+     "08437044",
+     "08437047",
+     "08437053",
+     "08437059",
+     "08437065",
+     "08437076",
+     "08437082",
+     "08437086",
+     "08437100",
+     "08437101",
+     "08437104",
+     "08437105",
+     "08437114",
+     "08437118"
+    ],
+    "description": "Историческая земля Вюртемберг вместе с Гогенцоллерном · восточная часть Баден-Вюртемберга"
+   },
+   {
+    "key": "FRANCONIA",
+    "name": "Franconia",
+    "parent": "DE-BY",
+    "members": [
+     "DE24",
+     "DE25",
+     "DE26"
+    ],
+    "description": "Франкония · округа Верхняя, Средняя и Нижняя Франкония"
+   },
+   {
+    "key": "BAVARIA",
+    "name": "Bavaria",
+    "parent": "DE-BY",
+    "members": [
+     "DE21",
+     "DE22",
+     "DE23"
+    ],
+    "description": "Старая Бавария · округа Верхняя Бавария, Нижняя Бавария и Верхний Пфальц"
+   },
+   {
+    "key": "SWABIA",
+    "name": "Swabia",
+    "parent": "DE-BY",
+    "members": [
+     "DE27"
+    ],
+    "description": "Баварская Швабия · округ Швабия"
+   },
+   {
+    "key": "RHINELAND",
+    "name": "Rhineland",
+    "parent": "DE-NW",
+    "members": [
+     "DEA1",
+     "DEA2"
+    ],
+    "description": "Рейнланд · округа Дюссельдорф и Кёльн"
+   },
+   {
+    "key": "WESTPHALIA",
+    "name": "Westphalia",
+    "parent": "DE-NW",
+    "members": [
+     "DEA3",
+     "DEA4",
+     "DEA5"
+    ],
+    "description": "Вестфалия и Липпе · округа Мюнстер, Детмольд и Арнсберг"
+   },
+   {
+    "key": "BERLIN",
+    "name": "Berlin",
+    "parent": "DE-BE",
+    "members": [
+     "DE3"
     ]
+   },
+   {
+    "key": "BRANDENBURG",
+    "name": "Brandenburg",
+    "parent": "DE-BB",
+    "members": [
+     "DE4"
+    ]
+   },
+   {
+    "key": "BREMEN",
+    "name": "Bremen",
+    "parent": "DE-HB",
+    "members": [
+     "DE5"
+    ]
+   },
+   {
+    "key": "HAMBURG",
+    "name": "Hamburg",
+    "parent": "DE-HH",
+    "members": [
+     "DE6"
+    ]
+   },
+   {
+    "key": "HESSEN",
+    "name": "Hessen",
+    "parent": "DE-HE",
+    "members": [
+     "DE7"
+    ]
+   },
+   {
+    "key": "MECKLENBURG-VORPOMMERN",
+    "name": "Mecklenburg-Vorpommern",
+    "parent": "DE-MV",
+    "members": [
+     "DE8"
+    ]
+   },
+   {
+    "key": "NIEDERSACHSEN",
+    "name": "Niedersachsen",
+    "parent": "DE-NI",
+    "members": [
+     "DE9"
+    ]
+   },
+   {
+    "key": "RHEINLAND-PFALZ",
+    "name": "Rheinland-Pfalz",
+    "parent": "DE-RP",
+    "members": [
+     "DEB"
+    ]
+   },
+   {
+    "key": "SAARLAND",
+    "name": "Saarland",
+    "parent": "DE-SL",
+    "members": [
+     "DEC"
+    ]
+   },
+   {
+    "key": "SACHSEN",
+    "name": "Sachsen",
+    "parent": "DE-SN",
+    "members": [
+     "DED"
+    ]
+   },
+   {
+    "key": "SACHSEN-ANHALT",
+    "name": "Sachsen-Anhalt",
+    "parent": "DE-ST",
+    "members": [
+     "DEE"
+    ]
+   },
+   {
+    "key": "SCHLESWIG-HOLSTEIN",
+    "name": "Schleswig-Holstein",
+    "parent": "DE-SH",
+    "members": [
+     "DEF"
+    ]
+   },
+   {
+    "key": "THURINGEN",
+    "name": "Thüringen",
+    "parent": "DE-TH",
+    "members": [
+     "DEG"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "GBR",
+  "partial": true,
+  "nested": true,
+  "parentField": "isoCode",
+  "level": "GROUPED",
+  "year": "2021",
+  "description": "Историческая область Шотландии",
+  "source": {
+   "text": "Шотландия: 5 исторических областей из единиц Eurostat GISCO NUTS 3 2021",
+   "note": "User-selected regions: Scotland is split into Pictland (Highlands, islands, Moray and Aberdeenshire), Alba (Fife, Angus, Perth, Stirling and Falkirk), Strathclyde (Glasgow, Lanarkshire, Renfrewshire, Dunbartonshire and Ayrshire), Lothian (Edinburgh, the Lothians and the Borders) and Galloway (Dumfries and Galloway), drawn from whole NUTS 3 2021 units inside the existing Scottish outline. Wales and Northern Ireland are unchanged.",
+   "additional": {
+    "country": "GBR",
+    "source": "Eurostat GISCO NUTS 2021 — Scottish NUTS 3 units grouped into five historical regions",
+    "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2021_4326_LEVL_3.geojson",
+    "license": "© EuroGeographics for the administrative boundaries; Eurostat GISCO reuse conditions",
+    "retrieved": "2026-12-05"
+   }
   },
-  {
-    "iso": "GBR",
-    "partial": true,
-    "level": "GROUPED",
-    "year": "OS Boundary-Line edition",
-    "source": {
-      "text": "Англия: Sussex, Yorkshire, West Country и West Midlands объединены из 15 церемониальных графств; графство West Midlands названо Birmingham",
-      "note": "User-selected change: in England, East Sussex and West Sussex form Sussex; North, West and South Yorkshire and the East Riding of Yorkshire form Yorkshire; Gloucestershire, Wiltshire and Dorset form the West Country; Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire and Warwickshire form the West Midlands. The metropolitan county of the West Midlands is renamed Birmingham. The merged regions keep the outer boundaries of their ceremonial counties; the other English counties are unchanged."
-    },
-    "groups": [
-      {
-        "key": "ENG-BIRMINGHAM",
-        "name": "Birmingham",
-        "members": [
-          "West Midlands"
-        ],
-        "description": "Англия · метропольное графство West Midlands"
-      },
-      {
-        "key": "ENG-SUSSEX",
-        "name": "Sussex",
-        "members": [
-          "East Sussex",
-          "West Sussex"
-        ],
-        "description": "Англия · историческое графство (East Sussex и West Sussex)"
-      },
-      {
-        "key": "ENG-YORKSHIRE",
-        "name": "Yorkshire",
-        "members": [
-          "North Yorkshire",
-          "West Yorkshire",
-          "South Yorkshire",
-          "East Riding of Yorkshire"
-        ],
-        "description": "Англия · историческое графство (North, West и South Yorkshire, East Riding)"
-      },
-      {
-        "key": "ENG-WEST-COUNTRY",
-        "name": "West Country",
-        "members": [
-          "Gloucestershire",
-          "Wiltshire",
-          "Dorset"
-        ],
-        "description": "Англия · Gloucestershire, Wiltshire и Dorset"
-      },
-      {
-        "key": "ENG-WEST-MIDLANDS",
-        "name": "West Midlands",
-        "members": [
-          "Cheshire",
-          "Shropshire",
-          "Staffordshire",
-          "Herefordshire",
-          "Worcestershire",
-          "Warwickshire"
-        ],
-        "description": "Англия · Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire и Warwickshire"
-      }
+  "groups": [
+   {
+    "key": "SCT-PICTLAND",
+    "name": "Pictland",
+    "parent": "GB-SCT",
+    "members": [
+     "UKM50",
+     "UKM61",
+     "UKM62",
+     "UKM63",
+     "UKM64",
+     "UKM65",
+     "UKM66"
     ]
+   },
+   {
+    "key": "SCT-ALBA",
+    "name": "Alba",
+    "parent": "GB-SCT",
+    "members": [
+     "UKM71",
+     "UKM72",
+     "UKM76",
+     "UKM77"
+    ]
+   },
+   {
+    "key": "SCT-STRATHCLYDE",
+    "name": "Strathclyde",
+    "parent": "GB-SCT",
+    "members": [
+     "UKM81",
+     "UKM82",
+     "UKM83",
+     "UKM84",
+     "UKM93",
+     "UKM94",
+     "UKM95"
+    ]
+   },
+   {
+    "key": "SCT-LOTHIAN",
+    "name": "Lothian",
+    "parent": "GB-SCT",
+    "members": [
+     "UKM73",
+     "UKM75",
+     "UKM78",
+     "UKM91"
+    ]
+   },
+   {
+    "key": "SCT-GALLOWAY",
+    "name": "Galloway",
+    "parent": "GB-SCT",
+    "members": [
+     "UKM92"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "GBR",
+  "partial": true,
+  "level": "GROUPED",
+  "year": "OS Boundary-Line edition",
+  "source": {
+   "text": "Англия: Sussex, Yorkshire, West Country и West Midlands объединены из 15 церемониальных графств; графство West Midlands названо Birmingham",
+   "note": "User-selected change: in England, East Sussex and West Sussex form Sussex; North, West and South Yorkshire and the East Riding of Yorkshire form Yorkshire; Gloucestershire, Wiltshire and Dorset form the West Country; Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire and Warwickshire form the West Midlands. The metropolitan county of the West Midlands is renamed Birmingham. The merged regions keep the outer boundaries of their ceremonial counties; the other English counties are unchanged."
   },
-  {
-    "iso": "SWE",
-    "memberField": "isoCode",
-    "level": "GROUPED",
-    "year": "2009",
-    "source": {
-      "source": "geoBoundaries, Erik Frohne — 21 län dissolved into five regions",
-      "note": "User-selected regions: Norrland (Norrbotten, Västerbotten, Västernorrland, Jämtland), Svealand (Gävleborg, Uppsala, Stockholm, Västmanland, Dalarna, Södermanland), Götaland (Jönköping, Västra Götaland, Östergötland, Örebro, Värmland, Halland, Kronoberg, Kalmar, Blekinge), Skåne and Gotland. Whole län; Blekinge is placed in Götaland."
-    },
-    "groups": [
-      {
-        "key": "NORRLAND",
-        "name": "Norrland",
-        "members": [
-          "SE-BD",
-          "SE-AC",
-          "SE-Y",
-          "SE-Z"
-        ],
-        "description": "Историческая часть страны (landsdel)"
-      },
-      {
-        "key": "SVEALAND",
-        "name": "Svealand",
-        "members": [
-          "SE-X",
-          "SE-C",
-          "SE-AB",
-          "SE-U",
-          "SE-W",
-          "SE-D"
-        ],
-        "description": "Историческая часть страны (landsdel)"
-      },
-      {
-        "key": "GOTALAND",
-        "name": "Götaland",
-        "members": [
-          "SE-F",
-          "SE-O",
-          "SE-E",
-          "SE-T",
-          "SE-S",
-          "SE-N",
-          "SE-G",
-          "SE-H",
-          "SE-K"
-        ],
-        "description": "Историческая часть страны (landsdel)"
-      },
-      {
-        "key": "SKANE",
-        "name": "Skåne",
-        "members": [
-          "SE-M"
-        ],
-        "description": "Историческая провинция (landskap)"
-      },
-      {
-        "key": "GOTLAND",
-        "name": "Gotland",
-        "members": [
-          "SE-I"
-        ],
-        "description": "Историческая провинция (landskap)"
-      }
-    ]
+  "groups": [
+   {
+    "key": "ENG-BIRMINGHAM",
+    "name": "Birmingham",
+    "members": [
+     "West Midlands"
+    ],
+    "description": "Англия · метропольное графство West Midlands"
+   },
+   {
+    "key": "ENG-SUSSEX",
+    "name": "Sussex",
+    "members": [
+     "East Sussex",
+     "West Sussex"
+    ],
+    "description": "Англия · историческое графство (East Sussex и West Sussex)"
+   },
+   {
+    "key": "ENG-YORKSHIRE",
+    "name": "Yorkshire",
+    "members": [
+     "North Yorkshire",
+     "West Yorkshire",
+     "South Yorkshire",
+     "East Riding of Yorkshire"
+    ],
+    "description": "Англия · историческое графство (North, West и South Yorkshire, East Riding)"
+   },
+   {
+    "key": "ENG-WEST-COUNTRY",
+    "name": "West Country",
+    "members": [
+     "Gloucestershire",
+     "Wiltshire",
+     "Dorset"
+    ],
+    "description": "Англия · Gloucestershire, Wiltshire и Dorset"
+   },
+   {
+    "key": "ENG-WEST-MIDLANDS",
+    "name": "West Midlands",
+    "members": [
+     "Cheshire",
+     "Shropshire",
+     "Staffordshire",
+     "Herefordshire",
+     "Worcestershire",
+     "Warwickshire"
+    ],
+    "description": "Англия · Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire и Warwickshire"
+   }
+  ]
+ },
+ {
+  "iso": "SWE",
+  "memberField": "isoCode",
+  "level": "GROUPED",
+  "year": "2009",
+  "source": {
+   "source": "geoBoundaries, Erik Frohne — 21 län dissolved into five regions",
+   "note": "User-selected regions: Norrland (Norrbotten, Västerbotten, Västernorrland, Jämtland), Svealand (Gävleborg, Uppsala, Stockholm, Västmanland, Dalarna, Södermanland), Götaland (Jönköping, Västra Götaland, Östergötland, Örebro, Värmland, Halland, Kronoberg, Kalmar, Blekinge), Skåne and Gotland. Whole län; Blekinge is placed in Götaland."
   },
-  {
-    "iso": "DNK",
-    "partial": true,
-    "nested": true,
-    "parentField": "isoCode",
-    "level": "GROUPED",
-    "year": "2024",
-    "source": {
-      "text": "Bornholm (NUTS 3 DK014) выделен из Hovedstaden",
-      "note": "User-selected change: Bornholm, a regional municipality of the Capital Region and a distinct historical and cultural region, is a separate region; Hovedstaden keeps Copenhagen, its surroundings and North Zealand. The other four regions are unchanged."
-    },
-    "groups": [
-      {
-        "key": "HOVEDSTADEN",
-        "name": "Hovedstaden",
-        "parent": "DK-84",
-        "members": [
-          "DK011",
-          "DK012",
-          "DK013"
-        ]
-      },
-      {
-        "key": "BORNHOLM",
-        "name": "Bornholm",
-        "parent": "DK-84",
-        "members": [
-          "DK014"
-        ],
-        "description": "Остров · историческая область, региональная коммуна"
-      }
-    ]
+  "groups": [
+   {
+    "key": "NORRLAND",
+    "name": "Norrland",
+    "members": [
+     "SE-BD",
+     "SE-AC",
+     "SE-Y",
+     "SE-Z"
+    ],
+    "description": "Историческая часть страны (landsdel)"
+   },
+   {
+    "key": "SVEALAND",
+    "name": "Svealand",
+    "members": [
+     "SE-X",
+     "SE-C",
+     "SE-AB",
+     "SE-U",
+     "SE-W",
+     "SE-D"
+    ],
+    "description": "Историческая часть страны (landsdel)"
+   },
+   {
+    "key": "GOTALAND",
+    "name": "Götaland",
+    "members": [
+     "SE-F",
+     "SE-O",
+     "SE-E",
+     "SE-T",
+     "SE-S",
+     "SE-N",
+     "SE-G",
+     "SE-H",
+     "SE-K"
+    ],
+    "description": "Историческая часть страны (landsdel)"
+   },
+   {
+    "key": "SKANE",
+    "name": "Skåne",
+    "members": [
+     "SE-M"
+    ],
+    "description": "Историческая провинция (landskap)"
+   },
+   {
+    "key": "GOTLAND",
+    "name": "Gotland",
+    "members": [
+     "SE-I"
+    ],
+    "description": "Историческая провинция (landskap)"
+   }
+  ]
+ },
+ {
+  "iso": "DNK",
+  "partial": true,
+  "nested": true,
+  "parentField": "isoCode",
+  "level": "GROUPED",
+  "year": "2024",
+  "source": {
+   "text": "Bornholm (NUTS 3 DK014) выделен из Hovedstaden",
+   "note": "User-selected change: Bornholm, a regional municipality of the Capital Region and a distinct historical and cultural region, is a separate region; Hovedstaden keeps Copenhagen, its surroundings and North Zealand. The other four regions are unchanged."
   },
-  {
-    "iso": "NOR",
-    "level": "GROUPED",
-    "year": "2025",
-    "source": {
-      "source": "Kartverket / Geonorge — 15 fylker dissolved into five historical regions; coast from geoBoundaries",
-      "note": "Five historical regions from whole fylker: Viken (Oslo, Akershus, Østfold, Buskerud, Vestfold, Telemark — the lands around the Oslofjord, medieval Borgarting), Opplandene (Innlandet — the inland valleys of Hedmark and Oppland, medieval Eidsivating), Vestlandet (Agder, Rogaland, Vestland, Møre og Romsdal — Western Norway together with Agder, which was counted as Vestlandet until the name Sørlandet appeared about 1900; most of medieval Gulating), Trøndelag and Hålogaland (Nordland, Troms, Finnmark — Northern Norway). Whole counties, so Romerike (Akershus) stays in Viken and Nordmøre and Romsdal in Vestlandet."
-    },
-    "groups": [
-      {
-        "key": "VIKEN",
-        "name": "Viken",
-        "members": [
-          "NOR-03",
-          "NOR-31",
-          "NOR-32",
-          "NOR-33",
-          "NOR-39",
-          "NOR-40"
-        ],
-        "description": "Земли вокруг Осло-фьорда · Осло, Акерсхус, Эстфолл, Бускеруд, Вестфолл и Телемарк"
-      },
-      {
-        "key": "OPPLANDENE",
-        "name": "Opplandene",
-        "members": [
-          "NOR-34"
-        ],
-        "description": "Внутренние долины · Хедмарк и Оппланн (фюльке Иннландет)"
-      },
-      {
-        "key": "VESTLANDET",
-        "name": "Vestlandet",
-        "members": [
-          "NOR-42",
-          "NOR-11",
-          "NOR-46",
-          "NOR-15"
-        ],
-        "description": "Западная Норвегия с Агдером · Агдер, Ругаланн, Вестланн, Мёре-ог-Ромсдал"
-      },
-      {
-        "key": "TRONDELAG",
-        "name": "Trøndelag",
-        "members": [
-          "NOR-50"
-        ],
-        "description": "Трёнделаг · область вокруг Тронхейм-фьорда"
-      },
-      {
-        "key": "HALOGALAND",
-        "name": "Hålogaland",
-        "members": [
-          "NOR-18",
-          "NOR-55",
-          "NOR-56"
-        ],
-        "description": "Северная Норвегия · Нурланн, Тромс и Финнмарк"
-      }
+  "groups": [
+   {
+    "key": "HOVEDSTADEN",
+    "name": "Hovedstaden",
+    "parent": "DK-84",
+    "members": [
+     "DK011",
+     "DK012",
+     "DK013"
     ]
+   },
+   {
+    "key": "BORNHOLM",
+    "name": "Bornholm",
+    "parent": "DK-84",
+    "members": [
+     "DK014"
+    ],
+    "description": "Остров · историческая область, региональная коммуна"
+   }
+  ]
+ },
+ {
+  "iso": "NOR",
+  "level": "GROUPED",
+  "year": "2025",
+  "source": {
+   "source": "Kartverket / Geonorge — 15 fylker dissolved into five historical regions; coast from geoBoundaries",
+   "note": "Five historical regions from whole fylker: Viken (Oslo, Akershus, Østfold, Buskerud, Vestfold, Telemark — the lands around the Oslofjord, medieval Borgarting), Opplandene (Innlandet — the inland valleys of Hedmark and Oppland, medieval Eidsivating), Vestlandet (Agder, Rogaland, Vestland, Møre og Romsdal — Western Norway together with Agder, which was counted as Vestlandet until the name Sørlandet appeared about 1900; most of medieval Gulating), Trøndelag and Hålogaland (Nordland, Troms, Finnmark — Northern Norway). Whole counties, so Romerike (Akershus) stays in Viken and Nordmøre and Romsdal in Vestlandet."
   },
-  {
-    "iso": "FIN",
-    "masked": true,
-    "level": "HISTORICAL",
-    "year": "2017 / 2024",
-    "description": "Историческая провинция",
-    "source": {
-      "source": "geoBoundaries Finland ADM1 (OpenStreetMap, Wambacher) country outline and Lapland region; interior split along municipalities (Eurostat GISCO LAU 2024) by historical provinces",
-      "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
-      "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
-      "license": "Outline and Lapland: Open Data Commons Open Database License 1.0; interior: Eurostat GISCO reuse conditions",
-      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
-      "note": "User-selected historical provinces (reference: Historical provinces in Finland, Wikimedia Commons): Ostrobothnia, Karelia, Savonia, Tavastia, Satakunta, Finland Proper, Uusimaa and Åland, drawn from whole municipalities assigned by the reference map; Lapland keeps the modern region outline at the user's request (the historical province of Lapland is smaller). Karelia includes only the part that remains in Finland."
-    },
-    "groups": [
-      {
-        "key": "LAPLAND",
-        "name": "Lapland",
-        "members": [
-          "047",
-          "148",
-          "240",
-          "241",
-          "261",
-          "273",
-          "320",
-          "498",
-          "583",
-          "614",
-          "683",
-          "698",
-          "732",
-          "742",
-          "751",
-          "758",
-          "845",
-          "851",
-          "854",
-          "890",
-          "976"
-        ],
-        "description": "Лапландия · современная область, границы не изменены"
-      },
-      {
-        "key": "OSTROBOTHNIA",
-        "name": "Ostrobothnia",
-        "members": [
-          "005",
-          "009",
-          "010",
-          "052",
-          "069",
-          "071",
-          "072",
-          "074",
-          "105",
-          "139",
-          "145",
-          "151",
-          "152",
-          "205",
-          "208",
-          "217",
-          "218",
-          "231",
-          "232",
-          "233",
-          "236",
-          "244",
-          "272",
-          "280",
-          "287",
-          "288",
-          "290",
-          "300",
-          "301",
-          "305",
-          "317",
-          "399",
-          "403",
-          "408",
-          "421",
-          "425",
-          "436",
-          "440",
-          "475",
-          "483",
-          "494",
-          "499",
-          "535",
-          "545",
-          "563",
-          "564",
-          "578",
-          "584",
-          "598",
-          "599",
-          "615",
-          "620",
-          "625",
-          "626",
-          "630",
-          "678",
-          "691",
-          "697",
-          "743",
-          "746",
-          "748",
-          "765",
-          "777",
-          "785",
-          "791",
-          "832",
-          "846",
-          "849",
-          "859",
-          "889",
-          "893",
-          "905",
-          "924",
-          "934",
-          "946",
-          "977"
-        ],
-        "description": "Историческая провинция Похьянмаа (Эстерботтен)"
-      },
-      {
-        "key": "KARELIA",
-        "name": "Karelia",
-        "members": [
-          "075",
-          "146",
-          "153",
-          "167",
-          "176",
-          "204",
-          "260",
-          "276",
-          "285",
-          "286",
-          "309",
-          "405",
-          "416",
-          "422",
-          "426",
-          "441",
-          "489",
-          "507",
-          "541",
-          "580",
-          "607",
-          "687",
-          "689",
-          "700",
-          "707",
-          "739",
-          "831",
-          "848",
-          "935"
-        ],
-        "description": "Историческая провинция Карьяла · часть, оставшаяся в Финляндии"
-      },
-      {
-        "key": "SAVONIA",
-        "name": "Savonia",
-        "members": [
-          "046",
-          "090",
-          "097",
-          "140",
-          "171",
-          "178",
-          "213",
-          "263",
-          "297",
-          "402",
-          "420",
-          "491",
-          "593",
-          "595",
-          "623",
-          "681",
-          "740",
-          "749",
-          "762",
-          "768",
-          "778",
-          "844",
-          "857",
-          "915",
-          "925"
-        ],
-        "description": "Историческая провинция Саво"
-      },
-      {
-        "key": "TAVASTIA",
-        "name": "Tavastia",
-        "members": [
-          "016",
-          "020",
-          "061",
-          "077",
-          "081",
-          "082",
-          "086",
-          "098",
-          "103",
-          "109",
-          "111",
-          "142",
-          "165",
-          "169",
-          "172",
-          "179",
-          "182",
-          "216",
-          "226",
-          "239",
-          "256",
-          "265",
-          "275",
-          "291",
-          "312",
-          "316",
-          "398",
-          "410",
-          "433",
-          "435",
-          "500",
-          "560",
-          "576",
-          "588",
-          "592",
-          "601",
-          "635",
-          "686",
-          "694",
-          "729",
-          "761",
-          "781",
-          "834",
-          "850",
-          "887",
-          "892",
-          "908",
-          "921",
-          "931",
-          "981",
-          "992"
-        ],
-        "description": "Историческая провинция Хяме"
-      },
-      {
-        "key": "SATAKUNTA",
-        "name": "Satakunta",
-        "members": [
-          "050",
-          "051",
-          "079",
-          "102",
-          "108",
-          "143",
-          "177",
-          "181",
-          "211",
-          "214",
-          "230",
-          "249",
-          "250",
-          "271",
-          "418",
-          "430",
-          "484",
-          "495",
-          "508",
-          "531",
-          "536",
-          "561",
-          "562",
-          "581",
-          "604",
-          "608",
-          "609",
-          "619",
-          "684",
-          "702",
-          "747",
-          "759",
-          "783",
-          "790",
-          "837",
-          "886",
-          "922",
-          "936",
-          "980",
-          "989"
-        ],
-        "description": "Историческая провинция Сатакунта"
-      },
-      {
-        "key": "FINLAND-PROPER",
-        "name": "Finland Proper",
-        "members": [
-          "019",
-          "202",
-          "284",
-          "304",
-          "322",
-          "400",
-          "423",
-          "445",
-          "480",
-          "481",
-          "503",
-          "529",
-          "538",
-          "577",
-          "631",
-          "636",
-          "680",
-          "704",
-          "734",
-          "738",
-          "833",
-          "853",
-          "895",
-          "918"
-        ],
-        "description": "Историческая провинция Варсинайс-Суоми"
-      },
-      {
-        "key": "UUSIMAA",
-        "name": "Uusimaa",
-        "members": [
-          "018",
-          "049",
-          "078",
-          "091",
-          "092",
-          "106",
-          "149",
-          "186",
-          "224",
-          "235",
-          "245",
-          "257",
-          "407",
-          "434",
-          "444",
-          "504",
-          "505",
-          "543",
-          "611",
-          "616",
-          "624",
-          "638",
-          "710",
-          "753",
-          "755",
-          "858",
-          "927"
-        ],
-        "description": "Историческая провинция Уусимаа (Нюланд)"
-      },
-      {
-        "key": "ALAND",
-        "name": "Åland",
-        "members": [
-          "035",
-          "043",
-          "060",
-          "062",
-          "065",
-          "076",
-          "170",
-          "295",
-          "318",
-          "417",
-          "438",
-          "478",
-          "736",
-          "766",
-          "771",
-          "941"
-        ],
-        "description": "Автономная провинция Аландские острова"
-      }
+  "groups": [
+   {
+    "key": "VIKEN",
+    "name": "Viken",
+    "members": [
+     "NOR-03",
+     "NOR-31",
+     "NOR-32",
+     "NOR-33",
+     "NOR-39",
+     "NOR-40"
+    ],
+    "description": "Земли вокруг Осло-фьорда · Осло, Акерсхус, Эстфолл, Бускеруд, Вестфолл и Телемарк"
+   },
+   {
+    "key": "OPPLANDENE",
+    "name": "Opplandene",
+    "members": [
+     "NOR-34"
+    ],
+    "description": "Внутренние долины · Хедмарк и Оппланн (фюльке Иннландет)"
+   },
+   {
+    "key": "VESTLANDET",
+    "name": "Vestlandet",
+    "members": [
+     "NOR-42",
+     "NOR-11",
+     "NOR-46",
+     "NOR-15"
+    ],
+    "description": "Западная Норвегия с Агдером · Агдер, Ругаланн, Вестланн, Мёре-ог-Ромсдал"
+   },
+   {
+    "key": "TRONDELAG",
+    "name": "Trøndelag",
+    "members": [
+     "NOR-50"
+    ],
+    "description": "Трёнделаг · область вокруг Тронхейм-фьорда"
+   },
+   {
+    "key": "HALOGALAND",
+    "name": "Hålogaland",
+    "members": [
+     "NOR-18",
+     "NOR-55",
+     "NOR-56"
+    ],
+    "description": "Северная Норвегия · Нурланн, Тромс и Финнмарк"
+   }
+  ]
+ },
+ {
+  "iso": "FIN",
+  "masked": true,
+  "level": "HISTORICAL",
+  "year": "2017 / 2024",
+  "description": "Историческая провинция",
+  "source": {
+   "source": "geoBoundaries Finland ADM1 (OpenStreetMap, Wambacher) country outline and Lapland region; interior split along municipalities (Eurostat GISCO LAU 2024) by historical provinces",
+   "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+   "license": "Outline and Lapland: Open Data Commons Open Database License 1.0; interior: Eurostat GISCO reuse conditions",
+   "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+   "note": "User-selected historical provinces (reference: Historical provinces in Finland, Wikimedia Commons): Ostrobothnia, Karelia, Savonia, Tavastia, Satakunta, Finland Proper, Uusimaa and Åland, drawn from whole municipalities assigned by the reference map; Lapland keeps the modern region outline at the user's request (the historical province of Lapland is smaller). Karelia includes only the part that remains in Finland."
+  },
+  "groups": [
+   {
+    "key": "LAPLAND",
+    "name": "Lapland",
+    "members": [
+     "047",
+     "148",
+     "240",
+     "241",
+     "261",
+     "273",
+     "320",
+     "498",
+     "583",
+     "614",
+     "683",
+     "698",
+     "732",
+     "742",
+     "751",
+     "758",
+     "845",
+     "851",
+     "854",
+     "890",
+     "976"
+    ],
+    "description": "Лапландия · современная область, границы не изменены"
+   },
+   {
+    "key": "OSTROBOTHNIA",
+    "name": "Ostrobothnia",
+    "members": [
+     "005",
+     "009",
+     "010",
+     "052",
+     "069",
+     "071",
+     "072",
+     "074",
+     "105",
+     "139",
+     "145",
+     "151",
+     "152",
+     "205",
+     "208",
+     "217",
+     "218",
+     "231",
+     "232",
+     "233",
+     "236",
+     "244",
+     "272",
+     "280",
+     "287",
+     "288",
+     "290",
+     "300",
+     "301",
+     "305",
+     "317",
+     "399",
+     "403",
+     "408",
+     "421",
+     "425",
+     "436",
+     "440",
+     "475",
+     "483",
+     "494",
+     "499",
+     "535",
+     "545",
+     "563",
+     "564",
+     "578",
+     "584",
+     "598",
+     "599",
+     "615",
+     "620",
+     "625",
+     "626",
+     "630",
+     "678",
+     "691",
+     "697",
+     "743",
+     "746",
+     "748",
+     "765",
+     "777",
+     "785",
+     "791",
+     "832",
+     "846",
+     "849",
+     "859",
+     "889",
+     "893",
+     "905",
+     "924",
+     "934",
+     "946",
+     "977"
+    ],
+    "description": "Историческая провинция Похьянмаа (Эстерботтен)"
+   },
+   {
+    "key": "KARELIA",
+    "name": "Karelia",
+    "members": [
+     "075",
+     "146",
+     "153",
+     "167",
+     "176",
+     "204",
+     "260",
+     "276",
+     "285",
+     "286",
+     "309",
+     "405",
+     "416",
+     "422",
+     "426",
+     "441",
+     "489",
+     "507",
+     "541",
+     "580",
+     "607",
+     "687",
+     "689",
+     "700",
+     "707",
+     "739",
+     "831",
+     "848",
+     "935"
+    ],
+    "description": "Историческая провинция Карьяла · часть, оставшаяся в Финляндии"
+   },
+   {
+    "key": "SAVONIA",
+    "name": "Savonia",
+    "members": [
+     "046",
+     "090",
+     "097",
+     "140",
+     "171",
+     "178",
+     "213",
+     "263",
+     "297",
+     "402",
+     "420",
+     "491",
+     "593",
+     "595",
+     "623",
+     "681",
+     "740",
+     "749",
+     "762",
+     "768",
+     "778",
+     "844",
+     "857",
+     "915",
+     "925"
+    ],
+    "description": "Историческая провинция Саво"
+   },
+   {
+    "key": "TAVASTIA",
+    "name": "Tavastia",
+    "members": [
+     "016",
+     "020",
+     "061",
+     "077",
+     "081",
+     "082",
+     "086",
+     "098",
+     "103",
+     "109",
+     "111",
+     "142",
+     "165",
+     "169",
+     "172",
+     "179",
+     "182",
+     "216",
+     "226",
+     "239",
+     "256",
+     "265",
+     "275",
+     "291",
+     "312",
+     "316",
+     "398",
+     "410",
+     "433",
+     "435",
+     "500",
+     "560",
+     "576",
+     "588",
+     "592",
+     "601",
+     "635",
+     "686",
+     "694",
+     "729",
+     "761",
+     "781",
+     "834",
+     "850",
+     "887",
+     "892",
+     "908",
+     "921",
+     "931",
+     "981",
+     "992"
+    ],
+    "description": "Историческая провинция Хяме"
+   },
+   {
+    "key": "SATAKUNTA",
+    "name": "Satakunta",
+    "members": [
+     "050",
+     "051",
+     "079",
+     "102",
+     "108",
+     "143",
+     "177",
+     "181",
+     "211",
+     "214",
+     "230",
+     "249",
+     "250",
+     "271",
+     "418",
+     "430",
+     "484",
+     "495",
+     "508",
+     "531",
+     "536",
+     "561",
+     "562",
+     "581",
+     "604",
+     "608",
+     "609",
+     "619",
+     "684",
+     "702",
+     "747",
+     "759",
+     "783",
+     "790",
+     "837",
+     "886",
+     "922",
+     "936",
+     "980",
+     "989"
+    ],
+    "description": "Историческая провинция Сатакунта"
+   },
+   {
+    "key": "FINLAND-PROPER",
+    "name": "Finland Proper",
+    "members": [
+     "019",
+     "202",
+     "284",
+     "304",
+     "322",
+     "400",
+     "423",
+     "445",
+     "480",
+     "481",
+     "503",
+     "529",
+     "538",
+     "577",
+     "631",
+     "636",
+     "680",
+     "704",
+     "734",
+     "738",
+     "833",
+     "853",
+     "895",
+     "918"
+    ],
+    "description": "Историческая провинция Варсинайс-Суоми"
+   },
+   {
+    "key": "UUSIMAA",
+    "name": "Uusimaa",
+    "members": [
+     "018",
+     "049",
+     "078",
+     "091",
+     "092",
+     "106",
+     "149",
+     "186",
+     "224",
+     "235",
+     "245",
+     "257",
+     "407",
+     "434",
+     "444",
+     "504",
+     "505",
+     "543",
+     "611",
+     "616",
+     "624",
+     "638",
+     "710",
+     "753",
+     "755",
+     "858",
+     "927"
+    ],
+    "description": "Историческая провинция Уусимаа (Нюланд)"
+   },
+   {
+    "key": "ALAND",
+    "name": "Åland",
+    "members": [
+     "035",
+     "043",
+     "060",
+     "062",
+     "065",
+     "076",
+     "170",
+     "295",
+     "318",
+     "417",
+     "438",
+     "478",
+     "736",
+     "766",
+     "771",
+     "941"
+    ],
+    "description": "Автономная провинция Аландские острова"
+   }
+  ]
+ },
+ {
+  "iso": "GBR",
+  "partial": true,
+  "level": "GROUPED",
+  "year": "OS Boundary-Line edition",
+  "source": {
+   "text": "Англия: East Anglia, Northumbria, East Midlands и Western Home Counties объединены из 16 церемониальных графств; Merseyside присоединён к Lancashire",
+   "note": "User-selected change: Norfolk and Suffolk form East Anglia; Cumbria and Northumberland form Northumbria; Merseyside joins Lancashire; Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire and Northamptonshire form the East Midlands; Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire and Hertfordshire form the Western Home Counties. The merged regions keep the outer boundaries of their ceremonial counties."
+  },
+  "groups": [
+   {
+    "key": "ENG-EAST-ANGLIA",
+    "name": "East Anglia",
+    "members": [
+     "Norfolk",
+     "Suffolk"
+    ],
+    "description": "Англия · историческая область (Norfolk и Suffolk)"
+   },
+   {
+    "key": "ENG-NORTHUMBRIA",
+    "name": "Northumbria",
+    "members": [
+     "Cumbria",
+     "Northumberland"
+    ],
+    "description": "Англия · Cumbria и Northumberland"
+   },
+   {
+    "key": "ENG-LANCASHIRE",
+    "name": "Lancashire",
+    "members": [
+     "Lancashire",
+     "Merseyside"
+    ],
+    "description": "Англия · историческое графство (Lancashire и Merseyside)"
+   },
+   {
+    "key": "ENG-EAST-MIDLANDS",
+    "name": "East Midlands",
+    "members": [
+     "Derbyshire",
+     "Nottinghamshire",
+     "Lincolnshire",
+     "Rutland",
+     "Leicestershire",
+     "Northamptonshire"
+    ],
+    "description": "Англия · Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire и Northamptonshire"
+   },
+   {
+    "key": "ENG-WESTERN-HOME-COUNTIES",
+    "name": "Western Home Counties",
+    "members": [
+     "Surrey",
+     "Berkshire",
+     "Oxfordshire",
+     "Buckinghamshire",
+     "Bedfordshire",
+     "Hertfordshire"
+    ],
+    "description": "Англия · Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire и Hertfordshire"
+   }
+  ]
+ },
+ {
+  "iso": "ITA",
+  "partial": true,
+  "nested": true,
+  "parentField": "sourceId",
+  "level": "GROUPED",
+  "year": "2023 / 2024",
+  "source": {
+   "text": "Трентино — Альто-Адидже разделён на South Tyrol и Trentino, Эмилия-Романья — на Emilia и Romagna по провинциям (Eurostat GISCO LAU 2024)",
+   "note": "User-selected change: Trentino-Alto Adige is split into its two autonomous provinces, South Tyrol (Bolzano) and Trentino (Trento); Emilia-Romagna is split into its historical parts from whole provinces: Emilia (Piacenza, Parma, Reggio Emilia, Modena, Bologna and Ferrara) and Romagna (Ravenna, Forlì-Cesena and Rimini). The Romagnol part of the Metropolitan City of Bologna around Imola stays in Emilia because whole provinces are used. The other 18 regions are unchanged.",
+   "additional": {
+    "country": "ITA",
+    "source": "Eurostat GISCO LAU 2024 — municipalities grouped by province for the interior borders",
+    "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+    "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+    "license": "Eurostat GISCO reuse conditions",
+    "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units"
+   }
+  },
+  "groups": [
+   {
+    "key": "SOUTH-TYROL",
+    "name": "South Tyrol",
+    "parent": "23120603B10307341449000",
+    "members": [
+     "021"
+    ],
+    "description": "Автономная провинция Больцано"
+   },
+   {
+    "key": "TRENTINO",
+    "name": "Trentino",
+    "parent": "23120603B10307341449000",
+    "members": [
+     "022"
+    ],
+    "description": "Автономная провинция Тренто"
+   },
+   {
+    "key": "EMILIA",
+    "name": "Emilia",
+    "parent": "23120603B93883326437068",
+    "members": [
+     "033",
+     "034",
+     "035",
+     "036",
+     "037",
+     "038"
+    ],
+    "description": "Историческая область · провинции Пьяченца, Парма, Реджо-Эмилия, Модена, Болонья и Феррара"
+   },
+   {
+    "key": "ROMAGNA",
+    "name": "Romagna",
+    "parent": "23120603B93883326437068",
+    "members": [
+     "039",
+     "040",
+     "099"
+    ],
+    "description": "Историческая область · провинции Равенна, Форли-Чезена и Римини"
+   }
+  ]
+ },
+ {
+  "iso": "EST",
+  "masked": true,
+  "level": "GROUPED",
+  "year": "2016 / 2024",
+  "source": {
+   "source": "Existing Estonia outline (geoBoundaries, OpenStreetMap); interior split along municipalities (Eurostat GISCO LAU 2024) grouped by county",
+   "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+   "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+   "license": "Country outline: source conditions of the earlier outline; interior: Eurostat GISCO reuse conditions",
+   "note": "User-selected regions from whole counties: Southern Estonia is Viljandi, Tartu, Põlva, Võru and Valga counties; Northern Estonia is the other ten counties (Harju, Hiiu, Ida-Viru, Järva, Jõgeva, Lääne, Lääne-Viru, Pärnu, Rapla and Saare)."
+  },
+  "groups": [
+   {
+    "key": "NORTH",
+    "name": "Northern Estonia",
+    "description": "Уезды Харью, Хийу, Ида-Вирумаа, Ярвамаа, Йыгевамаа, Ляэнемаа, Ляэне-Вирумаа, Пярнумаа, Рапламаа и Сааремаа",
+    "members": [
+     "0130",
+     "0141",
+     "0184",
+     "0191",
+     "0198",
+     "0205",
+     "0214",
+     "0245",
+     "0247",
+     "0251",
+     "0255",
+     "0272",
+     "0293",
+     "0296",
+     "0303",
+     "0305",
+     "0317",
+     "0321",
+     "0338",
+     "0353",
+     "0424",
+     "0430",
+     "0431",
+     "0441",
+     "0442",
+     "0446",
+     "0478",
+     "0486",
+     "0502",
+     "0511",
+     "0515",
+     "0567",
+     "0618",
+     "0624",
+     "0638",
+     "0651",
+     "0653",
+     "0661",
+     "0663",
+     "0668",
+     "0689",
+     "0712",
+     "0714",
+     "0719",
+     "0725",
+     "0736",
+     "0784",
+     "0792",
+     "0803",
+     "0809",
+     "0834",
+     "0890",
+     "0901",
+     "0903",
+     "0907",
+     "0928"
     ]
-  }
+   },
+   {
+    "key": "SOUTH",
+    "name": "Southern Estonia",
+    "description": "Уезды Вильяндимаа, Тартумаа, Пылвамаа, Вырумаа и Валгамаа",
+    "members": [
+     "0145",
+     "0171",
+     "0283",
+     "0284",
+     "0291",
+     "0432",
+     "0480",
+     "0528",
+     "0557",
+     "0586",
+     "0615",
+     "0622",
+     "0698",
+     "0708",
+     "0732",
+     "0793",
+     "0796",
+     "0824",
+     "0857",
+     "0897",
+     "0899",
+     "0917",
+     "0919"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "LVA",
+  "masked": true,
+  "level": "GROUPED",
+  "year": "2021 / 2024",
+  "source": {
+   "source": "Existing Latvia outline (geoBoundaries, Geoportal of Latvia); interior split along municipalities (Eurostat GISCO LAU 2024)",
+   "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+   "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+   "license": "Country outline: source conditions of the earlier outline; interior: Eurostat GISCO reuse conditions",
+   "note": "User-selected regions from whole municipalities: Latgale is Augšdaugava, Balvi, Krāslava, Līvāni, Ludza, Preiļi and Rēzekne municipalities with the cities of Daugavpils and Rēzekne; Central & Western Latvia is the other 34 municipalities and state cities, including Varakļāni."
+  },
+  "groups": [
+   {
+    "key": "LATGALE",
+    "name": "Latgale",
+    "description": "Историческая область · 7 краёв и города Даугавпилс и Резекне",
+    "members": [
+     "0002000",
+     "0006000",
+     "0022000",
+     "0024000",
+     "0032000",
+     "0036000",
+     "0037000",
+     "0042000",
+     "0043000"
+    ]
+   },
+   {
+    "key": "CENTRAL-WESTERN",
+    "name": "Central & Western Latvia",
+    "description": "Рига, Видземе, Земгале и Курземе · 34 края и города",
+    "members": [
+     "0001000",
+     "0003000",
+     "0004000",
+     "0005000",
+     "0007000",
+     "0020000",
+     "0021000",
+     "0023000",
+     "0025000",
+     "0026000",
+     "0027000",
+     "0028000",
+     "0029000",
+     "0030000",
+     "0031000",
+     "0033000",
+     "0034000",
+     "0035000",
+     "0038000",
+     "0039000",
+     "0040000",
+     "0041000",
+     "0044000",
+     "0045000",
+     "0046000",
+     "0047000",
+     "0048000",
+     "0049000",
+     "0051000",
+     "0052000",
+     "0053000",
+     "0054000",
+     "0055000",
+     "0056000"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "LTU",
+  "masked": true,
+  "level": "GROUPED",
+  "year": "2017 / 2024",
+  "source": {
+   "source": "Existing Lithuania outline (geoBoundaries, OpenStreetMap); interior split along the 60 municipalities (Eurostat GISCO LAU 2024)",
+   "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+   "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+   "license": "Country outline: source conditions of the earlier outline; interior: Eurostat GISCO reuse conditions",
+   "note": "User-selected ethnographic regions from whole municipalities: Samogitia (16), Aukštaitija (20), Dainava–Sudovia (20, Dzūkija and Suvalkija together with Kaunas and Vilnius) and Lithuania Minor (4: Klaipėda city, Neringa, Pagėgiai and Šilutė)."
+  },
+  "groups": [
+   {
+    "key": "SAMOGITIA",
+    "name": "Samogitia",
+    "description": "Этнографический регион Жемайтия · 16 самоуправлений",
+    "members": [
+     "25",
+     "29",
+     "32",
+     "54",
+     "55",
+     "56",
+     "61",
+     "68",
+     "72",
+     "74",
+     "75",
+     "77",
+     "78",
+     "87",
+     "91",
+     "94"
+    ]
+   },
+   {
+    "key": "AUKSTAITIJA",
+    "name": "Aukštaitija",
+    "description": "Этнографический регион Аукштайтия · 20 самоуправлений",
+    "members": [
+     "27",
+     "30",
+     "34",
+     "36",
+     "43",
+     "45",
+     "46",
+     "47",
+     "53",
+     "57",
+     "62",
+     "65",
+     "66",
+     "67",
+     "71",
+     "73",
+     "81",
+     "82",
+     "86",
+     "89"
+    ]
+   },
+   {
+    "key": "DAINAVA-SUDOVIA",
+    "name": "Dainava–Sudovia",
+    "description": "Дзукия и Сувалкия · 20 самоуправлений, включая Вильнюс и Каунас",
+    "members": [
+     "11",
+     "12",
+     "13",
+     "15",
+     "18",
+     "19",
+     "33",
+     "38",
+     "39",
+     "41",
+     "42",
+     "48",
+     "49",
+     "52",
+     "58",
+     "59",
+     "69",
+     "79",
+     "84",
+     "85"
+    ]
+   },
+   {
+    "key": "LITHUANIA-MINOR",
+    "name": "Lithuania Minor",
+    "description": "Малая Литва · Клайпеда, Неринга, Пагегяй и Шилуте",
+    "members": [
+     "21",
+     "23",
+     "63",
+     "88"
+    ]
+   }
+  ]
+ },
+ {
+  "iso": "IMN",
+  "added": true,
+  "country": "Isle of Man",
+  "worldName": "Isle of Man",
+  "level": "ADM0",
+  "year": "2024",
+  "wholeCountry": true,
+  "description": "",
+  "source": {
+   "source": "Eurostat GISCO Countries 2024, 1:1 million",
+   "url": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units/countries",
+   "download": "https://gisco-services.ec.europa.eu/distribution/v2/countries/geojson/CNTR_RG_01M_2024_4326.geojson",
+   "license": "Eurostat GISCO reuse conditions",
+   "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+   "note": "Crown Dependency, not part of the United Kingdom; one selectable region."
+  },
+  "groups": [
+   {
+    "key": "WHOLE",
+    "name": "Isle of Man",
+    "members": []
+   }
+  ]
+ }
 ]
