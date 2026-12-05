@@ -12,6 +12,8 @@
 
 Обновление 5 декабря 2026: в Дании Борнхольм выделен из Hovedstaden в отдельный регион. Всего на карте 449 регионов и 46 стран.
 
+Обновление 5 декабря 2026: во Франции Flanders (Нор) и Artois (Па-де-Кале) объединены в регион Nord — в границах бывшего региона Нор — Па-де-Кале. Во Франции 26 исторических регионов, всего на карте 448 регионов и 46 стран.
+
 | Страна | Деление |
 | --- | --- |
 | Румыния | Sătmar și Maramureș, Bucovina, Moldova, Crișana, Transilvania, Banat, Oltenia, Muntenia, Dobrogea |
@@ -23,7 +25,7 @@
 | Мальта | Одна страна, включая Гозо и Комино |
 | Португалия | Norte, Centro, Lisboa, Alentejo, Algarve, Açores, Madeira |
 | Хорватия | Istria, Kvarner, Dalmatia, Slavonia, Continental Croatia |
-| Франция | Flanders, Artois, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
+| Франция | Nord, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
 | Германия | Baden, Württemberg, Franconia, Bavaria, Swabia, Rhineland, Westphalia; остальные 13 земель без изменений |
 | Великобритания (Шотландия) | Pictland, Alba, Strathclyde, Lothian, Galloway; Англия, Уэльс и Северная Ирландия без изменений |
 | Швеция | Norrland, Svealand, Götaland, Skåne, Gotland |
@@ -132,14 +134,13 @@ Strandzha и побережье объединены, поскольку оба 
 
 ## Франция
 
-Деление выбрано пользователем и затем укрупнено по его просьбе: Орлеане, Турень и Берри объединены в Frankia; Мэн, Анжу и Нантская область — в Anjou; Лангедок, Гасконь и Верхняя Гиень — в Occitania; Лионне, Бресс, Дофине и Виваре — в Rhône-Alps; Бурбонне присоединено к Auvergne. Каждый исторический регион собран из целых департаментов (NUTS 3) и полностью лежит внутри одного нынешнего региона. Поэтому статистику по департаментам можно складывать и в исторические, и в нынешние регионы без пересчёта. Bretagne, Normandie, Île-de-France и Corse близки к одноимённым историческим провинциям; их контуры не изменены, обновлены только английские названия. Frankia совпадает с Centre-Val de Loire, поэтому её контур тоже прежний.
+Деление выбрано пользователем и затем укрупнено по его просьбе: Орлеане, Турень и Берри объединены в Frankia; Мэн, Анжу и Нантская область — в Anjou; Лангедок, Гасконь и Верхняя Гиень — в Occitania; Лионне, Бресс, Дофине и Виваре — в Rhône-Alps; Бурбонне присоединено к Auvergne; Французская Фландрия и Артуа объединены в Nord. Каждый исторический регион собран из целых департаментов (NUTS 3) и полностью лежит внутри одного нынешнего региона. Поэтому статистику по департаментам можно складывать и в исторические, и в нынешние регионы без пересчёта. Bretagne, Normandie, Île-de-France и Corse близки к одноимённым историческим провинциям; их контуры не изменены, обновлены только английские названия. Frankia совпадает с Centre-Val de Loire, поэтому её контур тоже прежний.
 
 Внешние границы нынешних регионов сохранены из прежнего слоя (IGN Admin Express через geoBoundaries). Внутри региона границы между историческими частями проведены по департаментам Eurostat GISCO NUTS 2024 (1:1 000 000). Расхождения двух источников у границ региона (от 32 до 116 км² на регион) отнесены к ближайшей части, площадь каждого нынешнего региона сохранена.
 
 | Нынешний регион | Исторический регион | Департаменты |
 | --- | --- | --- |
-| Hauts-de-France | Flanders | Nord |
-| Hauts-de-France | Artois | Pas-de-Calais |
+| Hauts-de-France | Nord | Nord, Pas-de-Calais |
 | Hauts-de-France | Picardy | Aisne, Oise, Somme |
 | Normandie | Normandy | Calvados, Manche, Orne, Eure, Seine-Maritime |
 | Bretagne | Brittany | Côtes-d’Armor, Finistère, Ille-et-Vilaine, Morbihan |

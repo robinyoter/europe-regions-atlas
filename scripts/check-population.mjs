@@ -3,16 +3,20 @@ import assert from 'node:assert/strict';
 export async function checkPopulation(){
   const [geo,data]=await Promise.all(['regions.geojson','population.json'].map(async file=>JSON.parse(await fs.readFile(new URL('../public/data/'+file,import.meta.url),'utf8'))));
   const ids=geo.features.map(f=>f.properties.id);
-  assert.equal(ids.length,449);
+  assert.equal(ids.length,448);
   assert.deepEqual(Object.keys(data.records).sort(),ids.slice().sort(),'Population must cover exactly the selectable regions');
   const years={};
   for(const [id,p]of Object.entries(data.records)){
     assert.ok(Number.isSafeInteger(p.value)&&p.value>0,`${id}: invalid population`);
-    assert.ok(Number.isInteger(p.year)&&p.year>=2011&&p.year<=2025,`${id}: invalid reference year`);
+    assert.ok(Number.isInteger(p.year)&&p.year>=2011&&p.year<=2026,`${id}: invalid reference year`);
     assert.ok(data.sources[p.source],`${id}: missing source`);
     if(p.referenceDate){assert.match(p.referenceDate,/^\d{4}-\d{2}-\d{2}$/);assert.equal(Number(p.referenceDate.slice(0,4)),p.year);assert.ok(Number.isFinite(Date.parse(p.referenceDate)));}
     if(p.coverage){assert.ok(['partial','approximate'].includes(p.coverage));assert.ok(p.note?.length>30,`${id}: explain incomplete coverage`);}
     if(p.rounding)assert.equal(p.value%p.rounding,0,`${id}: rounding`);
+    if(p.parts){
+      assert.equal(p.parts.reduce((n,x)=>n+x.value,0),p.value,`${id}: parts add up`);
+      for(const x of p.parts){assert.ok(data.sources[x.source],`${id}: part source`);assert.ok(['ukraine','occupied'].includes(x.control));assert.ok(x.name&&x.asOf&&x.basis,`${id}: part description`);}
+    }
     years[p.year]=(years[p.year]??0)+1;
   }
   for(const s of Object.values(data.sources))assert.equal(new URL(s.url).protocol,'https:');
@@ -29,6 +33,9 @@ export async function checkPopulation(){
   assert.equal(data.records['GBR-ENG-NORTH-YORKSHIRE'].year,2024);
   // Scotland's five regions share out the Nomis mid-2025 total.
   assert.equal(geo.features.filter(f=>f.properties.id.startsWith('GBR-SCT-')).reduce((n,f)=>n+data.records[f.properties.id].value,0),5545500);
+  // Front-line Ukrainian regions: wartime estimate of the controlled and occupied parts.
+  for(const id of ['UKR-DONBAS','UKR-ZAPORIZHZHIA','UKR-CHORNOMORYA']){const p=data.records[id];assert.equal(p.year,2026);assert.equal(p.coverage,'approximate');assert.ok(p.parts.some(x=>x.control==='occupied')&&p.parts.some(x=>x.control==='ukraine'),id+' parts');}
+  assert.ok(data.records['UKR-DONBAS'].value<4e6,'Donbas: wartime population');
   assert.equal(data.records['MDA-REST'].coverage,'partial');
   assert.equal(data.records['CYP-SOUTH'].value,983000);assert.equal(data.records['CYP-SOUTH'].coverage,'partial');
   assert.equal(data.records['CYP-NORTH'].value,489308);assert.equal(data.records['CYP-NORTH'].year,2024);
