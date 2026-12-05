@@ -62,6 +62,38 @@ function PopulationInfo({id,data,detail=false}:{id:string;data:PopulationData|nu
     </>:source&&<span className="population-source-caption">{source.name}</span>}
   </div>;
 }
+type Gdp = { value:number|null; perCapita?:number; year:number; method:'national'|'share'|'estimate'|'none'; sources:string[]; share?:number; shareYear?:number; coverage?:'approximate'; note?:string; populationYear?:number };
+type GdpData = { year:number; description:string; records:Record<string,Gdp>; sources:Record<string,PopulationSource> };
+const moneyFormat=(digits:number)=>new Intl.NumberFormat('ru-RU',{maximumFractionDigits:digits,minimumFractionDigits:digits});
+// 1,23 трлн $ · 45,6 млрд $ · 812 млн $
+function formatMoney(value:number){
+  const [unit,divisor]=value>=1e12?['трлн',1e12]:value>=1e9?['млрд',1e9]:['млн',1e6];
+  const v=value/divisor;
+  return `${moneyFormat(v<10?2:v<100?1:0).format(v)} ${unit} $`;
+}
+const shareFormat=new Intl.NumberFormat('ru-RU',{style:'percent',maximumFractionDigits:2,minimumFractionDigits:1});
+function GdpInfo({id,data,detail=false}:{id:string;data:GdpData|null;detail?:boolean}){
+  const g=data?.records[id];
+  if(!g)return null;
+  const label=`ВВП ${g.year}${g.coverage==='approximate'||g.method==='estimate'?' · оценка':''}`;
+  if(g.value===null)return <div className={`population-info gdp-info${detail?' population-detail gdp-detail':''}`} data-gdp="none">
+    <span className="population-label">{label}</span>
+    <div className="gdp-none">Не рассчитывается</div>
+    {detail&&g.note&&<p className="population-note">{g.note}</p>}
+  </div>;
+  const share=g.method==='share'&&g.share!==undefined&&g.share<.9999?`${shareFormat.format(g.share)} ВВП страны · данные ${g.shareYear} года`:g.method==='national'?'ВВП страны по МВФ':'';
+  return <div className={`population-info gdp-info${detail?' population-detail gdp-detail':''}`} data-gdp-method={g.method} data-coverage={g.coverage??'complete'}>
+    <span className="population-label">{label} · номинал, доллары США</span>
+    <div className="population-value">{formatMoney(g.value)}</div>
+    {g.perCapita!==undefined&&<div className="gdp-per-capita">{populationFormat.format(g.perCapita)} $ <small>на душу населения</small></div>}
+    {detail?<>
+      {share&&<span className="population-date">{share}</span>}
+      {g.populationYear&&g.populationYear<g.year&&<span className="population-date">На душу — по населению {g.populationYear} года</span>}
+      {g.note&&<p className="population-note">{g.note}</p>}
+      {g.sources.map(key=>{const s=data!.sources[key];return s?<a key={key} className="population-original" href={s.url} target="_blank" rel="noreferrer">{s.name} ↗</a>:null;})}
+    </>:share&&<span className="population-source-caption">{share}</span>}
+  </div>;
+}
 type MapApi = { focus:(region:Region)=>Promise<void>; scale:(factor:number)=>void; reset:()=>void };
 const W=1200,H=920;
 const labels:[string,number,number][]=[
@@ -76,6 +108,7 @@ const labels:[string,number,number][]=[
 export default function Atlas(){
   const [data,setData]=useState<MapData|null>(null);
   const [population,setPopulation]=useState<PopulationData|null>(null);
+  const [gdp,setGdp]=useState<GdpData|null>(null);
   const [flags,setFlags]=useState<FlagData|null>(null);
   const [failed,setFailed]=useState(false);
   const [selected,setSelected]=useState<Region|null>(null);
@@ -111,6 +144,7 @@ export default function Atlas(){
       .then(([render,sources])=>{if(!render.regions?.length)throw Error('No regions');setData({...render,sources:sources.sources,coastline:sources.coastline});})
       .catch(e=>{if(e.name!=='AbortError')setFailed(true);});
     get<PopulationData>('/data/population.json').then(setPopulation).catch(()=>{});
+    get<GdpData>('/data/gdp.json').then(setGdp).catch(()=>{});
     get<FlagData>('/data/flags.json').then(setFlags).catch(()=>{});
     return()=>lifecycle.abort();
   },[]);
@@ -121,7 +155,7 @@ export default function Atlas(){
     const box=tooltipRef.current.getBoundingClientRect();
     const x=Math.max(8,Math.min(hover.x,innerWidth-box.width-12)),y=Math.max(8,Math.min(hover.y,innerHeight-box.height-12));
     if(x!==hover.x||y!==hover.y)setHover(current=>current?{...current,x,y}:null);
-  },[hover?.region.properties.id,population]);
+  },[hover?.region.properties.id,population,gdp]);
 
   useEffect(()=>{
     const svg=svgRef.current;if(!svg)return;
@@ -278,7 +312,7 @@ export default function Atlas(){
       <Button variant="ghost" className="sources-button" onClick={()=>setSourcesOpen(true)}><Info size={17}/>О карте</Button>
     </header>
     <section className="map-stage" aria-label="Интерактивная карта регионов Европы">
-      <div className="map-heading"><p className="eyebrow">СТРАНЫ И РЕГИОНЫ</p><h1>Европа по регионам</h1><p className="map-prompt">Наведите на регион, чтобы увидеть население</p></div>
+      <div className="map-heading"><p className="eyebrow">СТРАНЫ И РЕГИОНЫ</p><h1>Европа по регионам</h1><p className="map-prompt">Наведите на регион, чтобы увидеть население и ВВП</p></div>
       {!data&&<div className="map-message" role="status">{failed?<><p>Не удалось загрузить карту</p><Button variant="outline" onClick={()=>location.reload()}>Повторить</Button></>:<><span className="loading-spinner"/><p>Загружаем границы…</p></>}</div>}
       <svg ref={svgRef} className="europe-map" viewBox={`0 0 ${W} ${H}`} tabIndex={0} aria-label="Карта: перетаскивание для перемещения; плюс и минус для масштаба"
         onKeyDown={e=>{if(e.target!==e.currentTarget)return;if(e.key==='+'||e.key==='='){e.preventDefault();api.current?.scale(1.6);}if(e.key==='-'){e.preventDefault();api.current?.scale(1/1.6);}if(e.key==='0'||e.key==='Home'){e.preventDefault();reset();}}}
@@ -303,21 +337,23 @@ export default function Atlas(){
       <div className="map-bottom"><span className="map-instruction">Прокрутка — масштаб<span> · </span>Перетаскивание — перемещение</span><span className="map-count">{data?`${data.sources.length} ${plural(data.sources.length,['страна','страны','стран'])} · ${data.regions.length.toLocaleString('ru-RU')} ${plural(data.regions.length,REGION_FORMS)}`:''}</span></div>
     </section>
     <footer className="atlas-footer"><span>Границы регионов</span><div><span>geoBoundaries · национальные источники</span><i/><button onClick={()=>setSourcesOpen(true)}>Источники</button></div></footer>
-    {hover&&<div ref={tooltipRef} className="region-tooltip" role="tooltip" style={{left:hover.x,top:hover.y}}><strong>{hover.region.properties.name}</strong><span>{regionContext(hover.region)}</span><PopulationInfo id={hover.region.properties.id} data={population}/></div>}
+    {hover&&<div ref={tooltipRef} className="region-tooltip" role="tooltip" style={{left:hover.x,top:hover.y}}><strong>{hover.region.properties.name}</strong><span>{regionContext(hover.region)}</span><PopulationInfo id={hover.region.properties.id} data={population}/><GdpInfo id={hover.region.properties.id} data={gdp}/></div>}
     <Sheet modal={false} open={!!selected} onOpenChange={open=>{if(!open)setSelected(null);}}><SheetContent className="region-sheet" showCloseButton={false} onOpenAutoFocus={e=>e.preventDefault()} onCloseAutoFocus={e=>e.preventDefault()} onInteractOutside={e=>e.preventDefault()}>
       <SheetHeader className="region-sheet-header"><p className="eyebrow">{selected?.properties.sourceLevel==='ADM0'?'ВЫБРАННАЯ СТРАНА':'ВЫБРАННЫЙ РЕГИОН'}</p><SheetTitle>{selected?.properties.name}</SheetTitle><SheetDescription>{selected?regionContext(selected):''}</SheetDescription></SheetHeader>
       <SheetClose asChild><Button variant="ghost" size="icon" className="close-region" aria-label="Снять выбор региона"><X/></Button></SheetClose>
       {mini&&<svg className="region-silhouette" viewBox="0 0 260 170" aria-hidden="true"><FlagPaintDefs layouts={miniFlags} prefix={flagPrefix+'-mini'} tiers={miniTiers}/><path d={mini.d} transform={mini.transform} style={selectedFlag&&selected?{fill:`url(#${flagPatternId(flagPrefix+'-mini',flagKey(selected))})`}:selectedColor?{fill:selectedColor.color}:undefined}/></svg>}
       {selectedFlag&&<div className="region-flag"><img src={flagPicture(selectedFlag,256)} alt={`Флаг ${selectedFlag.name}`}/><span>{selectedFlag.displayVariant||selectedFlag.variant.includes('временная')||selectedFlag.variant.startsWith('Ulster Banner')||selectedFlag.variant.includes('создан для карты')?selectedFlag.variant:'Флаг региона'}</span></div>}
       {selected&&<PopulationInfo id={selected.properties.id} data={population} detail/>}
+      {selected&&<GdpInfo id={selected.properties.id} data={gdp} detail/>}
       <Button className="focus-region" onClick={()=>selected&&api.current?.focus(selected)}><Maximize2 size={16}/>Приблизить регион</Button>
     </SheetContent></Sheet>
     <Sheet open={sourcesOpen} onOpenChange={setSourcesOpen}><SheetContent className="sources-sheet" showCloseButton={false}>
       <SheetHeader><p className="eyebrow">О КАРТЕ</p><SheetTitle>Границы и источники</SheetTitle><SheetDescription>Страны и регионы Европы</SheetDescription></SheetHeader>
       <SheetClose asChild><Button variant="ghost" size="icon" className="close-sources" aria-label="Закрыть информацию о карте"><X/></Button></SheetClose>
       <div className="sources-body">
-        <p>Наведите на регион, чтобы увидеть население и год данных. По клику открывается карточка с датой, источником и пояснениями. На телефоне нажмите на регион. Используйте колесо мыши или кнопки масштаба; на телефоне — жест двумя пальцами.</p>
+        <p>Наведите на регион, чтобы увидеть население, ВВП и год данных. По клику открывается карточка с датой, источником и пояснениями. На телефоне нажмите на регион. Используйте колесо мыши или кнопки масштаба; на телефоне — жест двумя пальцами.</p>
         <div className="population-sources"><h2>Население</h2><p>Приоритет — данные за 2025 и 2024 годы. Если сопоставимой серии нет, показаны более ранние данные с явной подписью года. Значения относятся к указанной дате; разные страны используют разные определения населения.</p><p>Для составных регионов сложены опубликованные данные входящих территорий. Частичный охват и расхождения статистических границ отмечены в карточке региона. Данные сохранены в карте и доступны без интернета.</p>{population&&<ul>{Object.entries(population.sources).map(([id,s])=><li key={id}>{id==='eurostat'?<span>{s.name}</span>:<a href={s.url} target="_blank" rel="noreferrer">{s.name}</a>}</li>)}</ul>}</div>
+        {gdp&&<div className="population-sources gdp-sources"><h2>ВВП</h2><p>{gdp.description}</p><p>Региональной статистики за 2025 год пока нет нигде, поэтому значения регионов — расчёт: доля региона берётся из последних опубликованных данных (обычно 2024 года), а для территорий, которые не совпадают со статистическими единицами, — с делением по населению. Такие значения, а также оценки для Приднестровья, Северного Кипра и Монако, отмечены в карточке словом «оценка». Ватикан ВВП не рассчитывает.</p><ul>{Object.entries(gdp.sources).map(([id,s])=><li key={id}><a href={s.url} target="_blank" rel="noreferrer">{s.name}</a></li>)}</ul></div>}
         {flags&&<div className="flag-sources"><h2>Флаги регионов</h2><p>{flags.description} {Object.values(flags.records).some(f=>f.tiers)?'Изображения хранятся вместе с картой и загружаются по мере приближения.':'Изображения сохранены в карте и доступны без интернета.'}</p><ul>{Object.entries(flags.records).map(([key,f])=><li key={key}><img src={flagPicture(f,96)} alt="" loading="lazy" decoding="async"/><div>{f.sourceUrl?<a href={f.sourceUrl} target="_blank" rel="noreferrer">{f.name}</a>:<span>{f.name}</span>}<span>{f.sourceName} · {f.licenseUrl?<a href={f.licenseUrl} target="_blank" rel="noreferrer">{f.license}</a>:<span>{f.license}</span>}</span>{f.author&&<span>{f.author}</span>}{f.components?.filter(c=>c.sourceUrl!==f.sourceUrl).map(c=><span key={c.sourceUrl}><a href={c.sourceUrl} target="_blank" rel="noreferrer">Дополнительный герб</a> · {c.author} · <a href={c.licenseUrl} target="_blank" rel="noreferrer">{c.license}</a></span>)}</div></li>)}</ul></div>}
         <p>На карте представлены страны Европы. Для каждой страны выбран административный уровень, соответствующий её устройству. Ватикан показан целиком; соседние территории показаны серым фоном.</p>
         <p>Словения, Латвия, Литва, Эстония, Черногория, Северная Македония, Люксембург, Косово, Мальта, Исландия, Албания, Андорра, Лихтенштейн, Сан-Марино, Ватикан и Монако показаны цельными странами без внутренних границ. Англия разделена на 48 церемониальных графств; Шотландия, Уэльс и Северная Ирландия показаны целиком.</p>

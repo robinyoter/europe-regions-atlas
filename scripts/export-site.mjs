@@ -130,8 +130,9 @@ await fs.writeFile(manifestFile,JSON.stringify(nextManifest));
 const flagsUrl=await writeAsset('data/flags.json',JSON.stringify({updated:prepared.updated,description:prepared.description,records,colors:prepared.colors}));
 const sourcesUrl=await writeAsset('data/sources.json',JSON.stringify(JSON.parse(await fs.readFile('public/data/sources.json','utf8'))));
 const populationUrl=await writeAsset('data/population.json',JSON.stringify(JSON.parse(await fs.readFile('public/data/population.json','utf8'))));
+const gdpUrl=await writeAsset('data/gdp.json',JSON.stringify(JSON.parse(await fs.readFile('public/data/gdp.json','utf8'))));
 
-const assets={'/data/map-render.json':mapUrl,'/data/sources.json':sourcesUrl,'/data/population.json':populationUrl,'/data/flags.json':flagsUrl};
+const assets={'/data/map-render.json':mapUrl,'/data/sources.json':sourcesUrl,'/data/population.json':populationUrl,'/data/gdp.json':gdpUrl,'/data/flags.json':flagsUrl};
 const {css,javascript}=await buildAtlasBundle(`
     import React from 'react';
     import {createRoot} from 'react-dom/client';
@@ -149,5 +150,5 @@ const html=await atlasHtml({css,javascript,head});
 await fs.writeFile(path.join(out,'index.html'),html);
 
 const sizes={};
-for(const [name,url]of Object.entries({map:mapUrl,flags:flagsUrl,sources:sourcesUrl,population:populationUrl}))sizes[name]=(await fs.stat(path.join(out,url.split('?')[0]))).size;
+for(const [name,url]of Object.entries({map:mapUrl,flags:flagsUrl,sources:sourcesUrl,population:populationUrl,gdp:gdpUrl}))sizes[name]=(await fs.stat(path.join(out,url.split('?')[0]))).size;
 console.log(JSON.stringify({site:out,html:Buffer.byteLength(html),...sizes,chunks:chunks.length,flags:Object.keys(records).length,texturesRendered:rendered}));
