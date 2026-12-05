@@ -8,6 +8,8 @@
 
 Обновление 4 декабря 2026: в Германии Баден-Вюртемберг разделён на Baden и Württemberg, Бавария — на Franconia, Bavaria и Swabia, Северный Рейн-Вестфалия — на Rhineland и Westphalia. Всего на карте 460 регионов и 46 стран.
 
+Обновление 5 декабря 2026: Шотландия разделена на пять исторических областей — Pictland, Alba, Strathclyde, Lothian и Galloway; 21 лен Швеции объединён в пять регионов — Norrland, Svealand, Götaland, Skåne и Gotland. Всего на карте 448 регионов и 46 стран.
+
 | Страна | Деление |
 | --- | --- |
 | Румыния | Sătmar și Maramureș, Bucovina, Moldova, Crișana, Transilvania, Banat, Oltenia, Muntenia, Dobrogea |
@@ -21,9 +23,11 @@
 | Хорватия | Istria, Kvarner, Dalmatia, Slavonia, Continental Croatia |
 | Франция | Flanders, Artois, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
 | Германия | Baden, Württemberg, Franconia, Bavaria, Swabia, Rhineland, Westphalia; остальные 13 земель без изменений |
+| Великобритания (Шотландия) | Pictland, Alba, Strathclyde, Lothian, Galloway; Англия, Уэльс и Северная Ирландия без изменений |
+| Швеция | Norrland, Svealand, Götaland, Skåne, Gotland |
 | Украина | Galicia, Volhynia, Podolia, Bukovina, Zakarpattia, Siveria, Sloboda Ukraine, Dnieper Ukraine, Kyiv, Donbas, Zaporizhzhia, Chornomorya, Crimea |
 
-Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения границы и записи населения остальных 42 стран проверены по SHA-256 и сохранены.
+Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения геометрия и записи населения остальных 438 регионов, включая Англию, Уэльс и Северную Ирландию, проверены побайтно и сохранены.
 
 ## Границы
 
@@ -186,3 +190,35 @@ Strandzha и побережье объединены, поскольку оба 
 - Бавария и Северный Рейн-Вестфалия разделены по административным округам (Regierungsbezirke, NUTS 2 Eurostat GISCO 2024). Граница Rhineland и Westphalia совпадает с границей ландшафтных союзов LVR и LWL.
 - Граница Бадена и Вюртемберга — историческая, до 1945 года. Её взяли с карты, присланной пользователем: карта привязана к контуру земли (полиномиальная привязка второго порядка), и каждая из 1103 общин Eurostat GISCO LAU 2024 отнесена к той стороне, цвет которой преобладает под ней. Гогенцоллерн и бывший гессенский эксклав Бад-Вимпфен отнесены к Württemberg. Общины, которые разрезала старая граница, целиком относятся к одной стороне; для трёх спорных случаев решение принято по истории: Тутлинген — Württemberg, Имменштад и Кюрнбах — Baden. Список общин каждого региона хранится в `data/region-layouts/layouts.json`.
 - Площади: Baden — 14 994 км² (исторически около 15 070), Württemberg с Гогенцоллерном — 20 649 км² (около 20 650).
+
+## Шотландия
+
+Деление придумано по карте, присланной пользователем: пять исторических областей вместо одного полигона Шотландии. Национальный контур (Ordnance Survey Boundary-Line) сохранён; внутренние границы проведены по целым единицам [Eurostat GISCO NUTS 3 2021](https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2021_4326_LEVL_3.geojson) (© EuroGeographics). Остальные 50 регионов Великобритании, их идентификаторы и записи населения не изменились: в `layouts.json` раскладка помечена `partial: true`, и `scripts/custom-regions.mjs` заменяет только полигон-родитель `GB-SCT`.
+
+| Область | Смысл названия | Состав (NUTS 3 2021) |
+| --- | --- | --- |
+| Pictland | Земли пиктов к северу от Форта | Абердин и Абердиншир, Морей, Хайленд, Аргайл-энд-Бьют, Оркнейские и Шетландские острова, Внешние Гебриды (UKM50, UKM61–UKM66) |
+| Alba | Гэльское королевство Альба, ядро Шотландии со Скуном | Ангус и Данди, Файф и Клакманнаншир, Перт-энд-Кинросс и Стерлинг, Фалкерк (UKM71, UKM72, UKM76, UKM77) |
+| Strathclyde | Бриттское королевство Стратклайд (Алт-Клут) | Глазго, Ланаркшир, Ренфрушир и Инверклайд, Данбартоншир, Эршир (UKM81–UKM84, UKM93–UKM95) |
+| Lothian | Лотиан, бывшая северная часть Нортумбрии | Эдинбург, Восточный, Западный и Мидлотиан, Шотландские Границы (UKM73, UKM75, UKM78, UKM91) |
+| Galloway | Галлоуэй | Дамфрис-энд-Галлоуэй (UKM92) |
+
+- Единица UKM63 включает Арран и Камбрей, поэтому эти острова, как и Аргайл, входят в Pictland.
+- Площади: Pictland — 47 431 км², Alba — 11 629, Strathclyde — 6678, Lothian — 6445, Galloway — 6450 км².
+- Northumbria с карты пользователя лежит в Англии; английские графства не изменены.
+
+## Швеция
+
+Деление выбрано пользователем: 21 лен объединён целиком (геометрия geoBoundaries, Erik Frohne), названия латиницей.
+
+| Регион | Лены |
+| --- | --- |
+| Norrland | Norrbotten, Västerbotten, Västernorrland, Jämtland |
+| Svealand | Gävleborg, Uppsala, Stockholm, Västmanland, Dalarna, Södermanland |
+| Götaland | Jönköping, Västra Götaland, Östergötland, Örebro, Värmland, Halland, Kronoberg, Kalmar, Blekinge |
+| Skåne | Skåne |
+| Gotland | Gotland |
+
+- В запросе третья группа названа «Gotland»; это опечатка — регион назван Götaland, а Gotland остаётся отдельным островом.
+- Blekinge в запросе не упомянут и отнесён к Götaland, к которому он относится исторически.
+- Состав следует запросу, а не традиционным границам: исторически Gävleborg относится к Норрланду, а Värmland и Örebro (Нерке) — к Свеаланду.

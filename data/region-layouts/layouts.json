@@ -2470,5 +2470,153 @@
         ]
       }
     ]
+  },
+  {
+    "iso": "GBR",
+    "partial": true,
+    "nested": true,
+    "parentField": "isoCode",
+    "level": "GROUPED",
+    "year": "2021",
+    "description": "Историческая область Шотландии",
+    "source": {
+      "text": "Шотландия: 5 исторических областей из единиц Eurostat GISCO NUTS 3 2021",
+      "note": "User-selected regions: Scotland is split into Pictland (Highlands, islands, Moray and Aberdeenshire), Alba (Fife, Angus, Perth, Stirling and Falkirk), Strathclyde (Glasgow, Lanarkshire, Renfrewshire, Dunbartonshire and Ayrshire), Lothian (Edinburgh, the Lothians and the Borders) and Galloway (Dumfries and Galloway), drawn from whole NUTS 3 2021 units inside the existing Scottish outline. England, Wales and Northern Ireland are unchanged.",
+      "additional": {
+        "country": "GBR",
+        "source": "Eurostat GISCO NUTS 2021 — Scottish NUTS 3 units grouped into five historical regions",
+        "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2021_4326_LEVL_3.geojson",
+        "license": "© EuroGeographics for the administrative boundaries; Eurostat GISCO reuse conditions",
+        "retrieved": "2026-12-05"
+      }
+    },
+    "groups": [
+      {
+        "key": "SCT-PICTLAND",
+        "name": "Pictland",
+        "parent": "GB-SCT",
+        "members": [
+          "UKM50",
+          "UKM61",
+          "UKM62",
+          "UKM63",
+          "UKM64",
+          "UKM65",
+          "UKM66"
+        ]
+      },
+      {
+        "key": "SCT-ALBA",
+        "name": "Alba",
+        "parent": "GB-SCT",
+        "members": [
+          "UKM71",
+          "UKM72",
+          "UKM76",
+          "UKM77"
+        ]
+      },
+      {
+        "key": "SCT-STRATHCLYDE",
+        "name": "Strathclyde",
+        "parent": "GB-SCT",
+        "members": [
+          "UKM81",
+          "UKM82",
+          "UKM83",
+          "UKM84",
+          "UKM93",
+          "UKM94",
+          "UKM95"
+        ]
+      },
+      {
+        "key": "SCT-LOTHIAN",
+        "name": "Lothian",
+        "parent": "GB-SCT",
+        "members": [
+          "UKM73",
+          "UKM75",
+          "UKM78",
+          "UKM91"
+        ]
+      },
+      {
+        "key": "SCT-GALLOWAY",
+        "name": "Galloway",
+        "parent": "GB-SCT",
+        "members": [
+          "UKM92"
+        ]
+      }
+    ]
+  },
+  {
+    "iso": "SWE",
+    "memberField": "isoCode",
+    "level": "GROUPED",
+    "year": "2009",
+    "source": {
+      "source": "geoBoundaries, Erik Frohne — 21 län dissolved into five regions",
+      "note": "User-selected regions: Norrland (Norrbotten, Västerbotten, Västernorrland, Jämtland), Svealand (Gävleborg, Uppsala, Stockholm, Västmanland, Dalarna, Södermanland), Götaland (Jönköping, Västra Götaland, Östergötland, Örebro, Värmland, Halland, Kronoberg, Kalmar, Blekinge), Skåne and Gotland. Whole län; Blekinge is placed in Götaland."
+    },
+    "groups": [
+      {
+        "key": "NORRLAND",
+        "name": "Norrland",
+        "members": [
+          "SE-BD",
+          "SE-AC",
+          "SE-Y",
+          "SE-Z"
+        ],
+        "description": "Историческая часть страны (landsdel)"
+      },
+      {
+        "key": "SVEALAND",
+        "name": "Svealand",
+        "members": [
+          "SE-X",
+          "SE-C",
+          "SE-AB",
+          "SE-U",
+          "SE-W",
+          "SE-D"
+        ],
+        "description": "Историческая часть страны (landsdel)"
+      },
+      {
+        "key": "GOTALAND",
+        "name": "Götaland",
+        "members": [
+          "SE-F",
+          "SE-O",
+          "SE-E",
+          "SE-T",
+          "SE-S",
+          "SE-N",
+          "SE-G",
+          "SE-H",
+          "SE-K"
+        ],
+        "description": "Историческая часть страны (landsdel)"
+      },
+      {
+        "key": "SKANE",
+        "name": "Skåne",
+        "members": [
+          "SE-M"
+        ],
+        "description": "Историческая провинция (landskap)"
+      },
+      {
+        "key": "GOTLAND",
+        "name": "Gotland",
+        "members": [
+          "SE-I"
+        ],
+        "description": "Историческая провинция (landskap)"
+      }
+    ]
   }
 ]

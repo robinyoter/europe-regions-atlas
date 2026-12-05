@@ -893,16 +893,6 @@
       ],
       "definition": "Население на 1 января"
     },
-    "GBR-14339913B23556801435424": {
-      "value": 5545500,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "nomis",
-      "definition": "Оценка обычного постоянного населения",
-      "statisticalCodes": [
-        "S92000003"
-      ]
-    },
     "GBR-14339913B6930312138089": {
       "value": 1928446,
       "year": 2025,
@@ -3987,216 +3977,6 @@
       ],
       "definition": "Население на 1 января"
     },
-    "SWE-68755315B20841454082156": {
-      "value": 286546,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE312"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B22015401421101": {
-      "value": 281138,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE331"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B30510620730039": {
-      "value": 2473307,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE110"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B32575645025153": {
-      "value": 308375,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE124"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B33676065986160": {
-      "value": 203351,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE212"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B38650871956455": {
-      "value": 60971,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE214"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B39536810599908": {
-      "value": 1772821,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE232"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B40560830761561": {
-      "value": 284558,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE313"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B42087740049136": {
-      "value": 241458,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE321"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B47712843770727": {
-      "value": 407912,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE121"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B47966181547850": {
-      "value": 1428626,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE224"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B55596512557513": {
-      "value": 345074,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE231"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B56925388039616": {
-      "value": 283384,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE311"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B59709318110176": {
-      "value": 370009,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE211"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B7109819079053": {
-      "value": 281158,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE125"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B77555777280839": {
-      "value": 132839,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE322"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B80953081303888": {
-      "value": 472446,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE123"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B81473328083601": {
-      "value": 157223,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE221"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B90115132982568": {
-      "value": 246352,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE213"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B90281797632670": {
-      "value": 248620,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE332"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "SWE-68755315B98869091115359": {
-      "value": 301542,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "SE122"
-      ],
-      "definition": "Население на 1 января"
-    },
     "VAT-52476719B53484862947726": {
       "value": 882,
       "year": 2024,
@@ -5793,6 +5573,150 @@
         "DED"
       ],
       "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "GBR-SCT-GALLOWAY": {
+      "value": 151362,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "scotland-historical",
+      "statisticalCodes": [
+        "UKM92"
+      ],
+      "definition": "Оценка обычного постоянного населения на 30 июня 2025 года; область собрана из единиц NUTS 3 (2021).",
+      "coverage": "approximate",
+      "note": "Оценка: население Шотландии на 30 июня 2025 года (ONS / Nomis) распределено по областям пропорционально населению единиц NUTS 3 на 1 января 2019 года (Eurostat; более поздних данных по NUTS 3 Великобритании у Eurostat нет). Сумма пяти областей равна населению Шотландии."
+    },
+    "GBR-SCT-LOTHIAN": {
+      "value": 1033697,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "scotland-historical",
+      "statisticalCodes": [
+        "UKM73",
+        "UKM75",
+        "UKM78",
+        "UKM91"
+      ],
+      "definition": "Оценка обычного постоянного населения на 30 июня 2025 года; область собрана из единиц NUTS 3 (2021).",
+      "coverage": "approximate",
+      "note": "Оценка: население Шотландии на 30 июня 2025 года (ONS / Nomis) распределено по областям пропорционально населению единиц NUTS 3 на 1 января 2019 года (Eurostat; более поздних данных по NUTS 3 Великобритании у Eurostat нет). Сумма пяти областей равна населению Шотландии."
+    },
+    "GBR-SCT-STRATHCLYDE": {
+      "value": 2262314,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "scotland-historical",
+      "statisticalCodes": [
+        "UKM81",
+        "UKM82",
+        "UKM83",
+        "UKM84",
+        "UKM93",
+        "UKM94",
+        "UKM95"
+      ],
+      "definition": "Оценка обычного постоянного населения на 30 июня 2025 года; область собрана из единиц NUTS 3 (2021).",
+      "coverage": "approximate",
+      "note": "Оценка: население Шотландии на 30 июня 2025 года (ONS / Nomis) распределено по областям пропорционально населению единиц NUTS 3 на 1 января 2019 года (Eurostat; более поздних данных по NUTS 3 Великобритании у Eurostat нет). Сумма пяти областей равна населению Шотландии."
+    },
+    "GBR-SCT-PICTLAND": {
+      "value": 982524,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "scotland-historical",
+      "statisticalCodes": [
+        "UKM50",
+        "UKM61",
+        "UKM62",
+        "UKM63",
+        "UKM64",
+        "UKM65",
+        "UKM66"
+      ],
+      "definition": "Оценка обычного постоянного населения на 30 июня 2025 года; область собрана из единиц NUTS 3 (2021).",
+      "coverage": "approximate",
+      "note": "Оценка: население Шотландии на 30 июня 2025 года (ONS / Nomis) распределено по областям пропорционально населению единиц NUTS 3 на 1 января 2019 года (Eurostat; более поздних данных по NUTS 3 Великобритании у Eurostat нет). Сумма пяти областей равна населению Шотландии."
+    },
+    "GBR-SCT-ALBA": {
+      "value": 1115603,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "scotland-historical",
+      "statisticalCodes": [
+        "UKM71",
+        "UKM72",
+        "UKM76",
+        "UKM77"
+      ],
+      "definition": "Оценка обычного постоянного населения на 30 июня 2025 года; область собрана из единиц NUTS 3 (2021).",
+      "coverage": "approximate",
+      "note": "Оценка: население Шотландии на 30 июня 2025 года (ONS / Nomis) распределено по областям пропорционально населению единиц NUTS 3 на 1 января 2019 года (Eurostat; более поздних данных по NUTS 3 Великобритании у Eurostat нет). Сумма пяти областей равна населению Шотландии."
+    },
+    "SWE-SVEALAND": {
+      "value": 4035023,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "SE110",
+        "SE121",
+        "SE122",
+        "SE125",
+        "SE312",
+        "SE313"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма ленов (NUTS 3), входящих в регион."
+    },
+    "SWE-NORRLAND": {
+      "value": 904055,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "SE321",
+        "SE322",
+        "SE331",
+        "SE332"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма ленов (NUTS 3), входящих в регион."
+    },
+    "SWE-GOTALAND": {
+      "value": 4159035,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "SE123",
+        "SE124",
+        "SE211",
+        "SE212",
+        "SE213",
+        "SE221",
+        "SE231",
+        "SE232",
+        "SE311"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма ленов (NUTS 3), входящих в регион."
+    },
+    "SWE-GOTLAND": {
+      "value": 60971,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "SE214"
+      ],
+      "definition": "Население на 1 января 2025 года"
+    },
+    "SWE-SKANE": {
+      "value": 1428626,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "SE224"
+      ],
+      "definition": "Население на 1 января 2025 года"
     }
   },
   "sources": {
@@ -5910,6 +5834,12 @@
       "name": "INS · перепись 2021; расчёт для исторических регионов",
       "url": "https://www.recensamantromania.ro/rezultate-rpl-2021/rezultate-definitive/",
       "originalUrl": "https://www.recensamantromania.ro/wp-content/uploads/2023/05/Tabel-1.03_1.3.1-si-1.03.2.xls"
+    },
+    "scotland-historical": {
+      "name": "ONS / Nomis · оценка на 30 июня 2025; расчёт для исторических областей Шотландии",
+      "url": "https://www.nomisweb.co.uk/sources/pest",
+      "supportingUrl": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_pjanaggr3/default/table?lang=en",
+      "supportingName": "Eurostat: население NUTS 3 Шотландии, 2019"
     }
   },
   "updated": "2026-10-03"

@@ -245,3 +245,23 @@
 | Westphalia | Флаг Ландшафтного союза Вестфалия-Липпе с вестфальским конём | Landschaftsverband Westfalen-Lippe, Public domain |
 
 Новые флаги — стандартные PNG-версии SVG-оригиналов шириной 960 пикселей из Wikimedia Commons. У флага Вестфалии обрезана тонкая чёрная рамка по краю (по 3 пикселя), остальные без изменений. Итого 459 флагов и одна пастельная заливка (Кварнер).
+
+## Шотландия и Швеция: исторические области
+
+5 декабря 2026 года Шотландия разделена на пять областей, а 21 лен Швеции объединён в пять регионов (состав — в [CUSTOM-REGIONS.md](CUSTOM-REGIONS.md)). Записи `GB-SCT` и `SE-*` в каталоге заменены записями `GBR-SCT-*` и `SWE-*`.
+
+| Регион | Флаг | Автор и лицензия |
+| --- | --- | --- |
+| Pictland | Неофициальный флаг: белый пиктский зверь на тёмно-зелёном поле · создан для карты | Рисунок: Struthious Bandersnatch, CC BY-SA 1.0 |
+| Alba | Андреевский крест (Saltire) — прежний флаг Шотландии | Public domain |
+| Strathclyde | Флаг Глазго | TilmannR, CC BY-SA 4.0 |
+| Lothian | Флаг Эдинбурга | NikNaks, CC BY-SA 3.0 |
+| Galloway | Флаг Керкубришира (Stewartry of Kirkcudbright) | Hogweard, Public domain |
+| Norrland | Norrlandsflaggan | GeMet, Public domain |
+| Svealand | Знамя «Три короны» | Blockhaj, CC BY-SA 4.0 |
+| Götaland | Неофициальный флаг: щит с гёталандским львом на синем поле · создан для карты | Герб: Lokal_Profil, CC BY-SA 2.5 |
+| Skåne | Прежний флаг лена (грифон) | Lokal_Profil, CC BY-SA 2.5 |
+| Gotland | Прежний флаг лена (баран) | Lokal_Profil, CC BY-SA 2.5 |
+
+Флаги Глазго, Эдинбурга, Керкубришира, Норрланда и «Три короны» — стандартные PNG-версии SVG-оригиналов шириной 960 пикселей из Wikimedia Commons, без изменений. Отдельного флага всего Галлоуэя на Commons нет, поэтому взят флаг его исторической части — Керкубришира. Исходники композиций лежат в `data/flags/coat-sources/gb/` и `se/`: Pictland — пиктский зверь из [Pictish Beast.svg](https://commons.wikimedia.org/wiki/File:Pictish_Beast.svg), перекрашенный в белый, с немного утолщёнными линиями; Götaland — щит без короны из [герба апелляционного суда Göta hovrätt](https://commons.wikimedia.org/wiki/File:G%C3%B6ta_hovr%C3%A4tt_vapen.svg), PNG шириной 1920 пикселей. Сборка: `npm run data:heraldic-flags -- GBR-SCT-PICTLAND SWE-GOTALAND`. Флаги остальных 19 ленов Швеции сохранены в `public/flags/se/`, но на карте не используются. Итого 447 флагов и одна пастельная заливка (Кварнер).
+
