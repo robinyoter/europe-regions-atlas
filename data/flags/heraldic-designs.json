@@ -1004,5 +1004,93 @@
         "sha256": "4c18c2fffcc62ea744eb6960ceeadfdde314fdb2c394e10df2c76aa0bc411512"
       }
     ]
+  },
+  "FIN-SAVONIA": {
+    "output": "flags/fi/FIN-SAVONIA.png",
+    "background": "#000000",
+    "variant": "Знамя герба исторической провинции · воспроизведено для карты",
+    "processing": "Знамя герба исторической провинции Саво: золотой арбалет с серебряной стрелой на чёрном поле, как у провинциального флага Саво. Фигура вырезана из PNG-версии SVG-герба шириной 1920 пикселей без короны над щитом и помещена на чёрное полотнище 3:2.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/fi/FIN-SAVONIA-CHARGE.png",
+        "box": [
+          290,
+          90,
+          620,
+          620
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Savo.vaakuna.svg",
+        "author": "User:Care",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Savo.vaakuna.svg",
+        "sha256": "d62c3023a40baa213df1638b1395ce5fc70417d4246a69718b86d62dbe03eab5"
+      }
+    ]
+  },
+  "FIN-KARELIA": {
+    "output": "flags/fi/FIN-KARELIA.png",
+    "background": "#e70909",
+    "variant": "Знамя герба исторической провинции · воспроизведено для карты",
+    "processing": "Знамя герба исторической провинции Карелия: на красном поле корона и две руки в доспехах — с прямым западным мечом и изогнутой восточной саблей. Фигуры вырезаны из PNG-версии SVG-герба шириной 1920 пикселей без короны над щитом и помещены на красное полотнище 3:2.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/fi/FIN-KARELIA-CHARGE.png",
+        "box": [
+          250,
+          80,
+          700,
+          640
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karjalan_historiallisen_maakunnan_vaakuna.svg",
+        "author": "Ahti Hammar",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Karjalan_historiallisen_maakunnan_vaakuna.svg",
+        "sha256": "1724cf44fe826b61df2de8e375c9d40a0bdcbb979ecdfb2c65035fea2b43f2cc"
+      }
+    ]
+  },
+  "NOR-VIKEN": {
+    "output": "flags/no/NOR-VIKEN.png",
+    "background": "#0085ca",
+    "variant": "Знамя герба фюльке Viken (2020–2023) · воспроизведено для карты",
+    "processing": "Знамя герба фюльке Viken (2020–2023), названного по исторической области вокруг Осло-фьорда: белая стрельчатая фигура над тремя белыми полосами воды на синем поле. Рисунок вырезан из PNG-версии SVG-герба шириной 1920 пикселей и помещён на синее полотнище 3:2.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/no/NOR-VIKEN-CHARGE.png",
+        "box": [
+          350,
+          70,
+          500,
+          660
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viken_v%C3%A5pen.svg",
+        "author": "Viken fylkeskommune",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Viken_v%C3%A5pen.svg",
+        "sha256": "67406ce23ce92cd1a5cf9a552a04d67eefe3f9e7ed1be4568364179070211900"
+      }
+    ]
+  },
+  "NOR-HALOGALAND": {
+    "output": "flags/no/NOR-HALOGALAND.png",
+    "background": "#16355f",
+    "variant": "Неофициальный флаг · создан для карты",
+    "processing": "Неофициальный флаг создан для карты: золотая нурландская ладья (nordlandsbåt) — традиционное судно рыбаков всего побережья Северной Норвегии — на тёмно-синем поле северного моря. Ладья взята из герба Нурланна (PNG-версия SVG шириной 1920 пикселей), вырезана по контуру и перекрашена из чёрного в золотой. Единого флага у Холугаланна нет.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/no/NOR-HALOGALAND-CHARGE.png",
+        "box": [
+          330,
+          80,
+          540,
+          640
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nordland_v%C3%A5pen.svg",
+        "author": "SKvalen",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nordland_v%C3%A5pen.svg",
+        "sha256": "c1bd3e097c720a43e535a5668ee9dde5098aeda55ba2c9765b1d0829cb3b89ea"
+      }
+    ]
   }
 }

@@ -693,196 +693,6 @@
       ],
       "definition": "Население на 1 января"
     },
-    "FIN-49019192B17994066114322": {
-      "value": 494819,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1C1"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B21119876657643": {
-      "value": 545406,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI19B"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B22299411224621": {
-      "value": 178749,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI19A"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B30960840619879": {
-      "value": 1782300,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1B1"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B43233145825563": {
-      "value": 189929,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI199"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B44835655910893": {
-      "value": 69639,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1D8"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B58135301868459": {
-      "value": 67723,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1D5"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B62240171763951": {
-      "value": 204635,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1C6"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B62635796201807": {
-      "value": 248815,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1DB"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B6444665230203": {
-      "value": 157442,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1C7"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B65986062820565": {
-      "value": 169455,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1C2"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B73736336897537": {
-      "value": 162091,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1DC"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B76795664887161": {
-      "value": 125083,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1C5"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B78555514573464": {
-      "value": 274112,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI198"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B86083853836544": {
-      "value": 30654,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI200"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B87432053307570": {
-      "value": 418331,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1D9"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B88711432523249": {
-      "value": 211261,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI196"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B9539567772054": {
-      "value": 176151,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1D7"
-      ],
-      "definition": "Население на 1 января"
-    },
-    "FIN-49019192B95561484044627": {
-      "value": 129376,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "FI1DA"
-      ],
-      "definition": "Население на 1 января"
-    },
     "GBR-14339913B6930312138089": {
       "value": 1928446,
       "year": 2025,
@@ -2732,156 +2542,6 @@
         "NL42"
       ],
       "definition": "Население на 1 января"
-    },
-    "NOR-03": {
-      "value": 724290,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "03"
-      ]
-    },
-    "NOR-11": {
-      "value": 504496,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "11"
-      ]
-    },
-    "NOR-15": {
-      "value": 272413,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "15"
-      ]
-    },
-    "NOR-18": {
-      "value": 243582,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "18"
-      ]
-    },
-    "NOR-31": {
-      "value": 314407,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "31"
-      ]
-    },
-    "NOR-32": {
-      "value": 740680,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "32"
-      ]
-    },
-    "NOR-33": {
-      "value": 271248,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "33"
-      ]
-    },
-    "NOR-34": {
-      "value": 377556,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "34"
-      ]
-    },
-    "NOR-39": {
-      "value": 258071,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "39"
-      ]
-    },
-    "NOR-40": {
-      "value": 177863,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "40"
-      ]
-    },
-    "NOR-42": {
-      "value": 322188,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "42"
-      ]
-    },
-    "NOR-46": {
-      "value": 655210,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "46"
-      ]
-    },
-    "NOR-50": {
-      "value": 486815,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "50"
-      ]
-    },
-    "NOR-55": {
-      "value": 170479,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "55"
-      ]
-    },
-    "NOR-56": {
-      "value": 75042,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "ssb",
-      "definition": "Постоянное население",
-      "statisticalCodes": [
-        "56"
-      ]
     },
     "POL-17162690B16879770934003": {
       "value": 4190666,
@@ -5803,6 +5463,191 @@
         "DK014"
       ],
       "definition": "Население на 1 января 2025 года"
+    },
+    "NOR-VIKEN": {
+      "value": 2486559,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "ssb",
+      "statisticalCodes": [
+        "03",
+        "31",
+        "32",
+        "33",
+        "39",
+        "40"
+      ],
+      "definition": "Постоянное население на 1 января 2025 года; сумма фюльке, входящих в регион."
+    },
+    "NOR-VESTLANDET": {
+      "value": 1754307,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "ssb",
+      "statisticalCodes": [
+        "11",
+        "15",
+        "42",
+        "46"
+      ],
+      "definition": "Постоянное население на 1 января 2025 года; сумма фюльке, входящих в регион."
+    },
+    "NOR-HALOGALAND": {
+      "value": 489103,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "ssb",
+      "statisticalCodes": [
+        "18",
+        "55",
+        "56"
+      ],
+      "definition": "Постоянное население на 1 января 2025 года; сумма фюльке, входящих в регион."
+    },
+    "NOR-OPPLANDENE": {
+      "value": 377556,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "ssb",
+      "statisticalCodes": [
+        "34"
+      ],
+      "definition": "Постоянное население"
+    },
+    "NOR-TRONDELAG": {
+      "value": 486815,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "ssb",
+      "statisticalCodes": [
+        "50"
+      ],
+      "definition": "Постоянное население"
+    },
+    "FIN-OSTROBOTHNIA": {
+      "value": 917205,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI199",
+        "FI19A",
+        "FI1D5",
+        "FI1D8",
+        "FI1D9"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Etelä-Pohjanmaa), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-KARELIA": {
+      "value": 446154,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI1C5",
+        "FI1C7",
+        "FI1DA",
+        "FI1DB",
+        "FI1DC"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Kymenlaakso, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-SAVONIA": {
+      "value": 363176,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI1DA",
+        "FI1DB",
+        "FI1DC"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Etelä-Savo, Pohjois-Savo, Pohjois-Karjala), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-TAVASTIA": {
+      "value": 705147,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI198",
+        "FI19B",
+        "FI1C1",
+        "FI1C2",
+        "FI1C6",
+        "FI1DA",
+        "FI1DB"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Keski-Suomi, Pirkanmaa, Varsinais-Suomi, Etelä-Savo, Pohjois-Savo), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-SATAKUNTA": {
+      "value": 740691,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI196",
+        "FI198",
+        "FI199",
+        "FI19B",
+        "FI1C1"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Keski-Suomi, Etelä-Pohjanmaa, Pirkanmaa, Varsinais-Suomi), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-LAPLAND": {
+      "value": 176151,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI1D7"
+      ],
+      "definition": "Население на 1 января"
+    },
+    "FIN-UUSIMAA": {
+      "value": 1787326,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI1B1",
+        "FI1C7"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Kymenlaakso), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-FINLAND-PROPER": {
+      "value": 469467,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI1C1"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Varsinais-Suomi), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-ALAND": {
+      "value": 30654,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI200"
+      ],
+      "definition": "Население на 1 января"
     }
   },
   "sources": {

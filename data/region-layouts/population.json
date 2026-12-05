@@ -1807,6 +1807,191 @@
       ],
       "definition": "Население на 1 января 2025 года; сумма единиц NUTS 3, входящих в регион."
     },
+    "NOR-VIKEN": {
+      "value": 2486559,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "ssb",
+      "statisticalCodes": [
+        "03",
+        "31",
+        "32",
+        "33",
+        "39",
+        "40"
+      ],
+      "definition": "Постоянное население на 1 января 2025 года; сумма фюльке, входящих в регион."
+    },
+    "NOR-OPPLANDENE": {
+      "value": 377556,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "ssb",
+      "statisticalCodes": [
+        "34"
+      ],
+      "definition": "Постоянное население"
+    },
+    "NOR-VESTLANDET": {
+      "value": 1754307,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "ssb",
+      "statisticalCodes": [
+        "11",
+        "15",
+        "42",
+        "46"
+      ],
+      "definition": "Постоянное население на 1 января 2025 года; сумма фюльке, входящих в регион."
+    },
+    "NOR-TRONDELAG": {
+      "value": 486815,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "ssb",
+      "statisticalCodes": [
+        "50"
+      ],
+      "definition": "Постоянное население"
+    },
+    "NOR-HALOGALAND": {
+      "value": 489103,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "ssb",
+      "statisticalCodes": [
+        "18",
+        "55",
+        "56"
+      ],
+      "definition": "Постоянное население на 1 января 2025 года; сумма фюльке, входящих в регион."
+    },
+    "FIN-LAPLAND": {
+      "value": 176151,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI1D7"
+      ],
+      "definition": "Население на 1 января"
+    },
+    "FIN-OSTROBOTHNIA": {
+      "value": 917205,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI199",
+        "FI19A",
+        "FI1D5",
+        "FI1D8",
+        "FI1D9"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Etelä-Pohjanmaa), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-KARELIA": {
+      "value": 446154,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI1C5",
+        "FI1C7",
+        "FI1DA",
+        "FI1DB",
+        "FI1DC"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Kymenlaakso, Etelä-Savo, Pohjois-Savo, Pohjois-Karjala), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-SAVONIA": {
+      "value": 363176,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI1DA",
+        "FI1DB",
+        "FI1DC"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Etelä-Savo, Pohjois-Savo, Pohjois-Karjala), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-TAVASTIA": {
+      "value": 705147,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI198",
+        "FI19B",
+        "FI1C1",
+        "FI1C2",
+        "FI1C6",
+        "FI1DA",
+        "FI1DB"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Keski-Suomi, Pirkanmaa, Varsinais-Suomi, Etelä-Savo, Pohjois-Savo), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-SATAKUNTA": {
+      "value": 740691,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI196",
+        "FI198",
+        "FI199",
+        "FI19B",
+        "FI1C1"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Keski-Suomi, Etelä-Pohjanmaa, Pirkanmaa, Varsinais-Suomi), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-FINLAND-PROPER": {
+      "value": 469467,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI1C1"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Varsinais-Suomi), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-UUSIMAA": {
+      "value": 1787326,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI1B1",
+        "FI1C7"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы (NUTS 3) по историческим границам провинции.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регионы, которые пересекает граница исторической провинции (Kymenlaakso), разделены пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Муниципалитеты отнесены к провинциям целиком. Сумма провинций равна населению Финляндии."
+    },
+    "FIN-ALAND": {
+      "value": 30654,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "FI200"
+      ],
+      "definition": "Население на 1 января"
+    },
     "DNK-BORNHOLM": {
       "value": 39056,
       "year": 2025,
