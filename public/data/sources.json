@@ -143,14 +143,14 @@
     {
       "iso": "DNK",
       "country": "Дания",
-      "source": "Eurostat GISCO NUTS 2024, 1:1 million",
+      "source": "Eurostat GISCO NUTS 2024, 1:1 million; Bornholm (NUTS 3 DK014) выделен из Hovedstaden",
       "url": "webvectormaps.com/administrative-map-of-denmark-by-regions/",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
       "license": "Eurostat GISCO reuse conditions",
       "licenseUrl": "webvectormaps.com/administrative-map-of-denmark-by-regions/",
       "year": "2024",
       "level": "ADM1",
-      "units": 5,
+      "units": 6,
       "note": "NUTS 3 units dissolved to five NUTS 2 regions"
     },
     {
@@ -853,6 +853,13 @@
           "Gotland"
         ],
         "note": "User-selected regions: Norrland (Norrbotten, Västerbotten, Västernorrland, Jämtland), Svealand (Gävleborg, Uppsala, Stockholm, Västmanland, Dalarna, Södermanland), Götaland (Jönköping, Västra Götaland, Östergötland, Örebro, Värmland, Halland, Kronoberg, Kalmar, Blekinge), Skåne and Gotland. Whole län; Blekinge is placed in Götaland."
+      },
+      "DNK": {
+        "regions": [
+          "Hovedstaden",
+          "Bornholm"
+        ],
+        "note": "User-selected change: Bornholm, a regional municipality of the Capital Region and a distinct historical and cultural region, is a separate region; Hovedstaden keeps Copenhagen, its surroundings and North Zealand. The other four regions are unchanged."
       }
     }
   },

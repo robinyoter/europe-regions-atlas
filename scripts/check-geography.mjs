@@ -4,8 +4,8 @@ import {geoArea,geoContains} from 'd3';
 
 const data=JSON.parse(await fs.readFile('public/data/regions.geojson','utf8'));
 const sources=JSON.parse(await fs.readFile('public/data/sources.json','utf8'));
-assert.equal(data.features.length,448);
-assert.equal(new Set(data.features.map(f=>f.properties.id)).size,448);
+assert.equal(data.features.length,449);
+assert.equal(new Set(data.features.map(f=>f.properties.id)).size,449);
 assert.equal(sources.sources.length,46);
 for(const source of sources.sources)assert.equal(data.features.filter(f=>f.properties.countryCode===source.iso).length,source.units,source.iso);
 for(const f of data.features){
@@ -39,7 +39,7 @@ for(const [iso,points]of Object.entries({
 for(const point of [[33.522,44.60],[33.595,44.50],[33.538,44.777],[34.10,44.95],[34.157,44.501],[36.47,45.36]])contains(point,p=>p.id==='UKR-CRIMEA','Crimea '+point);
 for(const point of [[33.0,44.7],[34.5,44.0],[3.2,60.4]])assert.equal(hits(point).length,0,'Sea must not be selectable '+point);
 contains([19.04,47.5],p=>p.name==='Budapest','Budapest enclave');
-for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:27,DEU:20,SWE:5,GBR:55}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
+for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:27,DEU:20,SWE:5,GBR:55,DNK:6}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
 for(const [name,point]of [
   ['Bohemia',[14.421,50.088]],['Bohemia',[15.585,49.607]],['Moravia',[16.608,49.196]],['Moravia',[15.434,49.082]],
   ['Moravia',[15.590,49.396]],['Moravia',[16.468,49.758]],['Czech Silesia',[17.902,49.938]],['Czech Silesia',[17.205,50.229]],
@@ -124,6 +124,12 @@ for(const [id,point]of [
  ['SWE-GOTALAND',[12.858,56.674]],['SWE-GOTALAND',[14.806,56.879]],['SWE-GOTALAND',[16.356,56.663]],['SWE-GOTALAND',[15.587,56.161]],
  ['SWE-SKANE',[13.0,55.605]],['SWE-SKANE',[12.694,56.046]],['SWE-SKANE',[13.191,55.705]],['SWE-SKANE',[14.156,56.03]],['SWE-GOTLAND',[18.294,57.639]],
 ])contains(point,p=>p.id===id,id+' '+point);
+// Denmark: Bornholm and Ertholmene separate from Hovedstaden; the other four regions unchanged.
+for(const [id,point]of [
+ ['DNK-BORNHOLM',[14.70,55.10]],['DNK-BORNHOLM',[15.12,55.06]],['DNK-BORNHOLM',[14.97,55.21]],['DNK-BORNHOLM',[14.90,55.15]],
+ ['DNK-HOVEDSTADEN',[12.568,55.676]],['DNK-HOVEDSTADEN',[12.30,55.927]],['DNK-HOVEDSTADEN',[12.59,56.03]],['DNK-HOVEDSTADEN',[12.40,55.73]],
+])contains(point,p=>p.id===id,id+' '+point);
+for(const [code,point]of [['DK-81',[9.92,57.048]],['DK-82',[10.203,56.157]],['DK-83',[10.388,55.403]],['DK-85',[12.08,55.642]]])contains(point,p=>p.isoCode===code,code+' '+point);
 for(const point of [[-21.94,64.15],[-18.09,65.68],[-20.27,63.44]])contains(point,p=>p.id==='ISL-WHOLE','Iceland whole country');
 assert.equal(data.features.filter(f=>f.properties.countryCode==='ISL').length,1);
 contains([27.56,53.90],p=>p.isoCode==='BY-HM','Minsk city');
@@ -142,4 +148,4 @@ const crimea=data.features.find(f=>f.properties.id==='UKR-CRIMEA');
 const crimeaArea=geoArea(crimea)*6371.0088**2;
 // Former bounds: Crimea 24,500–27,000 km² plus Sevastopol 750–1,000 km², land only.
 assert.ok(crimeaArea>25250&&crimeaArea<28000,'Crimea with Sevastopol must be land area, without territorial waters');
-console.log(JSON.stringify({regions:448,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
+console.log(JSON.stringify({regions:449,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));

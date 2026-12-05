@@ -1720,6 +1720,28 @@
         "SE214"
       ],
       "definition": "Население на 1 января 2025 года"
+    },
+    "DNK-HOVEDSTADEN": {
+      "value": 1891737,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DK011",
+        "DK012",
+        "DK013"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма единиц NUTS 3, входящих в регион."
+    },
+    "DNK-BORNHOLM": {
+      "value": 39056,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DK014"
+      ],
+      "definition": "Население на 1 января 2025 года"
     }
   },
   "sources": {
