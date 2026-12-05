@@ -22,6 +22,14 @@
 .gdp-detail .gdp-per-capita{font-size:16px;margin-bottom:2px;}
 .gdp-none{color:#61758d;font-size:15px;line-height:1.5;}
 .gdp-detail .population-original+.population-original{margin-top:3px;}
+.value-parts{list-style:none;margin:10px 0 4px;padding:0;display:grid;gap:7px;}
+.value-parts li{display:grid;grid-template-columns:1fr auto;column-gap:10px;font-size:12px;line-height:1.4;color:#182c42;}
+.value-parts li b{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.value-parts li small{grid-column:1/-1;font-size:11px;color:#61758d;overflow-wrap:anywhere;}
+.value-parts li small a{color:#245ce2;text-decoration:none;}
+.value-parts li small a:hover{text-decoration:underline;}
+.value-part-name::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:7px;vertical-align:1px;background:#245ce2;}
+.value-parts li[data-control="occupied"] .value-part-name::before{background:#b65c1d;}
 .region.has-flag,.region.has-color{transition:stroke 100ms;stroke:#607287;stroke-width:.8;}
 .region.has-flag:hover,.region.has-color:hover{stroke:#245ce2;stroke-width:1.6;}
 .region.has-flag.selected,.region.has-flag:focus-visible,.region.has-color.selected,.region.has-color:focus-visible{stroke:#1846ba;stroke-width:2.3;}

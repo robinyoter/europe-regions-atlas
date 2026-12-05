@@ -2306,10 +2306,10 @@
       "format": "png",
       "sha256": "56015e0a97d4a12bd965238994ba5c4d085c831e78f7d7c4c5e71abf6f7f130d"
     },
-    "FRA-FLANDERS": {
-      "name": "Flanders",
-      "file": "flags/fr/FRA-FLANDERS.png",
-      "variant": "Исторический флаг графства Фландрия",
+    "FRA-NORD": {
+      "name": "Nord",
+      "file": "flags/fr/FRA-NORD.png",
+      "variant": "Общий флаг Нор — Па-де-Кале: лев Фландрии",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Generic_flag_of_Nord-Pas-de-Calais.svg",
       "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Generic_flag_of_Nord-Pas-de-Calais.svg/960px-Generic_flag_of_Nord-Pas-de-Calais.svg.png",
       "sourceName": "Wikimedia Commons",
@@ -2322,25 +2322,7 @@
       "height": 576,
       "format": "png",
       "sha256": "3c8315c16269e3e5b0395123bcad7a973d09ec148ab6c9fffe4d9f1e0ad84edf",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу графства Фландрия: чёрный лев на золотом поле. В Commons файл подписан как общий флаг Нор — Па-де-Кале; тот же герб у бельгийской Фландрии."
-    },
-    "FRA-ARTOIS": {
-      "name": "Artois",
-      "file": "flags/fr/FRA-ARTOIS.png",
-      "variant": "Исторический флаг графства Артуа",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Artois.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Artois.svg/960px-Flag_of_Artois.svg.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Patricia.fidi",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "retrieved": "2026-12-04",
-      "sourceUpdated": "2011-11-02T21:39:45Z",
-      "width": 960,
-      "height": 580,
-      "format": "png",
-      "sha256": "587ea63d8655a198987cd41288f9c6d979cb26e4cb9d2bb3b1f7bc8e70be5ff2",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Знамя по гербу графства Артуа."
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Чёрный лев Фландрии на золотом поле; в Commons файл подписан как общий флаг Нор — Па-де-Кале. Регион объединяет Французскую Фландрию (Нор) и Артуа (Па-де-Кале), бывший регион Нор — Па-де-Кале. Собственный флаг Артуа (лилии с ламбелем) в объединённом регионе не используется."
     },
     "FRA-PICARDY": {
       "name": "Picardy",

@@ -24,6 +24,10 @@ export async function checkGdp(){
     assert.ok(g.note?.length>30,`${id}: method note`);
     if(g.method==='share'){assert.ok(g.share>0&&g.share<=1,`${id}: share`);assert.ok(g.shareYear>=2019&&g.shareYear<=2024,`${id}: share year`);}
     if(g.method!=='national')assert.ok(g.method==='share'||g.coverage==='approximate',`${id}: estimates are marked`);
+    if(g.parts){
+      assert.equal(g.parts.reduce((n,x)=>n+x.value,0),g.value,`${id}: parts add up`);
+      assert.deepEqual(g.parts.map(x=>x.name),population.records[id].parts.map(x=>x.name),`${id}: GDP parts match population parts`);
+    }
   }
   for(const s of Object.values(data.sources))assert.equal(new URL(s.url).protocol,'https:');
   const total=country=>geo.features.filter(f=>f.properties.countryCode===country).reduce((n,f)=>n+(data.records[f.properties.id].value??0),0);
@@ -36,7 +40,10 @@ export async function checkGdp(){
   // Crimea's share of Rosstat's total moves from Russia to the Crimea region.
   const crimea=data.records['UKR-CRIMEA'];
   assert.ok(Math.abs(total('RUS')+crimea.value-data.national.RUS)<=1e6,'Russia + Crimea = IMF Russia');
-  assert.ok(Math.abs(total('UKR')-crimea.value-data.national.UKR)<=2e6,'Ukraine without Crimea = IMF Ukraine');
+  // IMF Ukraine covers the government-controlled territory; Crimea and the occupied parts of the front-line regions are added on top.
+  const occupied=Object.values(data.records).flatMap(g=>g.parts??[]).filter(x=>x.control==='occupied').reduce((n,x)=>n+x.value,0);
+  assert.ok(occupied>1e10,'occupied parts');
+  assert.ok(Math.abs(total('UKR')-crimea.value-occupied-data.national.UKR)<=2e6,'Ukraine without Crimea and occupied parts = IMF Ukraine');
   const iso=code=>data.records[geo.features.find(f=>f.properties.isoCode===code).properties.id];
   assert.ok(iso('RU-MOW').value>iso('RU-SPE').value&&iso('RU-SPE').value>iso('RU-MOS').value,'Moscow > Saint Petersburg > Moscow Oblast');
   assert.ok(data.records['GBR-ENG-GREATER-LONDON'].value>data.records['GBR-ENG-WEST-MIDLANDS'].value);

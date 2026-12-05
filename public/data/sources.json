@@ -202,8 +202,8 @@
       "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
       "year": "2022 / 2024",
       "level": "GROUPED",
-      "units": 27,
-      "note": "User-selected historical regions built from whole départements (28 after merging Frankia, Anjou, Occitania and Rhône-Alps). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
+      "units": 26,
+      "note": "User-selected historical regions built from whole départements (26 after merging Frankia, Anjou, Occitania, Rhône-Alps and Nord (Flanders with Artois) and adding Bourbonnais to Auvergne). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
     },
     {
       "iso": "GBR",
@@ -779,8 +779,7 @@
       },
       "FRA": {
         "regions": [
-          "Flanders",
-          "Artois",
+          "Nord",
           "Picardy",
           "Normandy",
           "Brittany",
@@ -807,7 +806,7 @@
           "County of Nice",
           "Corsica"
         ],
-        "note": "User-selected historical regions built from whole départements (27 after merging Frankia, Anjou, Occitania and Rhône-Alps and adding Bourbonnais to Auvergne). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
+        "note": "User-selected historical regions built from whole départements (26 after merging Frankia, Anjou, Occitania, Rhône-Alps and Nord (Flanders with Artois) and adding Bourbonnais to Auvergne). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
       },
       "DEU": {
         "regions": [

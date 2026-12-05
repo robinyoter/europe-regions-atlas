@@ -17,7 +17,9 @@ type Chunk = { level:number; url:string; bounds:Bounds };
 type RenderData = { regions:Region[]; world:{bounds:Bounds|null;paths:string[]}[]; graticule:string; chunks?:Chunk[] };
 type ChunkData = { regions?:Record<string,string>; world?:Record<string,string> };
 type MapData = RenderData & { sources:Source[]; coastline:Coastline };
-type Population = { value:number; year:number; referenceDate?:string; source:string; definition:string; coverage?:'partial'|'approximate'; note?:string };
+// Wartime regions are the sum of a Ukrainian-controlled and an occupied part.
+type Part = { name:string; value:number; control:'ukraine'|'occupied'; basis:string; asOf?:string; source?:string };
+type Population = { value:number; year:number; referenceDate?:string; source:string; definition:string; coverage?:'partial'|'approximate'; note?:string; parts?:Part[] };
 type PopulationSource = { name:string; url:string; originalUrl?:string; mirrorUrl?:string; supportingUrl?:string; supportingName?:string };
 type PopulationData = { records:Record<string,Population>; sources:Record<string,PopulationSource> };
 type Flag = { name:string; image:string; mapImage?:string; tiers?:[number,string][]; aspect?:number; variant:string; displayVariant?:boolean; sourceUrl:string; sourceName:string; author:string; license:string; licenseUrl:string; referenceUrl?:string; components?:{sourceUrl:string;author:string;license:string;licenseUrl:string}[] };
@@ -43,6 +45,12 @@ const FlagPaintDefs=memo(function FlagPaintDefs({layouts,prefix,tiers}:{layouts:
   </pattern>)}</defs>;
 });
 const populationFormat=new Intl.NumberFormat('ru-RU');
+function ValueParts({parts,format,sources}:{parts:Part[];format:(value:number)=>string;sources?:Record<string,PopulationSource>}){
+  return <ul className="value-parts">{parts.map(part=>{const source=part.source?sources?.[part.source]:undefined;return <li key={part.name} data-control={part.control}>
+    <span className="value-part-name">{part.name}</span><b>{format(part.value)}</b>
+    <small>{part.asOf&&`${part.asOf} · `}{part.basis}{source&&<> · <a href={source.url} target="_blank" rel="noreferrer">{source.name} ↗</a></>}</small>
+  </li>;})}</ul>;
+}
 const dateFormat=new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 function PopulationInfo({id,data,detail=false}:{id:string;data:PopulationData|null;detail?:boolean}){
   const p=data?.records[id],source=p&&data?.sources[p.source];
@@ -54,6 +62,7 @@ function PopulationInfo({id,data,detail=false}:{id:string;data:PopulationData|nu
     {p.coverage==='approximate'&&<span className="population-coverage">Статистические границы могут отличаться</span>}
     {detail?<>
       <p className="population-definition">{p.definition}</p>
+      {p.parts&&<ValueParts parts={p.parts} format={v=>`${populationFormat.format(v)} чел.`} sources={data!.sources}/>}
       {p.note&&<p className="population-note">{p.note}</p>}
       {source&&(p.source==='eurostat'?<span className="population-source-name">Eurostat</span>:<a className="population-source" href={source.url} target="_blank" rel="noreferrer">{source.name} ↗</a>)}
       {source?.originalUrl&&<a className="population-original" href={source.originalUrl} target="_blank" rel="noreferrer">Исходная таблица ↗</a>}
@@ -62,7 +71,7 @@ function PopulationInfo({id,data,detail=false}:{id:string;data:PopulationData|nu
     </>:source&&<span className="population-source-caption">{source.name}</span>}
   </div>;
 }
-type Gdp = { value:number|null; perCapita?:number; year:number; method:'national'|'share'|'estimate'|'none'; sources:string[]; share?:number; shareYear?:number; coverage?:'approximate'; note?:string; populationYear?:number };
+type Gdp = { value:number|null; perCapita?:number; year:number; method:'national'|'share'|'estimate'|'none'; sources:string[]; share?:number; shareYear?:number; coverage?:'approximate'; note?:string; populationYear?:number; parts?:Part[] };
 type GdpData = { year:number; description:string; records:Record<string,Gdp>; sources:Record<string,PopulationSource> };
 const moneyFormat=(digits:number)=>new Intl.NumberFormat('ru-RU',{maximumFractionDigits:digits,minimumFractionDigits:digits});
 // 1,23 трлн $ · 45,6 млрд $ · 812 млн $
@@ -88,7 +97,8 @@ function GdpInfo({id,data,detail=false}:{id:string;data:GdpData|null;detail?:boo
     {g.perCapita!==undefined&&<div className="gdp-per-capita">{populationFormat.format(g.perCapita)} $ <small>на душу населения</small></div>}
     {detail?<>
       {share&&<span className="population-date">{share}</span>}
-      {g.populationYear&&g.populationYear<g.year&&<span className="population-date">На душу — по населению {g.populationYear} года</span>}
+      {g.populationYear&&g.populationYear!==g.year&&<span className="population-date">На душу — по населению {g.populationYear} года</span>}
+      {g.parts&&<ValueParts parts={g.parts} format={formatMoney}/>}
       {g.note&&<p className="population-note">{g.note}</p>}
       {g.sources.map(key=>{const s=data!.sources[key];return s?<a key={key} className="population-original" href={s.url} target="_blank" rel="noreferrer">{s.name} ↗</a>:null;})}
     </>:share&&<span className="population-source-caption">{share}</span>}

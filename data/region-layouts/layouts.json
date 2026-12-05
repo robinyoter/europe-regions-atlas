@@ -861,26 +861,18 @@
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
       "license": "Region outlines: Etalab Open License 2.0; département interior: Eurostat GISCO reuse conditions",
       "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
-      "note": "User-selected historical regions built from whole départements (27 after merging Frankia, Anjou, Occitania and Rhône-Alps and adding Bourbonnais to Auvergne). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
+      "note": "User-selected historical regions built from whole départements (26 after merging Frankia, Anjou, Occitania, Rhône-Alps and Nord (Flanders with Artois) and adding Bourbonnais to Auvergne). Each one lies inside a single current region, so statistics add up by département and region. Brittany, Normandy, Île-de-France and Corsica keep the current region outline. Historical province borders differ from département borders."
     },
     "groups": [
       {
-        "key": "FLANDERS",
-        "name": "Flanders",
+        "key": "NORD",
+        "name": "Nord",
         "parent": "FR-HDF",
         "members": [
-          "FRE11"
-        ],
-        "description": "Французская Фландрия · департамент Нор"
-      },
-      {
-        "key": "ARTOIS",
-        "name": "Artois",
-        "parent": "FR-HDF",
-        "members": [
+          "FRE11",
           "FRE12"
         ],
-        "description": "Исторический регион · департамент Па-де-Кале"
+        "description": "Французская Фландрия и Артуа · департаменты Нор и Па-де-Кале"
       },
       {
         "key": "PICARDY",
