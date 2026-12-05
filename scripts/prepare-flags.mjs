@@ -33,10 +33,12 @@ export async function prepareFlags(){
     // paint copy avoids that work; cards and attribution retain the source SVG.
     let mapImage;
     if(isSvg){
-      const cached=new URL(`${key}-${sha256}-1024.png`,paintCache);
+      // 2048 px keeps simple vector flags sharp on large regions when zoomed in.
+      const cached=new URL(`${key}-${sha256}-2048.png`,paintCache);
       let paint;try{paint=await fs.readFile(cached);}catch{}
       if(!paint){
-        paint=await sharp(bytes).resize({width:1024}).png().toBuffer();
+        const {width}=await sharp(bytes).metadata();
+        paint=await sharp(bytes,{density:Math.min(2400,Math.max(72,Math.ceil(72*2048/width))),limitInputPixels:false}).resize({width:2048}).png().toBuffer();
         await fs.writeFile(cached,paint);
       }
       if(paint.subarray(0,8).toString('hex')!=='89504e470d0a1a0a')throw Error(`Invalid flag paint cache: ${key}`);
