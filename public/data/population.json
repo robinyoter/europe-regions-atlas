@@ -683,16 +683,6 @@
       ],
       "definition": "Population on 1 January"
     },
-    "EST-WHOLE": {
-      "value": 1369995,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "EE"
-      ],
-      "definition": "Population on 1 January"
-    },
     "GBR-14339913B6930312138089": {
       "value": 1928446,
       "year": 2025,
@@ -713,35 +703,6 @@
         "W92000004"
       ]
     },
-    "GBR-ENG-BEDFORDSHIRE": {
-      "value": 754383,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E06000055",
-        "E06000056",
-        "E06000032"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-BERKSHIRE": {
-      "value": 997680,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E06000036",
-        "E06000038",
-        "E06000039",
-        "E06000037",
-        "E06000040",
-        "E06000041"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
     "GBR-ENG-BRISTOL": {
       "value": 495260,
       "year": 2025,
@@ -750,18 +711,6 @@
       "definition": "Estimate of the usual resident population",
       "statisticalCodes": [
         "E06000023"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-BUCKINGHAMSHIRE": {
-      "value": 893162,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E06000060",
-        "E06000042"
       ],
       "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
     },
@@ -797,30 +746,6 @@
       "statisticalCodes": [
         "E06000052",
         "E06000053"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-CUMBRIA": {
-      "value": 513650,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E06000063",
-        "E06000064"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-DERBYSHIRE": {
-      "value": 1102561,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000007",
-        "E06000015"
       ],
       "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
     },
@@ -1367,17 +1292,6 @@
       ],
       "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
     },
-    "GBR-ENG-HERTFORDSHIRE": {
-      "value": 1239398,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000015"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
     "GBR-ENG-ISLE-OF-WIGHT": {
       "value": 140777,
       "year": 2025,
@@ -1401,123 +1315,6 @@
       ],
       "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
     },
-    "GBR-ENG-LANCASHIRE": {
-      "value": 1615860,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000017",
-        "E06000008",
-        "E06000009"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-LEICESTERSHIRE": {
-      "value": 1135564,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000018",
-        "E06000016"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-LINCOLNSHIRE": {
-      "value": 1125531,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000019",
-        "E06000013",
-        "E06000012"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-MERSEYSIDE": {
-      "value": 1479007,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E11000002"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-NORFOLK": {
-      "value": 945427,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000020"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-NORTHAMPTONSHIRE": {
-      "value": 823787,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E06000061",
-        "E06000062"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-NORTHUMBERLAND": {
-      "value": 333975,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E06000057"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-NOTTINGHAMSHIRE": {
-      "value": 1188091,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000024",
-        "E06000018"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-OXFORDSHIRE": {
-      "value": 769831,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000025"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-RUTLAND": {
-      "value": 41629,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E06000017"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
     "GBR-ENG-SOMERSET": {
       "value": 1019030,
       "year": 2025,
@@ -1528,28 +1325,6 @@
         "E06000066",
         "E06000022",
         "E06000024"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-SUFFOLK": {
-      "value": 789850,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000029"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
-    "GBR-ENG-SURREY": {
-      "value": 1255255,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000030"
       ],
       "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
     },
@@ -1770,18 +1545,6 @@
       ],
       "note": "2022 census: sum of the counties of the historical province. Ulster includes only Cavan, Donegal and Monaghan."
     },
-    "ITA-23120603B10307341449000": {
-      "value": 1086252,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "ITH1",
-        "ITH2"
-      ],
-      "definition": "Population on 1 January",
-      "note": "Sum of statistical units for one year."
-    },
     "ITA-23120603B14973764900567": {
       "value": 5582337,
       "year": 2025,
@@ -1942,16 +1705,6 @@
       ],
       "definition": "Population on 1 January"
     },
-    "ITA-23120603B93883326437068": {
-      "value": 4461998,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "ITH5"
-      ],
-      "definition": "Population on 1 January"
-    },
     "ITA-23120603B95153686365028": {
       "value": 3657716,
       "year": 2025,
@@ -1972,16 +1725,6 @@
       ],
       "definition": "Population on 1 January"
     },
-    "LTU-WHOLE": {
-      "value": 2890664,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "LT"
-      ],
-      "definition": "Population on 1 January"
-    },
     "LUX-WHOLE": {
       "value": 681973,
       "year": 2025,
@@ -1989,16 +1732,6 @@
       "source": "eurostat",
       "statisticalCodes": [
         "LU"
-      ],
-      "definition": "Population on 1 January"
-    },
-    "LVA-WHOLE": {
-      "value": 1860565,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "LV"
       ],
       "definition": "Population on 1 January"
     },
@@ -4044,28 +3777,6 @@
       "definition": "Resident population",
       "note": "Population of all of Iceland; sum of 61 municipalities from Statistics Iceland on 1 January 2025."
     },
-    "ALB-WHOLE": {
-      "value": 2363314,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "definition": "Population on 1 January",
-      "statisticalCodes": [
-        "AL011",
-        "AL012",
-        "AL013",
-        "AL014",
-        "AL015",
-        "AL021",
-        "AL022",
-        "AL031",
-        "AL032",
-        "AL033",
-        "AL034",
-        "AL035"
-      ],
-      "note": "Population of the country: sum of 12 administrative units from the source dataset for a single date."
-    },
     "AND-WHOLE": {
       "value": 89058,
       "year": 2025,
@@ -5538,6 +5249,294 @@
         "E11000005"
       ],
       "note": "Sum of the local authorities of the West Midlands metropolitan county: Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall and Wolverhampton."
+    },
+    "ALB-GHEG": {
+      "value": 1566044,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "AL011",
+        "AL012",
+        "AL013",
+        "AL014",
+        "AL015",
+        "AL022",
+        "AL021"
+      ],
+      "definition": "Population on 1 January 2025; counties divided along the Shkumbin river.",
+      "coverage": "approximate",
+      "note": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; Elbasan county (AL021), which the Shkumbin river crosses, is split in proportion to municipal population at the 2011 census (Eurostat GISCO LAU 2021): Belsh, Cërrik and Gramsh (24.1% of the county) go to Tosk Albania. The two regions add up to the population of Albania."
+    },
+    "ALB-TOSK": {
+      "value": 797270,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "AL021",
+        "AL031",
+        "AL032",
+        "AL033",
+        "AL034",
+        "AL035"
+      ],
+      "definition": "Population on 1 January 2025; counties divided along the Shkumbin river.",
+      "coverage": "approximate",
+      "note": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; Elbasan county (AL021), which the Shkumbin river crosses, is split in proportion to municipal population at the 2011 census (Eurostat GISCO LAU 2021): Belsh, Cërrik and Gramsh (24.1% of the county) go to Tosk Albania. The two regions add up to the population of Albania."
+    },
+    "GBR-ENG-WESTERN-HOME-COUNTIES": {
+      "value": 5909709,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "ons",
+      "definition": "Estimate of the usual resident population",
+      "statisticalCodes": [
+        "E10000030",
+        "E06000036",
+        "E06000038",
+        "E06000039",
+        "E06000037",
+        "E06000040",
+        "E06000041",
+        "E10000025",
+        "E06000060",
+        "E06000042",
+        "E06000055",
+        "E06000056",
+        "E06000032",
+        "E10000015"
+      ],
+      "note": "Sum of the ceremonial counties of Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire and Hertfordshire (local authorities, ONS mid-2025 estimates)."
+    },
+    "GBR-ENG-NORTHUMBRIA": {
+      "value": 847625,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "ons",
+      "definition": "Estimate of the usual resident population",
+      "statisticalCodes": [
+        "E06000063",
+        "E06000064",
+        "E06000057"
+      ],
+      "note": "Sum of the ceremonial counties of Cumbria and Northumberland (local authorities, ONS mid-2025 estimates)."
+    },
+    "GBR-ENG-EAST-MIDLANDS": {
+      "value": 5417163,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "ons",
+      "definition": "Estimate of the usual resident population",
+      "statisticalCodes": [
+        "E10000007",
+        "E06000015",
+        "E10000024",
+        "E06000018",
+        "E10000019",
+        "E06000013",
+        "E06000012",
+        "E06000017",
+        "E10000018",
+        "E06000016",
+        "E06000061",
+        "E06000062"
+      ],
+      "note": "Sum of the ceremonial counties of Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire and Northamptonshire (local authorities, ONS mid-2025 estimates)."
+    },
+    "GBR-ENG-LANCASHIRE": {
+      "value": 3094867,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "ons",
+      "definition": "Estimate of the usual resident population",
+      "statisticalCodes": [
+        "E10000017",
+        "E06000008",
+        "E06000009",
+        "E11000002"
+      ],
+      "note": "Sum of the ceremonial counties of Lancashire and Merseyside (local authorities, ONS mid-2025 estimates)."
+    },
+    "GBR-ENG-EAST-ANGLIA": {
+      "value": 1735277,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "ons",
+      "definition": "Estimate of the usual resident population",
+      "statisticalCodes": [
+        "E10000020",
+        "E10000029"
+      ],
+      "note": "Sum of the ceremonial counties of Norfolk and Suffolk (local authorities, ONS mid-2025 estimates)."
+    },
+    "ITA-TRENTINO": {
+      "value": 546573,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "ITH20"
+      ],
+      "definition": "Population on 1 January 2025"
+    },
+    "ITA-SOUTH-TYROL": {
+      "value": 539679,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "ITH10"
+      ],
+      "definition": "Population on 1 January 2025"
+    },
+    "ITA-EMILIA": {
+      "value": 3341050,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "ITH51",
+        "ITH52",
+        "ITH53",
+        "ITH54",
+        "ITH55",
+        "ITH56"
+      ],
+      "definition": "Population on 1 January 2025",
+      "note": "Sum of the provinces of Piacenza, Parma, Reggio Emilia, Modena, Bologna and Ferrara (NUTS 3)."
+    },
+    "ITA-ROMAGNA": {
+      "value": 1120948,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "ITH57",
+        "ITH58",
+        "ITH59"
+      ],
+      "definition": "Population on 1 January 2025",
+      "note": "Sum of the provinces of Ravenna, Forlì-Cesena and Rimini (NUTS 3)."
+    },
+    "EST-NORTH": {
+      "value": 1075569,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "EE001",
+        "EE004",
+        "EE008",
+        "EE009",
+        "EE00A"
+      ],
+      "definition": "Population on 1 January 2025; NUTS 3 regions divided along municipal borders.",
+      "coverage": "approximate",
+      "note": "Estimate: population of the NUTS 3 regions on 1 January 2025 from Eurostat; Lõuna-Eesti (EE008), which also includes Jõgeva county, is split in proportion to municipal population (Eurostat GISCO LAU 2024). The two regions add up to the population of Estonia."
+    },
+    "EST-SOUTH": {
+      "value": 294426,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "EE008"
+      ],
+      "definition": "Population on 1 January 2025; NUTS 3 regions divided along municipal borders.",
+      "coverage": "approximate",
+      "note": "Estimate: population of the NUTS 3 regions on 1 January 2025 from Eurostat; Lõuna-Eesti (EE008), which also includes Jõgeva county, is split in proportion to municipal population (Eurostat GISCO LAU 2024). The two regions add up to the population of Estonia."
+    },
+    "LVA-CENTRAL-WESTERN": {
+      "value": 1621203,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LV009",
+        "LV00A",
+        "LV00B",
+        "LV00C"
+      ],
+      "definition": "Population on 1 January 2025",
+      "note": "Sum of Latvia's other statistical regions (NUTS 3): Riga, Vidzeme, Courland and Zemgale."
+    },
+    "LVA-LATGALE": {
+      "value": 239362,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LV005"
+      ],
+      "definition": "Population on 1 January 2025"
+    },
+    "LTU-DAINAVA-SUDOVIA": {
+      "value": 1541757,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LT011",
+        "LT021",
+        "LT022",
+        "LT024"
+      ],
+      "definition": "Population on 1 January 2025; NUTS 3 regions divided along municipal borders.",
+      "coverage": "approximate",
+      "note": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; counties divided by the regional border (Vilnius, Kaunas) are split in proportion to municipal population (Eurostat GISCO LAU 2024). Municipalities are assigned whole. The four regions add up to the population of Lithuania."
+    },
+    "LTU-SAMOGITIA": {
+      "value": 576610,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LT022",
+        "LT023",
+        "LT026",
+        "LT027",
+        "LT028"
+      ],
+      "definition": "Population on 1 January 2025; NUTS 3 regions divided along municipal borders.",
+      "coverage": "approximate",
+      "note": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; counties divided by the regional border (Kaunas, Klaipėda, Šiauliai, Tauragė) are split in proportion to municipal population (Eurostat GISCO LAU 2024). Municipalities are assigned whole. The four regions add up to the population of Lithuania."
+    },
+    "LTU-AUKSTAITIJA": {
+      "value": 561019,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LT011",
+        "LT022",
+        "LT025",
+        "LT026",
+        "LT029"
+      ],
+      "definition": "Population on 1 January 2025; NUTS 3 regions divided along municipal borders.",
+      "coverage": "approximate",
+      "note": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; counties divided by the regional border (Vilnius, Kaunas, Šiauliai) are split in proportion to municipal population (Eurostat GISCO LAU 2024). Municipalities are assigned whole. The four regions add up to the population of Lithuania."
+    },
+    "LTU-LITHUANIA-MINOR": {
+      "value": 211278,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LT023",
+        "LT027"
+      ],
+      "definition": "Population on 1 January 2025; NUTS 3 regions divided along municipal borders.",
+      "coverage": "approximate",
+      "note": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; counties divided by the regional border (Klaipėda, Tauragė) are split in proportion to municipal population (Eurostat GISCO LAU 2024). Municipalities are assigned whole. The four regions add up to the population of Lithuania."
+    },
+    "IMN-WHOLE": {
+      "value": 84975,
+      "year": 2025,
+      "source": "iom",
+      "definition": "Population estimate",
+      "note": "Statistics Isle of Man estimate in the Isle of Man Population Report 2025 (November 2025). The 2021 census counted 84,069 people."
     }
   },
   "sources": {
@@ -5689,6 +5688,12 @@
     "kherson-ova": {
       "name": "Kherson Regional Military Administration · about 145 thousand residents of the right bank (October 2025)",
       "url": "https://grivna.ua/publikatsii/na-pravoberezhzhi-hersonshhyny-prozhyvaye-blyzko-145-tysyach-lyudej-v-oblasnomu-centri-60-tysyach"
+    },
+    "iom": {
+      "name": "Statistics Isle of Man · Isle of Man Population Report 2025",
+      "url": "https://www.gov.im/media/1390843/isle-of-man-population-report-2025.pdf",
+      "supportingUrl": "https://en.wikipedia.org/wiki/Isle_of_Man",
+      "supportingName": "Isle of Man on Wikipedia"
     }
   },
   "updated": "2026-10-03"

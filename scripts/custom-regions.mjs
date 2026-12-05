@@ -68,7 +68,12 @@ export async function applyCustomRegions(regions,sources,population){
   const [layouts,historical,statistics]=await Promise.all(['layouts.json','historical-masks.geojson','population.json'].map(read));
   for(const layout of layouts){
     const all=regions.features.filter(f=>f.properties.countryCode===layout.iso);
-    if(!all.length)throw Error(`Missing country ${layout.iso}`);
+    // An added layout brings a country that the national sources do not cover.
+    if(!all.length&&layout.added&&!sources.sources.some(s=>s.iso===layout.iso)){
+      sources.sources.push({iso:layout.iso,country:layout.country});
+      sources.sources.sort((a,b)=>a.iso.localeCompare(b.iso));
+    }
+    if(!all.length&&!layout.added)throw Error(`Missing country ${layout.iso}`);
     // Applying newly added layouts must not dissolve countries already grouped.
     if(isApplied(layout,all))continue;
     // A partial layout replaces only the features named as group parents;
@@ -94,6 +99,8 @@ export async function applyCustomRegions(regions,sources,population){
         parts.push(...(await partition(fc([parent]),fc(own))).features);
       }
       grouped=fc(parts);
+    }else if(layout.added){
+      grouped=fc(historical.features.filter(f=>f.properties.countryCode===layout.iso).map(f=>({type:'Feature',properties:{key:f.properties.key},geometry:f.geometry})));
     }else if(layout.historical||layout.masked){
       grouped=await partition(fc(old),fc(historical.features.filter(f=>f.properties.countryCode===layout.iso)));
     }else{
@@ -122,7 +129,12 @@ export async function applyCustomRegions(regions,sources,population){
       source.units=all.length-old.length+replacement.length;
       if(layout.source.text&&!source.source.includes(layout.source.text))source.source+=`; ${layout.source.text}`;
       if(layout.source.additional)sources.additionalSources.push(layout.source.additional);
-    }else Object.assign(source,layout.source,{units:layout.groups.length,level:layout.level,year:layout.year});
+    }else{
+      Object.assign(source,layout.source,{units:layout.groups.length,level:layout.level,year:layout.year});
+      // A country divided into regions is no longer drawn as one whole-country region.
+      if(!layout.wholeCountry){delete source.displayMode;delete source.originalLevel;}
+      else source.displayMode='whole-country';
+    }
     if(population){
       const replaced=new Set(old.map(f=>f.properties.id));
       for(const id of Object.keys(population.records))if(layout.partial?replaced.has(id):id.startsWith(layout.iso+'-'))delete population.records[id];
@@ -134,7 +146,8 @@ export async function applyCustomRegions(regions,sources,population){
     }
   }
   if(population){Object.assign(population.sources,statistics.sources);population.updated=statistics.updated??'2026-10-02';}
-  sources.display.wholeCountries=[...new Set([...sources.display.wholeCountries,...layouts.filter(l=>l.wholeCountry).map(l=>l.iso)])];
+  sources.display.wholeCountries=[...new Set([...sources.display.wholeCountries,...layouts.filter(l=>l.wholeCountry).map(l=>l.iso)])]
+    .filter(iso=>regions.features.filter(f=>f.properties.countryCode===iso).length===1);
   // A country may have several partial layouts; their regions and notes add up.
   sources.display.customRegions={};
   for(const l of layouts){
@@ -151,6 +164,12 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const alreadyApplied=layouts.every(l=>isApplied(l,regions.features.filter(f=>f.properties.countryCode===l.iso)));
   if(alreadyApplied){await localizeData(files);console.log('Custom region layouts are already applied.');process.exit(0);}
   await applyCustomRegions(regions,sources,population);
+  const world=JSON.parse(await fs.readFile('public/data/world.geojson','utf8'));
+  const added=new Set(layouts.filter(l=>l.worldName).map(l=>l.worldName));
+  if(world.features.some(f=>added.has(f.properties.name))){
+    world.features=world.features.filter(f=>!added.has(f.properties.name));
+    await fs.writeFile('public/data/world.geojson',JSON.stringify(world));
+  }
   for(const [i,file]of files.entries())await fs.writeFile(`public/data/${file}`,JSON.stringify([regions,sources,population][i],null,file.endsWith('.json')?2:0));
   // The published files are English; data/i18n/en.json supplies the text.
   await localizeData(files);

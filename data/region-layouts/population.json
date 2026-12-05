@@ -2267,6 +2267,294 @@
         "E11000005"
       ],
       "note": "Сумма местных органов власти метропольного графства West Midlands: Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall и Wolverhampton."
+    },
+    "GBR-ENG-EAST-ANGLIA": {
+      "value": 1735277,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "ons",
+      "definition": "Оценка обычного постоянного населения",
+      "statisticalCodes": [
+        "E10000020",
+        "E10000029"
+      ],
+      "note": "Сумма церемониальных графств Norfolk и Suffolk (местные органы власти, оценка ONS на середину 2025 года)."
+    },
+    "GBR-ENG-NORTHUMBRIA": {
+      "value": 847625,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "ons",
+      "definition": "Оценка обычного постоянного населения",
+      "statisticalCodes": [
+        "E06000063",
+        "E06000064",
+        "E06000057"
+      ],
+      "note": "Сумма церемониальных графств Cumbria и Northumberland (местные органы власти, оценка ONS на середину 2025 года)."
+    },
+    "GBR-ENG-LANCASHIRE": {
+      "value": 3094867,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "ons",
+      "definition": "Оценка обычного постоянного населения",
+      "statisticalCodes": [
+        "E10000017",
+        "E06000008",
+        "E06000009",
+        "E11000002"
+      ],
+      "note": "Сумма церемониальных графств Lancashire и Merseyside (местные органы власти, оценка ONS на середину 2025 года)."
+    },
+    "GBR-ENG-EAST-MIDLANDS": {
+      "value": 5417163,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "ons",
+      "definition": "Оценка обычного постоянного населения",
+      "statisticalCodes": [
+        "E10000007",
+        "E06000015",
+        "E10000024",
+        "E06000018",
+        "E10000019",
+        "E06000013",
+        "E06000012",
+        "E06000017",
+        "E10000018",
+        "E06000016",
+        "E06000061",
+        "E06000062"
+      ],
+      "note": "Сумма церемониальных графств Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire и Northamptonshire (местные органы власти, оценка ONS на середину 2025 года)."
+    },
+    "GBR-ENG-WESTERN-HOME-COUNTIES": {
+      "value": 5909709,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "ons",
+      "definition": "Оценка обычного постоянного населения",
+      "statisticalCodes": [
+        "E10000030",
+        "E06000036",
+        "E06000038",
+        "E06000039",
+        "E06000037",
+        "E06000040",
+        "E06000041",
+        "E10000025",
+        "E06000060",
+        "E06000042",
+        "E06000055",
+        "E06000056",
+        "E06000032",
+        "E10000015"
+      ],
+      "note": "Сумма церемониальных графств Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire и Hertfordshire (местные органы власти, оценка ONS на середину 2025 года)."
+    },
+    "ITA-SOUTH-TYROL": {
+      "value": 539679,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "ITH10"
+      ],
+      "definition": "Население на 1 января 2025 года"
+    },
+    "ITA-TRENTINO": {
+      "value": 546573,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "ITH20"
+      ],
+      "definition": "Население на 1 января 2025 года"
+    },
+    "ITA-EMILIA": {
+      "value": 3341050,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "ITH51",
+        "ITH52",
+        "ITH53",
+        "ITH54",
+        "ITH55",
+        "ITH56"
+      ],
+      "definition": "Население на 1 января 2025 года",
+      "note": "Сумма провинций Пьяченца, Парма, Реджо-Эмилия, Модена, Болонья и Феррара (NUTS 3)."
+    },
+    "ITA-ROMAGNA": {
+      "value": 1120948,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "ITH57",
+        "ITH58",
+        "ITH59"
+      ],
+      "definition": "Население на 1 января 2025 года",
+      "note": "Сумма провинций Равенна, Форли-Чезена и Римини (NUTS 3)."
+    },
+    "ALB-GHEG": {
+      "value": 1566044,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "AL011",
+        "AL012",
+        "AL013",
+        "AL014",
+        "AL015",
+        "AL022",
+        "AL021"
+      ],
+      "definition": "Население на 1 января 2025 года; округа по реке Шкумбин.",
+      "coverage": "approximate",
+      "note": "Оценка: население округов (NUTS 3) на 1 января 2025 года по Eurostat; округ Эльбасан (AL021), который пересекает река Шкумбин, разделён пропорционально населению муниципалитетов по переписи 2011 года (Eurostat GISCO LAU 2021): к Тоскской Албании отнесены Белш, Черрик и Грамши (24,1 % населения округа). Сумма двух регионов равна населению Албании."
+    },
+    "ALB-TOSK": {
+      "value": 797270,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "AL021",
+        "AL031",
+        "AL032",
+        "AL033",
+        "AL034",
+        "AL035"
+      ],
+      "definition": "Население на 1 января 2025 года; округа по реке Шкумбин.",
+      "coverage": "approximate",
+      "note": "Оценка: население округов (NUTS 3) на 1 января 2025 года по Eurostat; округ Эльбасан (AL021), который пересекает река Шкумбин, разделён пропорционально населению муниципалитетов по переписи 2011 года (Eurostat GISCO LAU 2021): к Тоскской Албании отнесены Белш, Черрик и Грамши (24,1 % населения округа). Сумма двух регионов равна населению Албании."
+    },
+    "IMN-WHOLE": {
+      "value": 84975,
+      "year": 2025,
+      "source": "iom",
+      "definition": "Оценка численности населения",
+      "note": "Оценка Statistics Isle of Man в отчёте Isle of Man Population Report 2025 (ноябрь 2025). По переписи 2021 года — 84 069 человек."
+    },
+    "EST-NORTH": {
+      "value": 1075569,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "EE001",
+        "EE004",
+        "EE008",
+        "EE009",
+        "EE00A"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы NUTS 3 по границам муниципалитетов.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регион Lõuna-Eesti (EE008), куда входит и Йыгеваский уезд, разделён пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Сумма двух регионов равна населению Эстонии."
+    },
+    "EST-SOUTH": {
+      "value": 294426,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "EE008"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы NUTS 3 по границам муниципалитетов.",
+      "coverage": "approximate",
+      "note": "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регион Lõuna-Eesti (EE008), куда входит и Йыгеваский уезд, разделён пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Сумма двух регионов равна населению Эстонии."
+    },
+    "LVA-CENTRAL-WESTERN": {
+      "value": 1621203,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LV009",
+        "LV00A",
+        "LV00B",
+        "LV00C"
+      ],
+      "definition": "Население на 1 января 2025 года",
+      "note": "Сумма остальных статистических регионов Латвии (NUTS 3): Рига, Видземе, Курземе и Земгале."
+    },
+    "LVA-LATGALE": {
+      "value": 239362,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LV005"
+      ],
+      "definition": "Население на 1 января 2025 года"
+    },
+    "LTU-DAINAVA-SUDOVIA": {
+      "value": 1541757,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LT011",
+        "LT021",
+        "LT022",
+        "LT024"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы NUTS 3 по границам муниципалитетов.",
+      "coverage": "approximate",
+      "note": "Оценка: население уездов (NUTS 3) на 1 января 2025 года по Eurostat; уезды, которые делит граница региона (Вильнюсский, Каунасский), разделены пропорционально населению самоуправлений (Eurostat GISCO LAU 2024). Самоуправления отнесены к регионам целиком. Сумма четырёх регионов равна населению Литвы."
+    },
+    "LTU-AUKSTAITIJA": {
+      "value": 561019,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LT011",
+        "LT022",
+        "LT025",
+        "LT026",
+        "LT029"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы NUTS 3 по границам муниципалитетов.",
+      "coverage": "approximate",
+      "note": "Оценка: население уездов (NUTS 3) на 1 января 2025 года по Eurostat; уезды, которые делит граница региона (Вильнюсский, Каунасский, Шяуляйский), разделены пропорционально населению самоуправлений (Eurostat GISCO LAU 2024). Самоуправления отнесены к регионам целиком. Сумма четырёх регионов равна населению Литвы."
+    },
+    "LTU-SAMOGITIA": {
+      "value": 576610,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LT022",
+        "LT023",
+        "LT026",
+        "LT027",
+        "LT028"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы NUTS 3 по границам муниципалитетов.",
+      "coverage": "approximate",
+      "note": "Оценка: население уездов (NUTS 3) на 1 января 2025 года по Eurostat; уезды, которые делит граница региона (Каунасский, Клайпедский, Шяуляйский, Таурагский), разделены пропорционально населению самоуправлений (Eurostat GISCO LAU 2024). Самоуправления отнесены к регионам целиком. Сумма четырёх регионов равна населению Литвы."
+    },
+    "LTU-LITHUANIA-MINOR": {
+      "value": 211278,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "LT023",
+        "LT027"
+      ],
+      "definition": "Население на 1 января 2025 года; регионы NUTS 3 по границам муниципалитетов.",
+      "coverage": "approximate",
+      "note": "Оценка: население уездов (NUTS 3) на 1 января 2025 года по Eurostat; уезды, которые делит граница региона (Клайпедский, Таурагский), разделены пропорционально населению самоуправлений (Eurostat GISCO LAU 2024). Самоуправления отнесены к регионам целиком. Сумма четырёх регионов равна населению Литвы."
     }
   },
   "sources": {
@@ -2335,6 +2623,12 @@
     "kherson-ova": {
       "name": "Херсонская ОВА · около 145 тыс. жителей правобережья (октябрь 2025)",
       "url": "https://grivna.ua/publikatsii/na-pravoberezhzhi-hersonshhyny-prozhyvaye-blyzko-145-tysyach-lyudej-v-oblasnomu-centri-60-tysyach"
+    },
+    "iom": {
+      "name": "Statistics Isle of Man · Isle of Man Population Report 2025",
+      "url": "https://www.gov.im/media/1390843/isle-of-man-population-report-2025.pdf",
+      "supportingUrl": "https://en.wikipedia.org/wiki/Isle_of_Man",
+      "supportingName": "Остров Мэн в Википедии"
     }
   },
   "updated": "2026-10-03"

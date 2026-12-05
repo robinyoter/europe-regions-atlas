@@ -36,7 +36,7 @@ export async function checkGdp(){
   // Regions add up to the IMF national figure; the remainder is extra-regio activity
   // (France: overseas departments; Norway: the continental shelf).
   const ratio=country=>total(country)/data.national[country];
-  for(const country of ['DEU','GBR','ITA','POL','ESP','SWE','BLR','BIH','CZE','ROU','PRT','IRL','XKX','LIE','CHE'])assert.ok(Math.abs(ratio(country)-1)<.003,`${country}: regions add up to national GDP (${ratio(country)})`);
+  for(const country of ['DEU','GBR','ITA','POL','ESP','SWE','BLR','BIH','CZE','ROU','PRT','IRL','XKX','LIE','CHE','EST','LVA','LTU','ALB'])assert.ok(Math.abs(ratio(country)-1)<.003,`${country}: regions add up to national GDP (${ratio(country)})`);
   assert.ok(ratio('FRA')>.97&&ratio('FRA')<.99,'France without overseas departments');
   assert.ok(ratio('NOR')>.7&&ratio('NOR')<.8,'Norway without the continental shelf');
   // Crimea's share of Rosstat's total moves from Russia to the Crimea region.
@@ -50,6 +50,9 @@ export async function checkGdp(){
   assert.ok(iso('RU-MOW').value>iso('RU-SPE').value&&iso('RU-SPE').value>iso('RU-MOS').value,'Moscow > Saint Petersburg > Moscow Oblast');
   assert.ok(data.records['GBR-ENG-GREATER-LONDON'].value>data.records['GBR-ENG-BIRMINGHAM'].value);
   assert.equal(data.records['VAT-52476719B53484862947726'].value,null);
+  // The IMF covers no Isle of Man figure: an estimate from the island's national income.
+  assert.equal(data.records['IMN-WHOLE'].method,'estimate');assert.ok(data.records['IMN-WHOLE'].value>5e9&&data.records['IMN-WHOLE'].value<1.2e10);
+  assert.ok(data.records['LTU-DAINAVA-SUDOVIA'].value>data.records['LTU-SAMOGITIA'].value);
   return {regions:ids.length,methods,approximate:Object.values(data.records).filter(g=>g.coverage).length,sources:Object.keys(data.sources).length};
 }
 if(process.argv[1]&&new URL(import.meta.url).pathname.endsWith(process.argv[1].replaceAll('\\','/').split('/').pop()))console.log(JSON.stringify(await checkGdp(),null,2));

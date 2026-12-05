@@ -334,7 +334,63 @@
   "Сумма местных органов власти метропольного графства West Midlands: Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall и Wolverhampton.": "Sum of the local authorities of the West Midlands metropolitan county: Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall and Wolverhampton.",
   "Флаг Уэссекса": "Flag of Wessex",
   "Флаг Мерсии": "Flag of Mercia",
-  "Флаг города Бирмингем": "Flag of the City of Birmingham"
+  "Флаг города Бирмингем": "Flag of the City of Birmingham",
+  "Север · гегский диалект, к северу от реки Шкумбин": "North · Gheg dialect, north of the Shkumbin river",
+  "Юг · тоскский диалект, к югу от реки Шкумбин": "South · Tosk dialect, south of the Shkumbin river",
+  "Уезды Харью, Хийу, Ида-Вирумаа, Ярвамаа, Йыгевамаа, Ляэнемаа, Ляэне-Вирумаа, Пярнумаа, Рапламаа и Сааремаа": "Counties of Harju, Hiiu, Ida-Viru, Järva, Jõgeva, Lääne, Lääne-Viru, Pärnu, Rapla and Saare",
+  "Уезды Вильяндимаа, Тартумаа, Пылвамаа, Вырумаа и Валгамаа": "Counties of Viljandi, Tartu, Põlva, Võru and Valga",
+  "Англия · историческая область (Norfolk и Suffolk)": "England · historic region (Norfolk and Suffolk)",
+  "Англия · Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire и Northamptonshire": "England · Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire and Northamptonshire",
+  "Англия · историческое графство (Lancashire и Merseyside)": "England · historic county (Lancashire and Merseyside)",
+  "Англия · Cumbria и Northumberland": "England · Cumbria and Northumberland",
+  "Англия · Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire и Hertfordshire": "England · Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire and Hertfordshire",
+  "Историческая область · провинции Пьяченца, Парма, Реджо-Эмилия, Модена, Болонья и Феррара": "Historical region · provinces of Piacenza, Parma, Reggio Emilia, Modena, Bologna and Ferrara",
+  "Историческая область · провинции Равенна, Форли-Чезена и Римини": "Historical region · provinces of Ravenna, Forlì-Cesena and Rimini",
+  "Автономная провинция Больцано": "Autonomous Province of Bolzano",
+  "Автономная провинция Тренто": "Autonomous Province of Trento",
+  "Этнографический регион Аукштайтия · 20 самоуправлений": "Ethnographic region · 20 municipalities",
+  "Дзукия и Сувалкия · 20 самоуправлений, включая Вильнюс и Каунас": "Dzūkija and Suvalkija · 20 municipalities, including Vilnius and Kaunas",
+  "Малая Литва · Клайпеда, Неринга, Пагегяй и Шилуте": "Ethnographic region · Klaipėda, Neringa, Pagėgiai and Šilutė",
+  "Этнографический регион Жемайтия · 16 самоуправлений": "Ethnographic region · 16 municipalities",
+  "Рига, Видземе, Земгале и Курземе · 34 края и города": "Riga, Vidzeme, Zemgale and Courland · 34 municipalities and cities",
+  "Историческая область · 7 краёв и города Даугавпилс и Резекне": "Historical region · 7 municipalities and the cities of Daugavpils and Rēzekne",
+  "Англия: East Anglia, Northumbria, East Midlands и Western Home Counties объединены из 16 церемониальных графств; Merseyside присоединён к Lancashire": "England: East Anglia, Northumbria, the East Midlands and the Western Home Counties are merged from 16 ceremonial counties; Merseyside joins Lancashire",
+  "Трентино — Альто-Адидже разделён на South Tyrol и Trentino, Эмилия-Романья — на Emilia и Romagna по провинциям (Eurostat GISCO LAU 2024)": "Trentino-Alto Adige is split into South Tyrol and Trentino, Emilia-Romagna into Emilia and Romagna along provinces (Eurostat GISCO LAU 2024)",
+  "Население на 1 января 2025 года; округа по реке Шкумбин.": "Population on 1 January 2025; counties divided along the Shkumbin river.",
+  "Оценка: население округов (NUTS 3) на 1 января 2025 года по Eurostat; округ Эльбасан (AL021), который пересекает река Шкумбин, разделён пропорционально населению муниципалитетов по переписи 2011 года (Eurostat GISCO LAU 2021): к Тоскской Албании отнесены Белш, Черрик и Грамши (24,1 % населения округа). Сумма двух регионов равна населению Албании.": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; Elbasan county (AL021), which the Shkumbin river crosses, is split in proportion to municipal population at the 2011 census (Eurostat GISCO LAU 2021): Belsh, Cërrik and Gramsh (24.1% of the county) go to Tosk Albania. The two regions add up to the population of Albania.",
+  "Сумма церемониальных графств Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire и Hertfordshire (местные органы власти, оценка ONS на середину 2025 года).": "Sum of the ceremonial counties of Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire and Hertfordshire (local authorities, ONS mid-2025 estimates).",
+  "Сумма церемониальных графств Cumbria и Northumberland (местные органы власти, оценка ONS на середину 2025 года).": "Sum of the ceremonial counties of Cumbria and Northumberland (local authorities, ONS mid-2025 estimates).",
+  "Сумма церемониальных графств Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire и Northamptonshire (местные органы власти, оценка ONS на середину 2025 года).": "Sum of the ceremonial counties of Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire and Northamptonshire (local authorities, ONS mid-2025 estimates).",
+  "Сумма церемониальных графств Lancashire и Merseyside (местные органы власти, оценка ONS на середину 2025 года).": "Sum of the ceremonial counties of Lancashire and Merseyside (local authorities, ONS mid-2025 estimates).",
+  "Сумма церемониальных графств Norfolk и Suffolk (местные органы власти, оценка ONS на середину 2025 года).": "Sum of the ceremonial counties of Norfolk and Suffolk (local authorities, ONS mid-2025 estimates).",
+  "Сумма провинций Пьяченца, Парма, Реджо-Эмилия, Модена, Болонья и Феррара (NUTS 3).": "Sum of the provinces of Piacenza, Parma, Reggio Emilia, Modena, Bologna and Ferrara (NUTS 3).",
+  "Сумма провинций Равенна, Форли-Чезена и Римини (NUTS 3).": "Sum of the provinces of Ravenna, Forlì-Cesena and Rimini (NUTS 3).",
+  "Население на 1 января 2025 года; регионы NUTS 3 по границам муниципалитетов.": "Population on 1 January 2025; NUTS 3 regions divided along municipal borders.",
+  "Оценка: население регионов (NUTS 3) на 1 января 2025 года по Eurostat; регион Lõuna-Eesti (EE008), куда входит и Йыгеваский уезд, разделён пропорционально населению муниципалитетов (Eurostat GISCO LAU 2024). Сумма двух регионов равна населению Эстонии.": "Estimate: population of the NUTS 3 regions on 1 January 2025 from Eurostat; Lõuna-Eesti (EE008), which also includes Jõgeva county, is split in proportion to municipal population (Eurostat GISCO LAU 2024). The two regions add up to the population of Estonia.",
+  "Сумма остальных статистических регионов Латвии (NUTS 3): Рига, Видземе, Курземе и Земгале.": "Sum of Latvia's other statistical regions (NUTS 3): Riga, Vidzeme, Courland and Zemgale.",
+  "Статистический регион Латгале (NUTS 3 LV005) совпадает с выбранными самоуправлениями.": "The Latgale statistical region (NUTS 3 LV005) consists of exactly these municipalities.",
+  "Оценка численности населения": "Population estimate",
+  "Оценка Statistics Isle of Man в отчёте Isle of Man Population Report 2025 (ноябрь 2025). По переписи 2021 года — 84 069 человек.": "Statistics Isle of Man estimate in the Isle of Man Population Report 2025 (November 2025). The 2021 census counted 84,069 people.",
+  "Остров Мэн в Википедии": "Isle of Man on Wikipedia",
+  "Оценка: население уездов (NUTS 3) на 1 января 2025 года по Eurostat; уезды, которые делит граница региона (Вильнюсский, Каунасский), разделены пропорционально населению самоуправлений (Eurostat GISCO LAU 2024). Самоуправления отнесены к регионам целиком. Сумма четырёх регионов равна населению Литвы.": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; counties divided by the regional border (Vilnius, Kaunas) are split in proportion to municipal population (Eurostat GISCO LAU 2024). Municipalities are assigned whole. The four regions add up to the population of Lithuania.",
+  "Оценка: население уездов (NUTS 3) на 1 января 2025 года по Eurostat; уезды, которые делит граница региона (Каунасский, Клайпедский, Шяуляйский, Таурагский), разделены пропорционально населению самоуправлений (Eurostat GISCO LAU 2024). Самоуправления отнесены к регионам целиком. Сумма четырёх регионов равна населению Литвы.": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; counties divided by the regional border (Kaunas, Klaipėda, Šiauliai, Tauragė) are split in proportion to municipal population (Eurostat GISCO LAU 2024). Municipalities are assigned whole. The four regions add up to the population of Lithuania.",
+  "Оценка: население уездов (NUTS 3) на 1 января 2025 года по Eurostat; уезды, которые делит граница региона (Вильнюсский, Каунасский, Шяуляйский), разделены пропорционально населению самоуправлений (Eurostat GISCO LAU 2024). Самоуправления отнесены к регионам целиком. Сумма четырёх регионов равна населению Литвы.": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; counties divided by the regional border (Vilnius, Kaunas, Šiauliai) are split in proportion to municipal population (Eurostat GISCO LAU 2024). Municipalities are assigned whole. The four regions add up to the population of Lithuania.",
+  "Оценка: население уездов (NUTS 3) на 1 января 2025 года по Eurostat; уезды, которые делит граница региона (Клайпедский, Таурагский), разделены пропорционально населению самоуправлений (Eurostat GISCO LAU 2024). Самоуправления отнесены к регионам целиком. Сумма четырёх регионов равна населению Литвы.": "Estimate: population of the counties (NUTS 3) on 1 January 2025 from Eurostat; counties divided by the regional border (Klaipėda, Tauragė) are split in proportion to municipal population (Eurostat GISCO LAU 2024). Municipalities are assigned whole. The four regions add up to the population of Lithuania.",
+  "Правительство острова Мэн · National Income 2023/24": "Isle of Man Government · National Income 2023/24",
+  "Оценка: ВВП острова Мэн за 2023/24 финансовый год — 5,84 млрд фунтов (National Income 2023/24, правительство острова Мэн). Его отношение к ВВП Великобритании за тот же период (ONS) применено к ВВП Великобритании за 2025 год по МВФ: МВФ не публикует данные по острову Мэн, а мэнский фунт привязан к фунту стерлингов.": "Estimate: Isle of Man GDP in the 2023/24 financial year was £5.84 billion (National Income 2023/24, Isle of Man Government). Its ratio to UK GDP in the same period (ONS) is applied to the IMF's UK GDP for 2025: the IMF publishes no figures for the Isle of Man, and the Manx pound is at par with sterling.",
+  "Sadik Kaceli; композиция для карты": "Sadik Kaceli; composition for the map",
+  "Исторический флаг Эстляндской губернии": "Historical flag of the Governorate of Estonia",
+  "Исторический флаг Лифляндской губернии": "Historical flag of the Governorate of Livonia",
+  "Авторы флагов графств; композиция для карты": "Authors of the county flags; composition for the map",
+  "Флаг шести графств · создан для карты": "Flag of the six counties · created for the map",
+  "Wereon; Orionist; композиция для карты": "Wereon; Orionist; composition for the map",
+  "Флаг Ланкашира с волнами Мерсисайда · создан для карты": "Flag of Lancashire with the waves of Merseyside · created for the map",
+  "Неофициальный исторический флаг": "Unofficial historical flag",
+  "Флаг автономной провинции": "Flag of the autonomous province",
+  "Arvydas Každailis; Rolandas Rimkūnas; Fenn-O-maniC; композиция для карты": "Arvydas Každailis; Rolandas Rimkūnas; Fenn-O-maniC; composition for the map",
+  "Флаги Дзукии и Сувалкии · создан для карты": "Flags of Dzūkija and Suvalkija · created for the map",
+  "Исторический флаг Малой Литвы": "Historical flag of Lithuania Minor",
+  "Флаг Латвии · у региона нет общего флага": "Flag of Latvia · the region has no flag of its own"
  },
  "patterns": [
   [
@@ -428,6 +484,46 @@
   [
    "; Англия: Sussex, Yorkshire, West Country и West Midlands объединены из 15 церемониальных графств; графство West Midlands названо Birmingham",
    "; England: Sussex, Yorkshire, the West Country and the West Midlands are merged from 15 ceremonial counties; the West Midlands county is renamed Birmingham"
+  ],
+  [
+   "; Англия: East Anglia, Northumbria, East Midlands и Western Home Counties объединены из 16 церемониальных графств; Merseyside присоединён к Lancashire",
+   "; England: East Anglia, Northumbria, the East Midlands and the Western Home Counties are merged from 16 ceremonial counties; Merseyside joins Lancashire"
+  ],
+  [
+   "; Трентино — Альто-Адидже разделён на South Tyrol и Trentino, Эмилия-Романья — на Emilia и Romagna по провинциям \\(Eurostat GISCO LAU 2024\\)",
+   "; Trentino-Alto Adige is split into South Tyrol and Trentino, Emilia-Romagna into Emilia and Romagna along provinces (Eurostat GISCO LAU 2024)"
+  ],
+  [
+   " Округ Эльбасан \\(AL021\\), который пересекает река Шкумбин, разделён пропорционально населению муниципалитетов по переписи 2011 года: Белш, Черрик и Грамши \\(24,1 %\\) отнесены к Тоскской Албании\\.",
+   " Elbasan county (AL021), which the Shkumbin river crosses, is split in proportion to municipal population at the 2011 census: Belsh, Cërrik and Gramsh (24.1%) go to Tosk Albania."
+  ],
+  [
+   " Регион собран из целых самоуправлений; регионы NUTS 3, которые делит его граница \\(Lõuna-Eesti \\(EE008\\)\\), распределены пропорционально населению самоуправлений \\(GISCO LAU 2024\\): ВВП ниже уровня NUTS 3 не публикуется\\.",
+   " The region is built from whole municipalities; Lõuna-Eesti (EE008), which its border divides, is split in proportion to municipal population (GISCO LAU 2024): GDP is not published below NUTS 3."
+  ],
+  [
+   " Регион собран из целых самоуправлений; уезды, которые делит его граница \\(([^)]*)\\), распределены пропорционально населению самоуправлений \\(GISCO LAU 2024\\): ВВП ниже уровня NUTS 3 не публикуется\\.",
+   " The region is built from whole municipalities; counties divided by its border ($1) are split in proportion to municipal population (GISCO LAU 2024): GDP is not published below NUTS 3."
+  ],
+  [
+   "Вильнюсский уезд",
+   "Vilnius county"
+  ],
+  [
+   "Каунасский уезд",
+   "Kaunas county"
+  ],
+  [
+   "Клайпедский уезд",
+   "Klaipėda county"
+  ],
+  [
+   "Шяуляйский уезд",
+   "Šiauliai county"
+  ],
+  [
+   "Таурагский уезд",
+   "Tauragė county"
   ]
  ]
 }

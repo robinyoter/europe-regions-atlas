@@ -51,16 +51,53 @@
     "XKX": 12449000000
   },
   "records": {
-    "ALB-WHOLE": {
-      "value": 30108000000,
+    "ALB-GHEG": {
+      "value": 21439700000,
       "year": 2025,
       "currency": "USD",
-      "method": "national",
+      "method": "share",
       "sources": [
-        "imf"
+        "imf",
+        "eurostat-regional"
       ],
-      "note": "National GDP for 2025 from the IMF (World Economic Outlook, October 2026).",
-      "perCapita": 12740,
+      "share": 0.712094,
+      "shareYear": 2023,
+      "statisticalCodes": [
+        "AL011",
+        "AL012",
+        "AL013",
+        "AL014",
+        "AL015",
+        "AL021",
+        "AL022"
+      ],
+      "coverage": "approximate",
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2023. Elbasan county (AL021), which the Shkumbin river crosses, is split in proportion to municipal population at the 2011 census: Belsh, Cërrik and Gramsh (24.1%) go to Tosk Albania.",
+      "perCapita": 13690,
+      "populationYear": 2025
+    },
+    "ALB-TOSK": {
+      "value": 8668300000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.287905,
+      "shareYear": 2023,
+      "statisticalCodes": [
+        "AL021",
+        "AL031",
+        "AL032",
+        "AL033",
+        "AL034",
+        "AL035"
+      ],
+      "coverage": "approximate",
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2023. Elbasan county (AL021), which the Shkumbin river crosses, is split in proportion to municipal population at the 2011 census: Belsh, Cërrik and Gramsh (24.1%) go to Tosk Albania.",
+      "perCapita": 10872,
       "populationYear": 2025
     },
     "AND-WHOLE": {
@@ -2051,16 +2088,48 @@
       "perCapita": 31279,
       "populationYear": 2025
     },
-    "EST-WHOLE": {
-      "value": 47291000000,
+    "EST-NORTH": {
+      "value": 39297000000,
       "year": 2025,
       "currency": "USD",
-      "method": "national",
+      "method": "share",
       "sources": [
-        "imf"
+        "imf",
+        "eurostat-regional",
+        "gisco-lau"
       ],
-      "note": "National GDP for 2025 from the IMF (World Economic Outlook, October 2026).",
-      "perCapita": 34519,
+      "share": 0.830961,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "EE001",
+        "EE004",
+        "EE008",
+        "EE009",
+        "EE00A"
+      ],
+      "coverage": "approximate",
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. The region is built from whole municipalities; Lõuna-Eesti (EE008), which its border divides, is split in proportion to municipal population (GISCO LAU 2024): GDP is not published below NUTS 3.",
+      "perCapita": 36536,
+      "populationYear": 2025
+    },
+    "EST-SOUTH": {
+      "value": 7994000000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional",
+        "gisco-lau"
+      ],
+      "share": 0.169039,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "EE008"
+      ],
+      "coverage": "approximate",
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. The region is built from whole municipalities; Lõuna-Eesti (EE008), which its border divides, is split in proportion to municipal population (GISCO LAU 2024): GDP is not published below NUTS 3.",
+      "perCapita": 27151,
       "populationYear": 2025
     },
     "FIN-ALAND": {
@@ -2865,49 +2934,6 @@
       "perCapita": 44346,
       "populationYear": 2025
     },
-    "GBR-ENG-BEDFORDSHIRE": {
-      "value": 33393300000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.008323,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000032",
-        "E06000055",
-        "E06000056"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 44266,
-      "populationYear": 2025
-    },
-    "GBR-ENG-BERKSHIRE": {
-      "value": 88138300000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.021967,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000036",
-        "E06000037",
-        "E06000038",
-        "E06000039",
-        "E06000040",
-        "E06000041"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 88343,
-      "populationYear": 2025
-    },
     "GBR-ENG-BIRMINGHAM": {
       "value": 139638700000,
       "year": 2025,
@@ -2948,25 +2974,6 @@
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
       "perCapita": 70013,
-      "populationYear": 2025
-    },
-    "GBR-ENG-BUCKINGHAMSHIRE": {
-      "value": 59177100000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.014749,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000042",
-        "E06000060"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 66256,
       "populationYear": 2025
     },
     "GBR-ENG-CAMBRIDGESHIRE": {
@@ -3029,51 +3036,6 @@
       "perCapita": 42625,
       "populationYear": 2025
     },
-    "GBR-ENG-CUMBRIA": {
-      "value": 25767000000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.006422,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000063",
-        "E06000064"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 50165,
-      "populationYear": 2025
-    },
-    "GBR-ENG-DERBYSHIRE": {
-      "value": 47145500000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.01175,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000015",
-        "E07000032",
-        "E07000033",
-        "E07000034",
-        "E07000035",
-        "E07000036",
-        "E07000037",
-        "E07000038",
-        "E07000039"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 42760,
-      "populationYear": 2025
-    },
     "GBR-ENG-DEVON": {
       "value": 57150600000,
       "year": 2025,
@@ -3122,6 +3084,89 @@
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024. Stockton-on-Tees is split between regions in proportion to population.",
       "perCapita": 39626,
       "populationYear": 2024
+    },
+    "GBR-ENG-EAST-ANGLIA": {
+      "value": 77614000000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "ons-regional"
+      ],
+      "share": 0.019344,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "E07000143",
+        "E07000144",
+        "E07000145",
+        "E07000146",
+        "E07000147",
+        "E07000148",
+        "E07000149",
+        "E07000200",
+        "E07000202",
+        "E07000203",
+        "E07000244",
+        "E07000245"
+      ],
+      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
+      "perCapita": 44727,
+      "populationYear": 2025
+    },
+    "GBR-ENG-EAST-MIDLANDS": {
+      "value": 245576700000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "ons-regional"
+      ],
+      "share": 0.061207,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "E06000012",
+        "E06000013",
+        "E06000015",
+        "E06000016",
+        "E06000017",
+        "E06000018",
+        "E06000061",
+        "E06000062",
+        "E07000032",
+        "E07000033",
+        "E07000034",
+        "E07000035",
+        "E07000036",
+        "E07000037",
+        "E07000038",
+        "E07000039",
+        "E07000129",
+        "E07000130",
+        "E07000131",
+        "E07000132",
+        "E07000133",
+        "E07000134",
+        "E07000135",
+        "E07000136",
+        "E07000137",
+        "E07000138",
+        "E07000139",
+        "E07000140",
+        "E07000141",
+        "E07000142",
+        "E07000170",
+        "E07000171",
+        "E07000172",
+        "E07000173",
+        "E07000174",
+        "E07000175",
+        "E07000176"
+      ],
+      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
+      "perCapita": 45333,
+      "populationYear": 2025
     },
     "GBR-ENG-ESSEX": {
       "value": 89019700000,
@@ -3260,33 +3305,6 @@
       "perCapita": 60279,
       "populationYear": 2025
     },
-    "GBR-ENG-HERTFORDSHIRE": {
-      "value": 80933100000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.020172,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E07000095",
-        "E07000096",
-        "E07000098",
-        "E07000099",
-        "E07000102",
-        "E07000103",
-        "E07000240",
-        "E07000241",
-        "E07000242",
-        "E07000243"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 65300,
-      "populationYear": 2025
-    },
     "GBR-ENG-ISLE-OF-WIGHT": {
       "value": 5545000000,
       "year": 2025,
@@ -3336,7 +3354,7 @@
       "populationYear": 2025
     },
     "GBR-ENG-LANCASHIRE": {
-      "value": 72373600000,
+      "value": 137887200000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -3344,7 +3362,7 @@
         "imf",
         "ons-regional"
       ],
-      "share": 0.018038,
+      "share": 0.034367,
       "shareYear": 2024,
       "statisticalCodes": [
         "E06000008",
@@ -3360,75 +3378,7 @@
         "E07000125",
         "E07000126",
         "E07000127",
-        "E07000128"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 44790,
-      "populationYear": 2025
-    },
-    "GBR-ENG-LEICESTERSHIRE": {
-      "value": 53999900000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.013459,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000016",
-        "E07000129",
-        "E07000130",
-        "E07000131",
-        "E07000132",
-        "E07000133",
-        "E07000134",
-        "E07000135"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 47553,
-      "populationYear": 2025
-    },
-    "GBR-ENG-LINCOLNSHIRE": {
-      "value": 50103900000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.012488,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000012",
-        "E06000013",
-        "E07000136",
-        "E07000137",
-        "E07000138",
-        "E07000139",
-        "E07000140",
-        "E07000141",
-        "E07000142"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 44516,
-      "populationYear": 2025
-    },
-    "GBR-ENG-MERSEYSIDE": {
-      "value": 65513600000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.016329,
-      "shareYear": 2024,
-      "statisticalCodes": [
+        "E07000128",
         "E08000011",
         "E08000012",
         "E08000013",
@@ -3436,11 +3386,11 @@
         "E08000015"
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 44296,
+      "perCapita": 44554,
       "populationYear": 2025
     },
-    "GBR-ENG-NORFOLK": {
-      "value": 40512900000,
+    "GBR-ENG-NORTHUMBRIA": {
+      "value": 36740400000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -3448,121 +3398,15 @@
         "imf",
         "ons-regional"
       ],
-      "share": 0.010097,
+      "share": 0.009157,
       "shareYear": 2024,
       "statisticalCodes": [
-        "E07000143",
-        "E07000144",
-        "E07000145",
-        "E07000146",
-        "E07000147",
-        "E07000148",
-        "E07000149"
+        "E06000057",
+        "E06000063",
+        "E06000064"
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 42851,
-      "populationYear": 2025
-    },
-    "GBR-ENG-NORTHAMPTONSHIRE": {
-      "value": 39830800000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.009927,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000061",
-        "E06000062"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 48351,
-      "populationYear": 2025
-    },
-    "GBR-ENG-NORTHUMBERLAND": {
-      "value": 10973400000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.002735,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000057"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 32857,
-      "populationYear": 2025
-    },
-    "GBR-ENG-NOTTINGHAMSHIRE": {
-      "value": 52661000000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.013125,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000018",
-        "E07000170",
-        "E07000171",
-        "E07000172",
-        "E07000173",
-        "E07000174",
-        "E07000175",
-        "E07000176"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 44324,
-      "populationYear": 2025
-    },
-    "GBR-ENG-OXFORDSHIRE": {
-      "value": 49162200000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.012253,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E07000177",
-        "E07000178",
-        "E07000179",
-        "E07000180",
-        "E07000181"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 63861,
-      "populationYear": 2025
-    },
-    "GBR-ENG-RUTLAND": {
-      "value": 1835700000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.000458,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000017"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 44096,
+      "perCapita": 43345,
       "populationYear": 2025
     },
     "GBR-ENG-SOMERSET": {
@@ -3583,56 +3427,6 @@
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
       "perCapita": 44450,
-      "populationYear": 2025
-    },
-    "GBR-ENG-SUFFOLK": {
-      "value": 37101100000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.009247,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E07000200",
-        "E07000202",
-        "E07000203",
-        "E07000244",
-        "E07000245"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 46972,
-      "populationYear": 2025
-    },
-    "GBR-ENG-SURREY": {
-      "value": 87745400000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.02187,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E07000207",
-        "E07000208",
-        "E07000209",
-        "E07000210",
-        "E07000211",
-        "E07000212",
-        "E07000213",
-        "E07000214",
-        "E07000215",
-        "E07000216",
-        "E07000217"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 69902,
       "populationYear": 2025
     },
     "GBR-ENG-SUSSEX": {
@@ -3757,6 +3551,60 @@
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
       "perCapita": 53612,
+      "populationYear": 2025
+    },
+    "GBR-ENG-WESTERN-HOME-COUNTIES": {
+      "value": 398549400000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "ons-regional"
+      ],
+      "share": 0.099334,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "E06000032",
+        "E06000036",
+        "E06000037",
+        "E06000038",
+        "E06000039",
+        "E06000040",
+        "E06000041",
+        "E06000042",
+        "E06000055",
+        "E06000056",
+        "E06000060",
+        "E07000095",
+        "E07000096",
+        "E07000098",
+        "E07000099",
+        "E07000102",
+        "E07000103",
+        "E07000177",
+        "E07000178",
+        "E07000179",
+        "E07000180",
+        "E07000181",
+        "E07000207",
+        "E07000208",
+        "E07000209",
+        "E07000210",
+        "E07000211",
+        "E07000212",
+        "E07000213",
+        "E07000214",
+        "E07000215",
+        "E07000216",
+        "E07000217",
+        "E07000240",
+        "E07000241",
+        "E07000242",
+        "E07000243"
+      ],
+      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
+      "perCapita": 67440,
       "populationYear": 2025
     },
     "GBR-ENG-YORKSHIRE": {
@@ -4430,6 +4278,21 @@
       "perCapita": 17869,
       "populationYear": 2025
     },
+    "IMN-WHOLE": {
+      "value": 8495600000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "estimate",
+      "sources": [
+        "iom-national-income",
+        "ons-regional",
+        "imf"
+      ],
+      "coverage": "approximate",
+      "note": "Estimate: Isle of Man GDP in the 2023/24 financial year was £5.84 billion (National Income 2023/24, Isle of Man Government). Its ratio to UK GDP in the same period (ONS) is applied to the IMF's UK GDP for 2025: the IMF publishes no figures for the Isle of Man, and the Manx pound is at par with sterling.",
+      "perCapita": 99977,
+      "populationYear": 2025
+    },
     "IRL-CONNACHT": {
       "value": 41338700000,
       "year": 2025,
@@ -4522,25 +4385,6 @@
       ],
       "note": "National GDP for 2025 from the IMF (World Economic Outlook, October 2026).",
       "perCapita": 98784,
-      "populationYear": 2025
-    },
-    "ITA-23120603B10307341449000": {
-      "value": 68558000000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.026884,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "ITH1",
-        "ITH2"
-      ],
-      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024.",
-      "perCapita": 63114,
       "populationYear": 2025
     },
     "ITA-23120603B14973764900567": {
@@ -4831,24 +4675,6 @@
       "perCapita": 27130,
       "populationYear": 2025
     },
-    "ITA-23120603B93883326437068": {
-      "value": 230007900000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.090195,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "ITH5"
-      ],
-      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024.",
-      "perCapita": 51548,
-      "populationYear": 2025
-    },
     "ITA-23120603B95153686365028": {
       "value": 166439000000,
       "year": 2025,
@@ -4885,6 +4711,85 @@
       "perCapita": 48071,
       "populationYear": 2025
     },
+    "ITA-EMILIA": {
+      "value": 179406400000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.070352,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "ITH51",
+        "ITH52",
+        "ITH53",
+        "ITH54",
+        "ITH55",
+        "ITH56"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 53698,
+      "populationYear": 2025
+    },
+    "ITA-ROMAGNA": {
+      "value": 50602200000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.019843,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "ITH57",
+        "ITH58",
+        "ITH59"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 45142,
+      "populationYear": 2025
+    },
+    "ITA-SOUTH-TYROL": {
+      "value": 38351000000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.015039,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "ITH10"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 71063,
+      "populationYear": 2025
+    },
+    "ITA-TRENTINO": {
+      "value": 30208000000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.011846,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "ITH20"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 55268,
+      "populationYear": 2025
+    },
     "LIE-WHOLE": {
       "value": 9034000000,
       "year": 2025,
@@ -4897,16 +4802,96 @@
       "perCapita": 219123,
       "populationYear": 2025
     },
-    "LTU-WHOLE": {
-      "value": 95149000000,
+    "LTU-AUKSTAITIJA": {
+      "value": 14955100000,
       "year": 2025,
       "currency": "USD",
-      "method": "national",
+      "method": "share",
       "sources": [
-        "imf"
+        "imf",
+        "eurostat-regional",
+        "gisco-lau"
       ],
-      "note": "National GDP for 2025 from the IMF (World Economic Outlook, October 2026).",
-      "perCapita": 32916,
+      "share": 0.157175,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "LT011",
+        "LT022",
+        "LT025",
+        "LT026",
+        "LT029"
+      ],
+      "coverage": "approximate",
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. The region is built from whole municipalities; counties divided by its border (Vilnius county, Kaunas county, Šiauliai county) are split in proportion to municipal population (GISCO LAU 2024): GDP is not published below NUTS 3.",
+      "perCapita": 26657,
+      "populationYear": 2025
+    },
+    "LTU-DAINAVA-SUDOVIA": {
+      "value": 60249200000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional",
+        "gisco-lau"
+      ],
+      "share": 0.633209,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "LT011",
+        "LT021",
+        "LT022",
+        "LT024"
+      ],
+      "coverage": "approximate",
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. The region is built from whole municipalities; counties divided by its border (Vilnius county, Kaunas county) are split in proportion to municipal population (GISCO LAU 2024): GDP is not published below NUTS 3.",
+      "perCapita": 39078,
+      "populationYear": 2025
+    },
+    "LTU-LITHUANIA-MINOR": {
+      "value": 5939300000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional",
+        "gisco-lau"
+      ],
+      "share": 0.062421,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "LT023",
+        "LT027"
+      ],
+      "coverage": "approximate",
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. The region is built from whole municipalities; counties divided by its border (Klaipėda county, Tauragė county) are split in proportion to municipal population (GISCO LAU 2024): GDP is not published below NUTS 3.",
+      "perCapita": 28111,
+      "populationYear": 2025
+    },
+    "LTU-SAMOGITIA": {
+      "value": 14005400000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional",
+        "gisco-lau"
+      ],
+      "share": 0.147195,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "LT022",
+        "LT023",
+        "LT026",
+        "LT027",
+        "LT028"
+      ],
+      "coverage": "approximate",
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. The region is built from whole municipalities; counties divided by its border (Kaunas county, Klaipėda county, Šiauliai county, Tauragė county) are split in proportion to municipal population (GISCO LAU 2024): GDP is not published below NUTS 3.",
+      "perCapita": 24289,
       "populationYear": 2025
     },
     "LUX-WHOLE": {
@@ -4921,16 +4906,43 @@
       "perCapita": 148246,
       "populationYear": 2025
     },
-    "LVA-WHOLE": {
-      "value": 48591000000,
+    "LVA-CENTRAL-WESTERN": {
+      "value": 45050800000,
       "year": 2025,
       "currency": "USD",
-      "method": "national",
+      "method": "share",
       "sources": [
-        "imf"
+        "imf",
+        "eurostat-regional"
       ],
-      "note": "National GDP for 2025 from the IMF (World Economic Outlook, October 2026).",
-      "perCapita": 26116,
+      "share": 0.927143,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "LV009",
+        "LV00A",
+        "LV00B",
+        "LV00C"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 27789,
+      "populationYear": 2025
+    },
+    "LVA-LATGALE": {
+      "value": 3466200000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.071333,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "LV005"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 14481,
       "populationYear": 2025
     },
     "MCO-64170238B96397749018979": {
@@ -8285,6 +8297,12 @@
       "url": "https://istatistik.gov.ct.tr/TEMEL-%C4%B0STAT%C4%B0ST%C4%B0KLER/GAYR%C4%B0-SAF%C4%B0-M%C4%B0LL%C4%B0-HASILA/GAYR%C4%B0-SAF%C4%B0-M%C4%B0LL%C4%B0-HASILA-2020-2024",
       "supportingUrl": "https://en.wikipedia.org/wiki/Economy_of_Northern_Cyprus",
       "supportingName": "Economy of Northern Cyprus on Wikipedia"
+    },
+    "iom-national-income": {
+      "name": "Isle of Man Government · National Income 2023/24",
+      "url": "https://www.gov.im/media/1391286/national-income-2023-24-report-updated-jan-26.pdf",
+      "supportingUrl": "https://en.wikipedia.org/wiki/Isle_of_Man",
+      "supportingName": "Isle of Man on Wikipedia"
     },
     "monaco-gdp": {
       "name": "CIA World Factbook · Monaco, GDP 2024",
