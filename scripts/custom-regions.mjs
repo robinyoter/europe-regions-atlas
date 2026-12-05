@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 import ms from 'mapshaper';
 import {geoArea,geoCentroid,geoDistance} from 'd3';
+import {localizeData} from './localize.mjs';
 
 const base=new URL('../data/region-layouts/',import.meta.url);
 const read=async file=>JSON.parse(await fs.readFile(new URL(file,base),'utf8'));
@@ -131,8 +132,10 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const [regions,sources,population]=await Promise.all(files.map(async file=>JSON.parse(await fs.readFile(`public/data/${file}`,'utf8'))));
   const layouts=await read('layouts.json');
   const alreadyApplied=layouts.every(l=>isApplied(l,regions.features.filter(f=>f.properties.countryCode===l.iso)));
-  if(alreadyApplied){console.log('Custom region layouts are already applied.');process.exit(0);}
+  if(alreadyApplied){await localizeData(files);console.log('Custom region layouts are already applied.');process.exit(0);}
   await applyCustomRegions(regions,sources,population);
   for(const [i,file]of files.entries())await fs.writeFile(`public/data/${file}`,JSON.stringify([regions,sources,population][i],null,file.endsWith('.json')?2:0));
+  // The published files are English; data/i18n/en.json supplies the text.
+  await localizeData(files);
   console.log(JSON.stringify({regions:regions.features.length,countries:sources.sources.length,populationRecords:Object.keys(population.records).length}));
 }

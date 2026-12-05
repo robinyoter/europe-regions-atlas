@@ -31,5 +31,5 @@ export async function buildAtlasBundle(entrySource){
 
 export async function atlasHtml({css,javascript,head=''}){
   const icon=await fs.readFile('public/favicon.svg','utf8');
-  return `<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Атлас регионов Европы</title><link rel="icon" href="data:image/svg+xml,${encodeURIComponent(icon)}">${head}<style>${css.replaceAll('</style','<\\/style')}</style></head><body><div id="root"></div><script>${javascript.replaceAll('</script','<\\/script')}</script></body></html>`;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas of European Regions</title><link rel="icon" href="data:image/svg+xml,${encodeURIComponent(icon)}">${head}<style>${css.replaceAll('</style','<\\/style')}</style></head><body><div id="root"></div><script>${javascript.replaceAll('</script','<\\/script')}</script></body></html>`;
 }

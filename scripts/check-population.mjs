@@ -1,7 +1,9 @@
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {assertEnglish} from './localize.mjs';
 export async function checkPopulation(){
   const [geo,data]=await Promise.all(['regions.geojson','population.json'].map(async file=>JSON.parse(await fs.readFile(new URL('../public/data/'+file,import.meta.url),'utf8'))));
+  assertEnglish(data,'population.json');
   const ids=geo.features.map(f=>f.properties.id);
   assert.equal(ids.length,428);
   assert.deepEqual(Object.keys(data.records).sort(),ids.slice().sort(),'Population must cover exactly the selectable regions');
