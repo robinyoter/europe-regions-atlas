@@ -208,14 +208,14 @@
     {
       "iso": "GBR",
       "country": "Великобритания",
-      "source": "Англия: 48 церемониальных графств; Шотландия и Уэльс: объединённые контуры Ordnance Survey Boundary-Line (дата версии не указана, получено 02.10.2026). Северная Ирландия: CSO, 2019",
+      "source": "Англия: 48 церемониальных графств; Шотландия и Уэльс: объединённые контуры Ordnance Survey Boundary-Line (дата версии не указана, получено 02.10.2026). Северная Ирландия: CSO, 2019; Шотландия: 5 исторических областей из единиц Eurostat GISCO NUTS 3 2021",
       "url": "ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/nuts",
       "download": "https://docs.os.uk/os-downloads/products/areas-and-zones-portfolio/boundary-line/boundary-line-downloads",
       "license": "OS: Open Government Licence v3.0; © Crown copyright and database right 2026. CSO: CC BY 4.0",
       "licenseUrl": "ec.europa.eu/info/legal-notice_en",
       "year": "2019 / OS",
       "level": "mixed",
-      "units": 51
+      "units": 55
     },
     {
       "iso": "GRC",
@@ -549,14 +549,15 @@
     {
       "iso": "SWE",
       "country": "Швеция",
-      "source": "geoBoundaries, Erik Frohne",
+      "source": "geoBoundaries, Erik Frohne — 21 län dissolved into five regions",
       "url": "upload.wikimedia.org/wikipedia/commons/3/31/Sweden_Uppsala_location_map.svg",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SWE/ADM1/geoBoundaries-SWE-ADM1.geojson",
       "license": "Creative Commons Attribution 3.0 License",
       "licenseUrl": "commons.wikimedia.org/w/index.php?curid=5675559",
       "year": "2009",
-      "level": "ADM1",
-      "units": 21
+      "level": "GROUPED",
+      "units": 5,
+      "note": "User-selected regions: Norrland (Norrbotten, Västerbotten, Västernorrland, Jämtland), Svealand (Gävleborg, Uppsala, Stockholm, Västmanland, Dalarna, Södermanland), Götaland (Jönköping, Västra Götaland, Östergötland, Örebro, Värmland, Halland, Kronoberg, Kalmar, Blekinge), Skåne and Gotland. Whole län; Blekinge is placed in Götaland."
     },
     {
       "iso": "UKR",
@@ -606,6 +607,13 @@
       "url": "https://docs.os.uk/os-downloads/products/areas-and-zones-portfolio/boundary-line/boundary-line-downloads",
       "license": "Open Government Licence v3.0",
       "retrieved": "2026-10-02"
+    },
+    {
+      "country": "GBR",
+      "source": "Eurostat GISCO NUTS 2021 — Scottish NUTS 3 units grouped into five historical regions",
+      "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2021_4326_LEVL_3.geojson",
+      "license": "© EuroGeographics for the administrative boundaries; Eurostat GISCO reuse conditions",
+      "retrieved": "2026-12-05"
     }
   ],
   "display": {
@@ -825,6 +833,26 @@
           "Thüringen"
         ],
         "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, and North Rhine-Westphalia into Rhineland and Westphalia, both along Regierungsbezirke. The other 13 Länder keep their outlines."
+      },
+      "GBR": {
+        "regions": [
+          "Pictland",
+          "Alba",
+          "Strathclyde",
+          "Lothian",
+          "Galloway"
+        ],
+        "note": "User-selected regions: Scotland is split into Pictland (Highlands, islands, Moray and Aberdeenshire), Alba (Fife, Angus, Perth, Stirling and Falkirk), Strathclyde (Glasgow, Lanarkshire, Renfrewshire, Dunbartonshire and Ayrshire), Lothian (Edinburgh, the Lothians and the Borders) and Galloway (Dumfries and Galloway), drawn from whole NUTS 3 2021 units inside the existing Scottish outline. England, Wales and Northern Ireland are unchanged."
+      },
+      "SWE": {
+        "regions": [
+          "Norrland",
+          "Svealand",
+          "Götaland",
+          "Skåne",
+          "Gotland"
+        ],
+        "note": "User-selected regions: Norrland (Norrbotten, Västerbotten, Västernorrland, Jämtland), Svealand (Gävleborg, Uppsala, Stockholm, Västmanland, Dalarna, Södermanland), Götaland (Jönköping, Västra Götaland, Östergötland, Örebro, Värmland, Halland, Kronoberg, Kalmar, Blekinge), Skåne and Gotland. Whole län; Blekinge is placed in Götaland."
       }
     }
   },

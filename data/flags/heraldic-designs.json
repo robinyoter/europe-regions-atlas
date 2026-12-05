@@ -848,5 +848,49 @@
         "sha256": "ef84a8f6a88c96d82f5ac77b9a8f8aa66203bd4bdd3f0cf3b6bd78c6d57982c3"
       }
     ]
+  },
+  "GBR-SCT-PICTLAND": {
+    "output": "flags/gb/GBR-SCT-PICTLAND.png",
+    "background": "#1d5c3a",
+    "variant": "Неофициальный флаг · создан для карты",
+    "processing": "Неофициальный флаг создан для карты: белый пиктский зверь — самый частый символ пиктских камней — на тёмно-зелёном поле Хайленда. Рисунок взят из PNG-версии SVG шириной 960 пикселей, обрезан по контуру, перекрашен в белый, линии немного утолщены для читаемости в малом размере. Единого исторического флага у пиктов нет.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/gb/GBR-SCT-PICTLAND-BEAST.png",
+        "box": [
+          160,
+          100,
+          880,
+          600
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pictish_Beast.svg",
+        "author": "Struthious Bandersnatch",
+        "license": "CC BY-SA 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+        "sha256": "633883789f78c3a6a80f9c44f3299e756ef0304d3988dad981685c24e02bb14a"
+      }
+    ]
+  },
+  "SWE-GOTALAND": {
+    "output": "flags/se/SWE-GOTALAND.png",
+    "background": "#006aa7",
+    "variant": "Неофициальный флаг · создан для карты",
+    "processing": "Неофициальный флаг создан для карты: щит с гёталандским львом (Götalejonet) — золотым коронованным львом на сине-серебряных волнистых полосах, символом «Гёта рике» из большого герба Швеции — на синем поле, как у знамени «Три короны» Свеаланда. Щит без короны вырезан из PNG-версии герба апелляционного суда Гёта ховрэтт (Göta hovrätt) в Йёнчёпинге шириной 1920 пикселей.",
+    "components": [
+      {
+        "file": "data/flags/coat-sources/se/SWE-GOTALAND-GOTA-LION.png",
+        "box": [
+          300,
+          80,
+          600,
+          640
+        ],
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:G%C3%B6ta_hovr%C3%A4tt_vapen.svg",
+        "author": "Lokal_Profil",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "sha256": "acbb2a9b976fa9e543bbb08f83a617f48ab4764cc163b1737aad9c73126fc287"
+      }
+    ]
   }
 }

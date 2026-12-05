@@ -51,13 +51,24 @@ export async function partition(country,masks){
   return result;
 }
 
+// A full layout is applied when the country has exactly its groups; a partial
+// one when its parents are gone and every group feature exists.
+export function isApplied(layout,features){
+  if(layout.partial)return !features.some(f=>layout.groups.some(g=>g.parent===f.properties[layout.parentField]))&&layout.groups.every(g=>features.some(f=>f.properties.id===`${layout.iso}-${g.key}`));
+  return features.length===layout.groups.length&&features.every(f=>layout.groups.some(g=>g.key===f.properties.sourceId));
+}
+
 export async function applyCustomRegions(regions,sources,population){
   const [layouts,historical,statistics]=await Promise.all(['layouts.json','historical-masks.geojson','population.json'].map(read));
   for(const layout of layouts){
-    const old=regions.features.filter(f=>f.properties.countryCode===layout.iso);
-    if(!old.length)throw Error(`Missing country ${layout.iso}`);
+    const all=regions.features.filter(f=>f.properties.countryCode===layout.iso);
+    if(!all.length)throw Error(`Missing country ${layout.iso}`);
     // Applying newly added layouts must not dissolve countries already grouped.
-    if(old.length===layout.groups.length&&old.every(f=>layout.groups.some(g=>g.key===f.properties.sourceId)))continue;
+    if(isApplied(layout,all))continue;
+    // A partial layout replaces only the features named as group parents;
+    // the country's other features, identifiers and records stay unchanged.
+    const old=layout.partial?all.filter(f=>layout.groups.some(g=>g.parent===f.properties[layout.parentField])):all;
+    if(layout.partial&&new Set(layout.groups.map(g=>g.parent)).size!==old.length)throw Error(`${layout.iso}: partial parents`);
     const source=sources.sources.find(s=>s.iso===layout.iso);
     let grouped;
     if(layout.nested){
@@ -93,10 +104,15 @@ export async function applyCustomRegions(regions,sources,population){
       const id=`${layout.iso}-${g.key}`;
       return {type:'Feature',id,properties:{id,name:g.name,country:source.country,countryCode:layout.iso,sourceLevel:layout.level,sourceYear:layout.year,sourceId:g.key,isoCode:null,...((g.description??layout.description)?{description:g.description??layout.description}:{}),...(layout.wholeCountry?{displayMode:'whole-country'}:{})},geometry:f.geometry};
     });
-    regions.features=regions.features.filter(f=>f.properties.countryCode!==layout.iso).concat(replacement);
-    Object.assign(source,layout.source,{units:layout.groups.length,level:layout.level,year:layout.year});
+    regions.features=regions.features.filter(f=>!old.includes(f)).concat(replacement);
+    if(layout.partial){
+      source.units=all.length-old.length+replacement.length;
+      if(layout.source.text&&!source.source.includes(layout.source.text))source.source+=`; ${layout.source.text}`;
+      if(layout.source.additional)sources.additionalSources.push(layout.source.additional);
+    }else Object.assign(source,layout.source,{units:layout.groups.length,level:layout.level,year:layout.year});
     if(population){
-      for(const id of Object.keys(population.records))if(id.startsWith(layout.iso+'-'))delete population.records[id];
+      const replaced=new Set(old.map(f=>f.properties.id));
+      for(const id of Object.keys(population.records))if(layout.partial?replaced.has(id):id.startsWith(layout.iso+'-'))delete population.records[id];
       for(const f of replacement){
         const record=statistics.records[f.properties.id];
         if(!record)throw Error(`${f.properties.id}: population missing`);
@@ -114,7 +130,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const files=['regions.geojson','sources.json','population.json'];
   const [regions,sources,population]=await Promise.all(files.map(async file=>JSON.parse(await fs.readFile(`public/data/${file}`,'utf8'))));
   const layouts=await read('layouts.json');
-  const alreadyApplied=layouts.every(l=>regions.features.filter(f=>f.properties.countryCode===l.iso).length===l.groups.length&&regions.features.filter(f=>f.properties.countryCode===l.iso).every(f=>l.groups.some(g=>f.properties.sourceId===g.key)));
+  const alreadyApplied=layouts.every(l=>isApplied(l,regions.features.filter(f=>f.properties.countryCode===l.iso)));
   if(alreadyApplied){console.log('Custom region layouts are already applied.');process.exit(0);}
   await applyCustomRegions(regions,sources,population);
   for(const [i,file]of files.entries())await fs.writeFile(`public/data/${file}`,JSON.stringify([regions,sources,population][i],null,file.endsWith('.json')?2:0));

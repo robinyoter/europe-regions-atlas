@@ -1576,6 +1576,150 @@
         "DEG"
       ],
       "definition": "Население на 1 января 2025 года (NUTS 1)."
+    },
+    "GBR-SCT-PICTLAND": {
+      "value": 982524,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "scotland-historical",
+      "statisticalCodes": [
+        "UKM50",
+        "UKM61",
+        "UKM62",
+        "UKM63",
+        "UKM64",
+        "UKM65",
+        "UKM66"
+      ],
+      "definition": "Оценка обычного постоянного населения на 30 июня 2025 года; область собрана из единиц NUTS 3 (2021).",
+      "coverage": "approximate",
+      "note": "Оценка: население Шотландии на 30 июня 2025 года (ONS / Nomis) распределено по областям пропорционально населению единиц NUTS 3 на 1 января 2019 года (Eurostat; более поздних данных по NUTS 3 Великобритании у Eurostat нет). Сумма пяти областей равна населению Шотландии."
+    },
+    "GBR-SCT-ALBA": {
+      "value": 1115603,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "scotland-historical",
+      "statisticalCodes": [
+        "UKM71",
+        "UKM72",
+        "UKM76",
+        "UKM77"
+      ],
+      "definition": "Оценка обычного постоянного населения на 30 июня 2025 года; область собрана из единиц NUTS 3 (2021).",
+      "coverage": "approximate",
+      "note": "Оценка: население Шотландии на 30 июня 2025 года (ONS / Nomis) распределено по областям пропорционально населению единиц NUTS 3 на 1 января 2019 года (Eurostat; более поздних данных по NUTS 3 Великобритании у Eurostat нет). Сумма пяти областей равна населению Шотландии."
+    },
+    "GBR-SCT-STRATHCLYDE": {
+      "value": 2262314,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "scotland-historical",
+      "statisticalCodes": [
+        "UKM81",
+        "UKM82",
+        "UKM83",
+        "UKM84",
+        "UKM93",
+        "UKM94",
+        "UKM95"
+      ],
+      "definition": "Оценка обычного постоянного населения на 30 июня 2025 года; область собрана из единиц NUTS 3 (2021).",
+      "coverage": "approximate",
+      "note": "Оценка: население Шотландии на 30 июня 2025 года (ONS / Nomis) распределено по областям пропорционально населению единиц NUTS 3 на 1 января 2019 года (Eurostat; более поздних данных по NUTS 3 Великобритании у Eurostat нет). Сумма пяти областей равна населению Шотландии."
+    },
+    "GBR-SCT-LOTHIAN": {
+      "value": 1033697,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "scotland-historical",
+      "statisticalCodes": [
+        "UKM73",
+        "UKM75",
+        "UKM78",
+        "UKM91"
+      ],
+      "definition": "Оценка обычного постоянного населения на 30 июня 2025 года; область собрана из единиц NUTS 3 (2021).",
+      "coverage": "approximate",
+      "note": "Оценка: население Шотландии на 30 июня 2025 года (ONS / Nomis) распределено по областям пропорционально населению единиц NUTS 3 на 1 января 2019 года (Eurostat; более поздних данных по NUTS 3 Великобритании у Eurostat нет). Сумма пяти областей равна населению Шотландии."
+    },
+    "GBR-SCT-GALLOWAY": {
+      "value": 151362,
+      "year": 2025,
+      "referenceDate": "2025-06-30",
+      "source": "scotland-historical",
+      "statisticalCodes": [
+        "UKM92"
+      ],
+      "definition": "Оценка обычного постоянного населения на 30 июня 2025 года; область собрана из единиц NUTS 3 (2021).",
+      "coverage": "approximate",
+      "note": "Оценка: население Шотландии на 30 июня 2025 года (ONS / Nomis) распределено по областям пропорционально населению единиц NUTS 3 на 1 января 2019 года (Eurostat; более поздних данных по NUTS 3 Великобритании у Eurostat нет). Сумма пяти областей равна населению Шотландии."
+    },
+    "SWE-NORRLAND": {
+      "value": 904055,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "SE321",
+        "SE322",
+        "SE331",
+        "SE332"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма ленов (NUTS 3), входящих в регион."
+    },
+    "SWE-SVEALAND": {
+      "value": 4035023,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "SE110",
+        "SE121",
+        "SE122",
+        "SE125",
+        "SE312",
+        "SE313"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма ленов (NUTS 3), входящих в регион."
+    },
+    "SWE-GOTALAND": {
+      "value": 4159035,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "SE123",
+        "SE124",
+        "SE211",
+        "SE212",
+        "SE213",
+        "SE221",
+        "SE231",
+        "SE232",
+        "SE311"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма ленов (NUTS 3), входящих в регион."
+    },
+    "SWE-SKANE": {
+      "value": 1428626,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "SE224"
+      ],
+      "definition": "Население на 1 января 2025 года"
+    },
+    "SWE-GOTLAND": {
+      "value": 60971,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "SE214"
+      ],
+      "definition": "Население на 1 января 2025 года"
     }
   },
   "sources": {
@@ -1610,6 +1754,12 @@
     "northCyprus": {
       "name": "Статистический институт Северного Кипра · Statistical Yearbook 2024, проекция населения",
       "url": "https://istatistik.gov.ct.tr/Portals/39/ISTATIISTIK_YILLIK_2024_1.pdf"
+    },
+    "scotland-historical": {
+      "name": "ONS / Nomis · оценка на 30 июня 2025; расчёт для исторических областей Шотландии",
+      "url": "https://www.nomisweb.co.uk/sources/pest",
+      "supportingUrl": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_pjanaggr3/default/table?lang=en",
+      "supportingName": "Eurostat: население NUTS 3 Шотландии, 2019"
     }
   },
   "updated": "2026-10-03"
