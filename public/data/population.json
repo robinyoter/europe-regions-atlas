@@ -714,18 +714,6 @@
       ],
       "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
     },
-    "GBR-ENG-CAMBRIDGESHIRE": {
-      "value": 941740,
-      "year": 2025,
-      "referenceDate": "2025-06-30",
-      "source": "ons",
-      "definition": "Estimate of the usual resident population",
-      "statisticalCodes": [
-        "E10000003",
-        "E06000031"
-      ],
-      "note": "Sum of the constituent local authorities; the City of London is counted separately from Greater London."
-    },
     "GBR-ENG-CITY-OF-LONDON": {
       "value": 15631,
       "year": 2025,
@@ -5359,16 +5347,18 @@
       "note": "Sum of the ceremonial counties of Lancashire and Merseyside (local authorities, ONS mid-2025 estimates)."
     },
     "GBR-ENG-EAST-ANGLIA": {
-      "value": 1735277,
+      "value": 2677017,
       "year": 2025,
       "referenceDate": "2025-06-30",
       "source": "ons",
       "definition": "Estimate of the usual resident population",
       "statisticalCodes": [
         "E10000020",
-        "E10000029"
+        "E10000029",
+        "E10000003",
+        "E06000031"
       ],
-      "note": "Sum of the ceremonial counties of Norfolk and Suffolk (local authorities, ONS mid-2025 estimates)."
+      "note": "Sum of the ceremonial counties of Norfolk, Suffolk and Cambridgeshire (local authorities, ONS mid-2025 estimates)."
     },
     "ITA-TRENTINO": {
       "value": 546573,

@@ -1,22 +1,22 @@
 {
-  "inputHash": "6fa9b8b3ef25d4ff1b0edb3a32656861a123e8d0dd588affd9bc17c9fa89d5f3",
-  "regions": 413,
+  "inputHash": "493024e11a1d443245fac15887678754c2fa586cb3e0b822ad9a375e73abe213",
+  "regions": 412,
   "levels": [
     {
       "interval": 3000,
-      "characters": 2114050
+      "characters": 2113641
     },
     {
       "interval": 1000,
-      "characters": 4242279
+      "characters": 4241210
     },
     {
       "interval": 300,
-      "characters": 9295990
+      "characters": 9293155
     },
     {
       "interval": 0,
-      "characters": 18995289
+      "characters": 18988302
     }
   ]
 }

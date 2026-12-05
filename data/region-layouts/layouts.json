@@ -3224,8 +3224,8 @@
   "level": "GROUPED",
   "year": "OS Boundary-Line edition",
   "source": {
-   "text": "Англия: East Anglia, Northumbria, East Midlands и Western Home Counties объединены из 16 церемониальных графств; Merseyside присоединён к Lancashire",
-   "note": "User-selected change: Norfolk and Suffolk form East Anglia; Cumbria and Northumberland form Northumbria; Merseyside joins Lancashire; Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire and Northamptonshire form the East Midlands; Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire and Hertfordshire form the Western Home Counties. The merged regions keep the outer boundaries of their ceremonial counties."
+   "text": "Англия: East Anglia, Northumbria, East Midlands и Western Home Counties объединены из 17 церемониальных графств; Merseyside присоединён к Lancashire",
+   "note": "User-selected change: Norfolk, Suffolk and Cambridgeshire form East Anglia; Cumbria and Northumberland form Northumbria; Merseyside joins Lancashire; Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire and Northamptonshire form the East Midlands; Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire and Hertfordshire form the Western Home Counties. The merged regions keep the outer boundaries of their ceremonial counties."
   },
   "groups": [
    {
@@ -3233,9 +3233,10 @@
     "name": "East Anglia",
     "members": [
      "Norfolk",
-     "Suffolk"
+     "Suffolk",
+     "Cambridgeshire"
     ],
-    "description": "Англия · историческая область (Norfolk и Suffolk)"
+    "description": "Англия · историческая область (Norfolk, Suffolk и Cambridgeshire)"
    },
    {
     "key": "ENG-NORTHUMBRIA",

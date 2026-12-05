@@ -20,6 +20,8 @@
 
 Обновление 5 декабря 2026: в Англии ещё 18 графств объединены — East Anglia, Northumbria, East Midlands, Western Home Counties, а Merseyside присоединён к Lancashire (в Англии 24 региона); добавлен остров Мэн. Эстония разделена на Northern и Southern Estonia, Латвия — на Latgale и Central & Western Latvia, Литва — на Samogitia, Aukštaitija, Dainava–Sudovia и Lithuania Minor, Албания — на Gheg и Tosk Albania по реке Шкумбин; в Италии Трентино — Альто-Адидже разделён на South Tyrol и Trentino, Эмилия-Романья — на Emilia и Romagna. Всего на карте 413 регионов и 47 стран.
 
+Обновление 5 декабря 2026: Cambridgeshire присоединён к East Anglia (Norfolk, Suffolk и Cambridgeshire). В Англии 23 региона, всего на карте 412 регионов и 47 стран.
+
 | Страна | Деление |
 | --- | --- |
 | Румыния | Sătmar și Maramureș, Bucovina, Moldova, Crișana, Transilvania, Banat, Oltenia, Muntenia, Dobrogea |
@@ -34,7 +36,7 @@
 | Франция | Nord, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
 | Германия | Baden, Württemberg, Franconia, Bavaria, Swabia, Rhineland, Westphalia; остальные 13 земель без изменений |
 | Великобритания (Шотландия) | Pictland, Alba, Strathclyde, Lothian, Galloway; Уэльс и Северная Ирландия без изменений |
-| Великобритания (Англия) | Sussex, Yorkshire, West Country, West Midlands, Birmingham, East Anglia, Northumbria, Lancashire (с Merseyside), East Midlands, Western Home Counties; остальные 14 церемониальных графств без изменений |
+| Великобритания (Англия) | Sussex, Yorkshire, West Country, West Midlands, Birmingham, East Anglia, Northumbria, Lancashire (с Merseyside), East Midlands, Western Home Counties; остальные 13 церемониальных графств без изменений |
 | Остров Мэн | Одна страна (коронное владение) |
 | Эстония | Northern Estonia, Southern Estonia |
 | Латвия | Latgale, Central & Western Latvia |
@@ -307,14 +309,14 @@ Strandzha и побережье объединены, поскольку оба 
 
 | Регион | Состав | Площадь | Население, середина 2025 |
 | --- | --- | --- | --- |
-| East Anglia | Norfolk и Suffolk | 9189 км² | 1 735 277 |
+| East Anglia | Norfolk, Suffolk и Cambridgeshire | 12 575 км² | 2 677 017 |
 | Northumbria | Cumbria и Northumberland | 11 831 км² | 847 625 |
 | Lancashire | Lancashire и Merseyside | 3726 км² | 3 094 867 |
 | East Midlands | Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire, Northamptonshire | 16 614 км² | 5 417 163 |
 | Western Home Counties | Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire, Hertfordshire | 10 257 км² | 5 909 709 |
 
 - Lancashire сохраняет идентификатор `GBR-ENG-LANCASHIRE` (новый `sourceId` — `ENG-LANCASHIRE`), поэтому повторное применение слоя его не трогает. Остальные 17 прежних идентификаторов графств удалены.
-- Durham, Tyne and Wear, Greater Manchester, Cambridgeshire, Essex и остальные графства не изменены. Northumbria — только Cumbria и Northumberland, как просил пользователь; исторически королевство включало и Durham с Tyne and Wear.
+- Cambridgeshire (с Peterborough) по просьбе пользователя присоединён к East Anglia отдельным шагом; на карте 412 регионов, в Англии 23. Durham, Tyne and Wear, Greater Manchester, Essex и остальные графства не изменены. Northumbria — только Cumbria и Northumberland, как просил пользователь; исторически королевство включало и Durham с Tyne and Wear.
 
 ## Остров Мэн
 

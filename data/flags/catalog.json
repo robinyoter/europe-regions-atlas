@@ -2833,23 +2833,6 @@
       "format": "png",
       "sha256": "fabbdef127c8d55f37604ceb775828de8defcae86edac38abadae1b9065c13a4"
     },
-    "GBR-ENG-CAMBRIDGESHIRE": {
-      "name": "Cambridgeshire",
-      "file": "flags/gb/GBR-ENG-CAMBRIDGESHIRE.png",
-      "variant": "Региональный флаг",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cambridgeshire_Flag.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Cambridgeshire_Flag.svg/1280px-Cambridgeshire_Flag.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "sourceName": "Wikimedia Commons",
-      "author": "Hogweard",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cambridgeshire_Flag.svg",
-      "retrieved": "2026-10-03",
-      "sourceUpdated": "2022-07-26T15:24:14Z",
-      "width": 1280,
-      "height": 768,
-      "format": "png",
-      "sha256": "6a7538657ae672c931b42a11804b19305e429e76264e62427d598a874e91a6fa"
-    },
     "GBR-ENG-CITY-OF-LONDON": {
       "name": "City of London",
       "file": "flags/gb/GBR-ENG-CITY-OF-LONDON.svg",

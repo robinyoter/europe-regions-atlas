@@ -2976,29 +2976,6 @@
       "perCapita": 70013,
       "populationYear": 2025
     },
-    "GBR-ENG-CAMBRIDGESHIRE": {
-      "value": 59991100000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.014952,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000031",
-        "E07000008",
-        "E07000009",
-        "E07000010",
-        "E07000011",
-        "E07000012"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 63702,
-      "populationYear": 2025
-    },
     "GBR-ENG-CITY-OF-LONDON": {
       "value": 160928700000,
       "year": 2025,
@@ -3086,7 +3063,7 @@
       "populationYear": 2024
     },
     "GBR-ENG-EAST-ANGLIA": {
-      "value": 77614000000,
+      "value": 137605100000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -3094,9 +3071,15 @@
         "imf",
         "ons-regional"
       ],
-      "share": 0.019344,
+      "share": 0.034296,
       "shareYear": 2024,
       "statisticalCodes": [
+        "E06000031",
+        "E07000008",
+        "E07000009",
+        "E07000010",
+        "E07000011",
+        "E07000012",
         "E07000143",
         "E07000144",
         "E07000145",
@@ -3111,7 +3094,7 @@
         "E07000245"
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 44727,
+      "perCapita": 51402,
       "populationYear": 2025
     },
     "GBR-ENG-EAST-MIDLANDS": {
