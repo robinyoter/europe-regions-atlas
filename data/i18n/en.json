@@ -394,7 +394,10 @@
   "Неофициальный флаг · выбран для карты": "Unofficial flag · chosen for the map",
   "Образец, предоставленный пользователем": "Design supplied by the atlas user",
   "Перерисовано для карты в SVG": "Redrawn as SVG for the map",
-  "Простая геометрическая композиция": "Simple geometric design"
+  "Простая геометрическая композиция": "Simple geometric design",
+  "Англия · историческая область (Norfolk, Suffolk и Cambridgeshire)": "England · historic region (Norfolk, Suffolk and Cambridgeshire)",
+  "Англия: East Anglia, Northumbria, East Midlands и Western Home Counties объединены из 17 церемониальных графств; Merseyside присоединён к Lancashire": "England: East Anglia, Northumbria, the East Midlands and the Western Home Counties are merged from 17 ceremonial counties; Merseyside joins Lancashire",
+  "Сумма церемониальных графств Norfolk, Suffolk и Cambridgeshire (местные органы власти, оценка ONS на середину 2025 года).": "Sum of the ceremonial counties of Norfolk, Suffolk and Cambridgeshire (local authorities, ONS mid-2025 estimates)."
  },
  "patterns": [
   [
@@ -490,8 +493,8 @@
    "; England: Sussex, Yorkshire, the West Country and the West Midlands are merged from 15 ceremonial counties; the West Midlands county is renamed Birmingham"
   ],
   [
-   "; Англия: East Anglia, Northumbria, East Midlands и Western Home Counties объединены из 16 церемониальных графств; Merseyside присоединён к Lancashire",
-   "; England: East Anglia, Northumbria, the East Midlands and the Western Home Counties are merged from 16 ceremonial counties; Merseyside joins Lancashire"
+   "; Англия: East Anglia, Northumbria, East Midlands и Western Home Counties объединены из 17 церемониальных графств; Merseyside присоединён к Lancashire",
+   "; England: East Anglia, Northumbria, the East Midlands and the Western Home Counties are merged from 17 ceremonial counties; Merseyside joins Lancashire"
   ],
   [
    "; Трентино — Альто-Адидже разделён на South Tyrol и Trentino, Эмилия-Романья — на Emilia и Romagna по провинциям \\(Eurostat GISCO LAU 2024\\)",

@@ -2269,16 +2269,18 @@
       "note": "Сумма местных органов власти метропольного графства West Midlands: Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall и Wolverhampton."
     },
     "GBR-ENG-EAST-ANGLIA": {
-      "value": 1735277,
+      "value": 2677017,
       "year": 2025,
       "referenceDate": "2025-06-30",
       "source": "ons",
       "definition": "Оценка обычного постоянного населения",
       "statisticalCodes": [
         "E10000020",
-        "E10000029"
+        "E10000029",
+        "E10000003",
+        "E06000031"
       ],
-      "note": "Сумма церемониальных графств Norfolk и Suffolk (местные органы власти, оценка ONS на середину 2025 года)."
+      "note": "Сумма церемониальных графств Norfolk, Suffolk и Cambridgeshire (местные органы власти, оценка ONS на середину 2025 года)."
     },
     "GBR-ENG-NORTHUMBRIA": {
       "value": 847625,
