@@ -52,10 +52,15 @@ export async function partition(country,masks){
   return result;
 }
 
+// A partial layout names the features it replaces: a group with a parent splits
+// that feature by masks; a group without one merges its whole member features.
+const memberOf=(layout,g,f)=>g.parent!==undefined?g.parent===f.properties[layout.parentField]:g.members.includes(f.properties[layout.memberField??'sourceId']);
+const replaced=(layout,f)=>layout.groups.some(g=>memberOf(layout,g,f));
+
 // A full layout is applied when the country has exactly its groups; a partial
-// one when its parents are gone and every group feature exists.
+// one when the features it replaces are gone and every group feature exists.
 export function isApplied(layout,features){
-  if(layout.partial)return !features.some(f=>layout.groups.some(g=>g.parent===f.properties[layout.parentField]))&&layout.groups.every(g=>features.some(f=>f.properties.id===`${layout.iso}-${g.key}`));
+  if(layout.partial)return !features.some(f=>replaced(layout,f))&&layout.groups.every(g=>features.some(f=>f.properties.id===`${layout.iso}-${g.key}`));
   return features.length===layout.groups.length&&features.every(f=>layout.groups.some(g=>g.key===f.properties.sourceId));
 }
 
@@ -68,8 +73,9 @@ export async function applyCustomRegions(regions,sources,population){
     if(isApplied(layout,all))continue;
     // A partial layout replaces only the features named as group parents;
     // the country's other features, identifiers and records stay unchanged.
-    const old=layout.partial?all.filter(f=>layout.groups.some(g=>g.parent===f.properties[layout.parentField])):all;
-    if(layout.partial&&new Set(layout.groups.map(g=>g.parent)).size!==old.length)throw Error(`${layout.iso}: partial parents`);
+    const old=layout.partial?all.filter(f=>replaced(layout,f)):all;
+    if(layout.partial&&layout.parentField&&new Set(layout.groups.map(g=>g.parent)).size!==old.length)throw Error(`${layout.iso}: partial parents`);
+    if(layout.partial&&!layout.parentField&&old.length!==layout.groups.reduce((n,g)=>n+g.members.length,0))throw Error(`${layout.iso}: partial members`);
     const source=sources.sources.find(s=>s.iso===layout.iso);
     let grouped;
     if(layout.nested){
@@ -100,10 +106,16 @@ export async function applyCustomRegions(regions,sources,population){
       grouped=await command(fc(input),'-dissolve key');
     }
     if(grouped.features.length!==layout.groups.length)throw Error(`${layout.iso}: region count`);
+    // Merged whole features keep the parent they all share, such as England.
+    const parent=g=>{
+      if(!layout.partial||layout.parentField)return {};
+      const members=old.filter(f=>memberOf(layout,g,f)),first=members[0].properties;
+      return first.parentCode&&members.every(f=>f.properties.parentCode===first.parentCode)?{parentCode:first.parentCode,parentName:first.parentName}:{};
+    };
     const replacement=grouped.features.map(f=>{
       const g=layout.groups.find(g=>g.key===f.properties.key);
       const id=`${layout.iso}-${g.key}`;
-      return {type:'Feature',id,properties:{id,name:g.name,country:source.country,countryCode:layout.iso,sourceLevel:layout.level,sourceYear:layout.year,sourceId:g.key,isoCode:null,...((g.description??layout.description)?{description:g.description??layout.description}:{}),...(layout.wholeCountry?{displayMode:'whole-country'}:{})},geometry:f.geometry};
+      return {type:'Feature',id,properties:{id,name:g.name,country:source.country,countryCode:layout.iso,...parent(g),sourceLevel:layout.level,sourceYear:layout.year,sourceId:g.key,isoCode:null,...((g.description??layout.description)?{description:g.description??layout.description}:{}),...(layout.wholeCountry?{displayMode:'whole-country'}:{})},geometry:f.geometry};
     });
     regions.features=regions.features.filter(f=>!old.includes(f)).concat(replacement);
     if(layout.partial){
@@ -123,7 +135,12 @@ export async function applyCustomRegions(regions,sources,population){
   }
   if(population){Object.assign(population.sources,statistics.sources);population.updated=statistics.updated??'2026-10-02';}
   sources.display.wholeCountries=[...new Set([...sources.display.wholeCountries,...layouts.filter(l=>l.wholeCountry).map(l=>l.iso)])];
-  sources.display.customRegions=Object.fromEntries(layouts.map(l=>[l.iso,{regions:l.groups.map(g=>g.name),note:l.source.note}]));
+  // A country may have several partial layouts; their regions and notes add up.
+  sources.display.customRegions={};
+  for(const l of layouts){
+    const own={regions:l.groups.map(g=>g.name),note:l.source.note},previous=sources.display.customRegions[l.iso];
+    sources.display.customRegions[l.iso]=previous?{regions:[...previous.regions,...own.regions],note:`${previous.note} ${own.note}`}:own;
+  }
   regions.features.sort((a,b)=>a.properties.id.localeCompare(b.properties.id));
 }
 

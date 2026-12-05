@@ -320,7 +320,21 @@
   "Исторический флаг Сербской Воеводины · 1848–1849": "Historical flag of the Serbian Vojvodina · 1848–1849",
   "Лобачев Владимир. Base: File:Recueil d'armoiries polonaises Подолье.jpg": "Vladimir Lobachev. Base: Commons file “Recueil d'armoiries polonaises” (Podolia)",
   "Областная администрация Харьковской области": "Kharkiv Oblast Administration",
-  "Условная пастельная заливка по выбору пользователя; исторический флаг всего выбранного региона не установлен.": "Nominal pastel fill chosen by the user; no historical flag has been set for the whole selected region."
+  "Условная пастельная заливка по выбору пользователя; исторический флаг всего выбранного региона не установлен.": "Nominal pastel fill chosen by the user; no historical flag has been set for the whole selected region.",
+  "Англия · историческое графство (East Sussex и West Sussex)": "England · historic county (East Sussex and West Sussex)",
+  "Англия · историческое графство (North, West и South Yorkshire, East Riding)": "England · historic county (North, West and South Yorkshire, East Riding)",
+  "Англия · Gloucestershire, Wiltshire и Dorset": "England · Gloucestershire, Wiltshire and Dorset",
+  "Сумма местных органов власти: East Sussex, Brighton and Hove и West Sussex.": "Sum of the local authorities: East Sussex, Brighton and Hove and West Sussex.",
+  "Сумма местных органов власти West Yorkshire, South Yorkshire, East Riding of Yorkshire, Kingston upon Hull, North Yorkshire, York, Middlesbrough и Redcar and Cleveland и части Stockton-on-Tees к югу от Tees (Thornaby, Ingleby Barwick, Yarm). Эта часть взята по её доле в населении округа на середину 2024 года — 29,7 % по малым статистическим участкам ONS (output areas).": "Sum of the local authorities of West Yorkshire, South Yorkshire, the East Riding of Yorkshire, Kingston upon Hull, North Yorkshire, York, Middlesbrough and Redcar and Cleveland, plus the part of Stockton-on-Tees south of the Tees (Thornaby, Ingleby Barwick, Yarm). That part is taken at its mid-2024 share of the borough's population: 29.7% by ONS output areas.",
+  "Сумма местных органов власти: Gloucestershire, South Gloucestershire, Wiltshire, Swindon, Dorset и Bournemouth, Christchurch and Poole.": "Sum of the local authorities: Gloucestershire, South Gloucestershire, Wiltshire, Swindon, Dorset and Bournemouth, Christchurch and Poole.",
+  "Англия: 48 церемониальных графств; Шотландия и Уэльс: объединённые контуры Ordnance Survey Boundary-Line (дата версии не указана, получено 02.10.2026). Северная Ирландия: CSO, 2019; Шотландия: 5 исторических областей из единиц Eurostat GISCO NUTS 3 2021; Англия: Sussex, Yorkshire, West Country и West Midlands объединены из 15 церемониальных графств; графство West Midlands названо Birmingham": "England: 48 ceremonial counties; Scotland and Wales: merged outlines from Ordnance Survey Boundary-Line (edition date not stated, retrieved 2 October 2026). Northern Ireland: CSO, 2019; Scotland: 5 historical regions from Eurostat GISCO NUTS 3 2021 units; England: Sussex, Yorkshire, the West Country and the West Midlands are merged from 15 ceremonial counties; the West Midlands county is renamed Birmingham",
+  "Англия · метропольное графство West Midlands": "England · West Midlands metropolitan county",
+  "Англия · Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire и Warwickshire": "England · Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire and Warwickshire",
+  "Сумма местных органов власти: Cheshire East, Cheshire West and Chester, Halton, Warrington, Shropshire, Telford and Wrekin, Staffordshire, Stoke-on-Trent, Herefordshire, Worcestershire и Warwickshire.": "Sum of the local authorities: Cheshire East, Cheshire West and Chester, Halton, Warrington, Shropshire, Telford and Wrekin, Staffordshire, Stoke-on-Trent, Herefordshire, Worcestershire and Warwickshire.",
+  "Сумма местных органов власти метропольного графства West Midlands: Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall и Wolverhampton.": "Sum of the local authorities of the West Midlands metropolitan county: Birmingham, Coventry, Dudley, Sandwell, Solihull, Walsall and Wolverhampton.",
+  "Флаг Уэссекса": "Flag of Wessex",
+  "Флаг Мерсии": "Flag of Mercia",
+  "Флаг города Бирмингем": "Flag of the City of Birmingham"
  },
  "patterns": [
   [
@@ -410,6 +424,10 @@
   [
    "Оценка: население регионов \\(NUTS 3\\) на 1 января (\\d{4}) года по Eurostat; регионы, которые пересекает граница исторической провинции \\(([^)]*)\\), разделены пропорционально населению муниципалитетов \\(Eurostat GISCO LAU 2024\\)\\. Муниципалитеты отнесены к провинциям целиком\\. Сумма провинций равна населению Финляндии\\.",
    "Estimate: population of regions (NUTS 3) on 1 January $1 from Eurostat; regions crossed by the border of the historical province ($2) are split in proportion to municipal population (Eurostat GISCO LAU 2024). Municipalities are assigned to provinces whole. Together the provinces equal the population of Finland."
+  ],
+  [
+   "; Англия: Sussex, Yorkshire, West Country и West Midlands объединены из 15 церемониальных графств; графство West Midlands названо Birmingham",
+   "; England: Sussex, Yorkshire, the West Country and the West Midlands are merged from 15 ceremonial counties; the West Midlands county is renamed Birmingham"
   ]
  ]
 }

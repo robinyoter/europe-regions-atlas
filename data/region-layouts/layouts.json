@@ -2473,7 +2473,7 @@
     "description": "Историческая область Шотландии",
     "source": {
       "text": "Шотландия: 5 исторических областей из единиц Eurostat GISCO NUTS 3 2021",
-      "note": "User-selected regions: Scotland is split into Pictland (Highlands, islands, Moray and Aberdeenshire), Alba (Fife, Angus, Perth, Stirling and Falkirk), Strathclyde (Glasgow, Lanarkshire, Renfrewshire, Dunbartonshire and Ayrshire), Lothian (Edinburgh, the Lothians and the Borders) and Galloway (Dumfries and Galloway), drawn from whole NUTS 3 2021 units inside the existing Scottish outline. England, Wales and Northern Ireland are unchanged.",
+      "note": "User-selected regions: Scotland is split into Pictland (Highlands, islands, Moray and Aberdeenshire), Alba (Fife, Angus, Perth, Stirling and Falkirk), Strathclyde (Glasgow, Lanarkshire, Renfrewshire, Dunbartonshire and Ayrshire), Lothian (Edinburgh, the Lothians and the Borders) and Galloway (Dumfries and Galloway), drawn from whole NUTS 3 2021 units inside the existing Scottish outline. Wales and Northern Ireland are unchanged.",
       "additional": {
         "country": "GBR",
         "source": "Eurostat GISCO NUTS 2021 — Scottish NUTS 3 units grouped into five historical regions",
@@ -2540,6 +2540,69 @@
         "members": [
           "UKM92"
         ]
+      }
+    ]
+  },
+  {
+    "iso": "GBR",
+    "partial": true,
+    "level": "GROUPED",
+    "year": "OS Boundary-Line edition",
+    "source": {
+      "text": "Англия: Sussex, Yorkshire, West Country и West Midlands объединены из 15 церемониальных графств; графство West Midlands названо Birmingham",
+      "note": "User-selected change: in England, East Sussex and West Sussex form Sussex; North, West and South Yorkshire and the East Riding of Yorkshire form Yorkshire; Gloucestershire, Wiltshire and Dorset form the West Country; Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire and Warwickshire form the West Midlands. The metropolitan county of the West Midlands is renamed Birmingham. The merged regions keep the outer boundaries of their ceremonial counties; the other English counties are unchanged."
+    },
+    "groups": [
+      {
+        "key": "ENG-BIRMINGHAM",
+        "name": "Birmingham",
+        "members": [
+          "West Midlands"
+        ],
+        "description": "Англия · метропольное графство West Midlands"
+      },
+      {
+        "key": "ENG-SUSSEX",
+        "name": "Sussex",
+        "members": [
+          "East Sussex",
+          "West Sussex"
+        ],
+        "description": "Англия · историческое графство (East Sussex и West Sussex)"
+      },
+      {
+        "key": "ENG-YORKSHIRE",
+        "name": "Yorkshire",
+        "members": [
+          "North Yorkshire",
+          "West Yorkshire",
+          "South Yorkshire",
+          "East Riding of Yorkshire"
+        ],
+        "description": "Англия · историческое графство (North, West и South Yorkshire, East Riding)"
+      },
+      {
+        "key": "ENG-WEST-COUNTRY",
+        "name": "West Country",
+        "members": [
+          "Gloucestershire",
+          "Wiltshire",
+          "Dorset"
+        ],
+        "description": "Англия · Gloucestershire, Wiltshire и Dorset"
+      },
+      {
+        "key": "ENG-WEST-MIDLANDS",
+        "name": "West Midlands",
+        "members": [
+          "Cheshire",
+          "Shropshire",
+          "Staffordshire",
+          "Herefordshire",
+          "Worcestershire",
+          "Warwickshire"
+        ],
+        "description": "Англия · Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire и Warwickshire"
       }
     ]
   },

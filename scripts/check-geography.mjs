@@ -6,8 +6,8 @@ import {assertEnglish} from './localize.mjs';
 const data=JSON.parse(await fs.readFile('public/data/regions.geojson','utf8'));
 const sources=JSON.parse(await fs.readFile('public/data/sources.json','utf8'));
 assertEnglish(data,'regions.geojson');assertEnglish(sources,'sources.json');
-assert.equal(data.features.length,428);
-assert.equal(new Set(data.features.map(f=>f.properties.id)).size,428);
+assert.equal(data.features.length,417);
+assert.equal(new Set(data.features.map(f=>f.properties.id)).size,417);
 assert.equal(sources.sources.length,46);
 for(const source of sources.sources)assert.equal(data.features.filter(f=>f.properties.countryCode===source.iso).length,source.units,source.iso);
 for(const f of data.features){
@@ -41,7 +41,7 @@ for(const [iso,points]of Object.entries({
 for(const point of [[33.522,44.60],[33.595,44.50],[33.538,44.777],[34.10,44.95],[34.157,44.501],[36.47,45.36]])contains(point,p=>p.id==='UKR-CRIMEA','Crimea '+point);
 for(const point of [[33.0,44.7],[34.5,44.0],[3.2,60.4]])assert.equal(hits(point).length,0,'Sea must not be selectable '+point);
 contains([19.04,47.5],p=>p.name==='Budapest','Budapest enclave');
-for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:26,DEU:20,SWE:5,GBR:55,DNK:6,FIN:9,NOR:5}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
+for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:26,DEU:20,SWE:5,GBR:44,DNK:6,FIN:9,NOR:5}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
 for(const [name,point]of [
   ['Bohemia',[14.421,50.088]],['Bohemia',[15.585,49.607]],['Moravia',[16.608,49.196]],['Moravia',[15.434,49.082]],
   ['Moravia',[15.590,49.396]],['Moravia',[16.468,49.758]],['Czech Silesia',[17.902,49.938]],['Czech Silesia',[17.205,50.229]],
@@ -116,7 +116,19 @@ for(const [id,point]of [
  ['GBR-SCT-STRATHCLYDE',[-4.567,55.944]],['GBR-SCT-LOTHIAN',[-3.188,55.953]],['GBR-SCT-LOTHIAN',[-3.522,55.886]],['GBR-SCT-LOTHIAN',[-2.781,55.956]],
  ['GBR-SCT-LOTHIAN',[-2.809,55.617]],['GBR-SCT-LOTHIAN',[-2.787,55.422]],['GBR-SCT-LOTHIAN',[-2.1,55.866]],['GBR-SCT-GALLOWAY',[-3.605,55.07]],
  ['GBR-SCT-GALLOWAY',[-5.027,54.904]],['GBR-SCT-GALLOWAY',[-4.05,54.836]],['GBR-ENG-NORTHUMBERLAND',[-2.0,55.6]],['GBR-ENG-CUMBRIA',[-2.935,54.892]],
+ // England: Sussex, Yorkshire, the West Country and the West Midlands merge whole ceremonial counties;
+ // Bristol stays separate and the West Midlands metropolitan county is Birmingham, an enclave of the West Midlands.
+ ['GBR-ENG-SUSSEX',[-0.137,50.823]],['GBR-ENG-SUSSEX',[-0.779,50.837]],['GBR-ENG-SUSSEX',[0.573,50.855]],['GBR-ENG-SUSSEX',[-0.184,51.112]],
+ ['GBR-ENG-YORKSHIRE',[-1.081,53.959]],['GBR-ENG-YORKSHIRE',[-1.549,53.801]],['GBR-ENG-YORKSHIRE',[-1.47,53.383]],['GBR-ENG-YORKSHIRE',[-0.336,53.744]],
+ ['GBR-ENG-YORKSHIRE',[-1.235,54.576]],['GBR-ENG-YORKSHIRE',[-1.293,54.545]],['GBR-ENG-YORKSHIRE',[-0.402,54.282]],['GBR-ENG-YORKSHIRE',[-2.08,54.24]],
+ ['GBR-ENG-WEST-COUNTRY',[-2.244,51.864]],['GBR-ENG-WEST-COUNTRY',[-2.078,51.9]],['GBR-ENG-WEST-COUNTRY',[-1.794,51.069]],['GBR-ENG-WEST-COUNTRY',[-1.78,51.558]],
+ ['GBR-ENG-WEST-COUNTRY',[-2.436,50.715]],['GBR-ENG-WEST-COUNTRY',[-1.88,50.72]],['GBR-ENG-BRISTOL',[-2.587,51.455]],['GBR-ENG-SOMERSET',[-2.36,51.381]],
+ ['GBR-ENG-WEST-MIDLANDS',[-2.891,53.191]],['GBR-ENG-WEST-MIDLANDS',[-2.597,53.39]],['GBR-ENG-WEST-MIDLANDS',[-2.753,52.708]],['GBR-ENG-WEST-MIDLANDS',[-2.18,53.003]],
+ ['GBR-ENG-WEST-MIDLANDS',[-2.715,52.056]],['GBR-ENG-WEST-MIDLANDS',[-2.221,52.192]],['GBR-ENG-WEST-MIDLANDS',[-1.584,52.282]],['GBR-ENG-WEST-MIDLANDS',[-1.83,52.681]],
+ ['GBR-ENG-BIRMINGHAM',[-1.898,52.479]],['GBR-ENG-BIRMINGHAM',[-1.512,52.407]],['GBR-ENG-BIRMINGHAM',[-2.128,52.586]],['GBR-ENG-BIRMINGHAM',[-1.776,52.411]],
 ])contains(point,p=>p.id===id,id+' '+point);
+for(const id of ['EAST-SUSSEX','WEST-SUSSEX','NORTH-YORKSHIRE','WEST-YORKSHIRE','SOUTH-YORKSHIRE','EAST-RIDING-OF-YORKSHIRE','GLOUCESTERSHIRE','WILTSHIRE','DORSET','CHESHIRE','SHROPSHIRE','STAFFORDSHIRE','HEREFORDSHIRE','WORCESTERSHIRE','WARWICKSHIRE'])assert.ok(!data.features.some(f=>f.properties.id==='GBR-ENG-'+id),id+' is merged');
+assert.equal(data.features.filter(f=>f.properties.parentCode==='GB-ENG').length,37,'England: 37 regions');
 // Sweden: Norrland, Svealand, Götaland (with Blekinge), Skåne and Gotland from whole län.
 for(const [id,point]of [
  ['SWE-NORRLAND',[20.263,63.826]],['SWE-NORRLAND',[22.155,65.584]],['SWE-NORRLAND',[20.225,67.856]],['SWE-NORRLAND',[14.636,63.179]],
@@ -170,4 +182,4 @@ const crimea=data.features.find(f=>f.properties.id==='UKR-CRIMEA');
 const crimeaArea=geoArea(crimea)*6371.0088**2;
 // Former bounds: Crimea 24,500–27,000 km² plus Sevastopol 750–1,000 km², land only.
 assert.ok(crimeaArea>25250&&crimeaArea<28000,'Crimea with Sevastopol must be land area, without territorial waters');
-console.log(JSON.stringify({regions:428,countries:46,checks:'English text, WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
+console.log(JSON.stringify({regions:417,countries:46,checks:'English text, WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
