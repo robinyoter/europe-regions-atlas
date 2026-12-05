@@ -2938,65 +2938,22 @@
     },
     "GBR-ENG-EAST-MIDLANDS": {
       "name": "East Midlands",
-      "file": "flags/gb/GBR-ENG-EAST-MIDLANDS.png",
-      "variant": "Флаг шести графств · создан для карты",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Derbyshire_flag.svg",
+      "file": "flags/gb/GBR-ENG-EAST-MIDLANDS.svg",
+      "variant": "Неофициальный флаг · выбран для карты",
+      "displayVariant": true,
+      "sourceUrl": "",
       "downloadUrl": null,
-      "sourceName": "Wikimedia Commons",
-      "author": "Авторы флагов графств; композиция для карты",
-      "license": "Public domain",
+      "sourceName": "Образец, предоставленный пользователем",
+      "author": "Перерисовано для карты в SVG",
+      "license": "Простая геометрическая композиция",
       "licenseUrl": "",
       "retrieved": "2026-12-05",
       "sourceUpdated": "2026-12-05T00:00:00Z",
-      "width": 1500,
-      "height": 900,
-      "format": "png",
-      "sha256": "92b195ec8a888f3c750fe9f38987ac0e8e9555c7340506ec0726130b348b455d",
-      "processing": "Неофициальный флаг создан для карты. Поле 3×2 из флагов шести графств, разделённых золотыми полосами: Дербишир, Ноттингемшир, Линкольншир (верхний ряд), Ратленд, Лестершир, Нортгемптоншир (нижний ряд).",
-      "components": [
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Derbyshire_flag.svg",
-          "author": "Dyfsunctional at English Wikipedia",
-          "license": "Public domain",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Derbyshire_flag.svg",
-          "sha256": "3e2f5b2e02f455f095ff771b8d7062030e41423b7b796a3e6b0d3eae21a875e1"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:County_Flag_of_Nottinghamshire.svg",
-          "author": "The Flag Institute",
-          "license": "Public domain",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:County_Flag_of_Nottinghamshire.svg",
-          "sha256": "d84c024568309e390eb5bed9f0453214b5a96d38ef00c3fed99fbd3000e74a69"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Lincolnshire.svg",
-          "author": "",
-          "license": "Public domain",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Lincolnshire.svg",
-          "sha256": "699f95fd8b7cfde10ab47ff2ed892741b136b541ff537793de1a091c00a2110d"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rutland_County_Flag.svg",
-          "author": "Hogweard",
-          "license": "Public domain",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rutland_County_Flag.svg",
-          "sha256": "aaecd1a3c4b6d7c7b7d0ff409502f867a4f25c76938a88ce19fa005df729f6ee"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Leicestershire.svg",
-          "author": "Hogweard",
-          "license": "Public domain",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Leicestershire.svg",
-          "sha256": "5f1a624209734aa9c39946c7272c503908dc7bf49738cb2af2a70aa7e4613226"
-        },
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Northamptonshire.svg",
-          "author": "Brady Ells & Ian Chadwick and The Flag Institute",
-          "license": "Public domain",
-          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Northamptonshire.svg",
-          "sha256": "eda816ba2f993347450fb7c274e0d88d3ab71a25e930c1b98c857bd686bd790b"
-        }
-      ]
+      "width": 927,
+      "height": 553,
+      "format": "svg",
+      "sha256": "f766545d99126bb79d84bc2da74e7851ca123f0ad337f4010afd06e52577c224",
+      "processing": "Флаг по образцу пользователя (data/flags/coat-sources/gb/east-midlands-user-reference.png): зелёное поле, золотой косой крест с синей и белой каймой. Перерисован в векторе по замерам образца: цвета #34aa32, #ffcd00, #3f84c7 и белый, наклон и ширина полос как у образца. Заменил прежнее полотнище из флагов шести графств."
     },
     "GBR-ENG-ESSEX": {
       "name": "Essex",
