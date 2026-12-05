@@ -390,7 +390,11 @@
   "Arvydas Každailis; Rolandas Rimkūnas; Fenn-O-maniC; композиция для карты": "Arvydas Každailis; Rolandas Rimkūnas; Fenn-O-maniC; composition for the map",
   "Флаги Дзукии и Сувалкии · создан для карты": "Flags of Dzūkija and Suvalkija · created for the map",
   "Исторический флаг Малой Литвы": "Historical flag of Lithuania Minor",
-  "Флаг Латвии · у региона нет общего флага": "Flag of Latvia · the region has no flag of its own"
+  "Флаг Латвии · у региона нет общего флага": "Flag of Latvia · the region has no flag of its own",
+  "Неофициальный флаг · выбран для карты": "Unofficial flag · chosen for the map",
+  "Образец, предоставленный пользователем": "Design supplied by the atlas user",
+  "Перерисовано для карты в SVG": "Redrawn as SVG for the map",
+  "Простая геометрическая композиция": "Simple geometric design"
  },
  "patterns": [
   [
