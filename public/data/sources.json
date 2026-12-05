@@ -4,7 +4,7 @@
   "sources": [
     {
       "iso": "ALB",
-      "country": "Албания",
+      "country": "Albania",
       "source": "Eurostat GISCO NUTS 2024, 1:1 million",
       "url": "commons.wikimedia.org/wiki/File",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
@@ -17,7 +17,7 @@
     },
     {
       "iso": "AND",
-      "country": "Андорра",
+      "country": "Andorra",
       "source": "geoBoundaries, Wikimedia Commons",
       "url": "upload.wikimedia.org/wikipedia/commons/c/c5/0_Andorra_parishes_all.svg",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/AND/ADM1/geoBoundaries-AND-ADM1.geojson",
@@ -30,7 +30,7 @@
     },
     {
       "iso": "AUT",
-      "country": "Австрия",
+      "country": "Austria",
       "source": "geoBoundaries, Federal Office for Metrology and Survey, Austria",
       "url": "www.bev.gv.at/portal/page?_pageid=713,2639317&_dad=portal&_schema=PORTAL",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/AUT/ADM1/geoBoundaries-AUT-ADM1.geojson",
@@ -42,7 +42,7 @@
     },
     {
       "iso": "BEL",
-      "country": "Бельгия",
+      "country": "Belgium",
       "source": "Eurostat GISCO NUTS 2024, 1:1 million",
       "url": "ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/nuts",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
@@ -54,7 +54,7 @@
     },
     {
       "iso": "BGR",
-      "country": "Болгария",
+      "country": "Bulgaria",
       "source": "Eurostat GISCO NUTS 2024 — administrative units merged into larger regions",
       "url": "commons.wikimedia.org/wiki/File",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
@@ -67,7 +67,7 @@
     },
     {
       "iso": "BIH",
-      "country": "Босния и Герцеговина",
+      "country": "Bosnia and Herzegovina",
       "source": "Wikimedia Commons",
       "url": "en.wikipedia.org/wiki/Political_divisions_of_Bosnia_and_Herzegovina",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/90a1d52/releaseData/gbOpen/BIH/ADM1/geoBoundaries-BIH-ADM1.geojson",
@@ -79,7 +79,7 @@
     },
     {
       "iso": "BLR",
-      "country": "Беларусь",
+      "country": "Belarus",
       "source": "geoBoundaries, CIESIN",
       "url": "sedac.ciesin.columbia.edu/data/collection/gpw-v3/maps/gallery/search?facets=region",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BLR/ADM1/geoBoundaries-BLR-ADM1.geojson",
@@ -91,7 +91,7 @@
     },
     {
       "iso": "CHE",
-      "country": "Швейцария",
+      "country": "Switzerland",
       "source": "Federal Office of Topography swisstopo",
       "url": "www.swisstopo.admin.ch/en/geodata/landscape/boundaries3d.html",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/CHE/ADM1/geoBoundaries-CHE-ADM1.geojson",
@@ -103,7 +103,7 @@
     },
     {
       "iso": "CYP",
-      "country": "Кипр",
+      "country": "Cyprus",
       "source": "Natural Earth 1:10m Admin 0 de facto map units; partition clipped to the existing Cyprus island land outline",
       "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/",
       "download": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries.geojson",
@@ -116,7 +116,7 @@
     },
     {
       "iso": "CZE",
-      "country": "Чехия",
+      "country": "Czechia",
       "source": "Hranice Čech, Moravy a Slezska — Moravská národní obec and Společnost pro Moravu a Slezsko; clipped to the existing modern country outline",
       "url": "https://hranice.moravy.eu/ke-stazeni.html",
       "download": "https://hranice.moravy.eu/data/CMS.kml",
@@ -129,7 +129,7 @@
     },
     {
       "iso": "DEU",
-      "country": "Германия",
+      "country": "Germany",
       "source": "geoBoundaries Germany ADM1 (BKG NUTS250) Länder; Baden-Württemberg split along municipalities (Eurostat GISCO LAU 2024) by the historical Baden–Württemberg border, Bavaria and North Rhine-Westphalia along Eurostat GISCO NUTS 2024 Regierungsbezirke",
       "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
@@ -142,8 +142,8 @@
     },
     {
       "iso": "DNK",
-      "country": "Дания",
-      "source": "Eurostat GISCO NUTS 2024, 1:1 million; Bornholm (NUTS 3 DK014) выделен из Hovedstaden",
+      "country": "Denmark",
+      "source": "Eurostat GISCO NUTS 2024, 1:1 million; Bornholm (NUTS 3 DK014) separated from Hovedstaden",
       "url": "webvectormaps.com/administrative-map-of-denmark-by-regions/",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
       "license": "Eurostat GISCO reuse conditions",
@@ -155,7 +155,7 @@
     },
     {
       "iso": "ESP",
-      "country": "Испания",
+      "country": "Spain",
       "source": "Instituto de Geografico Nacional",
       "url": "centrodedescargas.cnig.es/CentroDescargas/index.jsp",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ESP/ADM1/geoBoundaries-ESP-ADM1.geojson",
@@ -167,7 +167,7 @@
     },
     {
       "iso": "EST",
-      "country": "Эстония",
+      "country": "Estonia",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/EST/ADM1/geoBoundaries-EST-ADM1.geojson",
@@ -182,7 +182,7 @@
     },
     {
       "iso": "FIN",
-      "country": "Финляндия",
+      "country": "Finland",
       "source": "geoBoundaries Finland ADM1 (OpenStreetMap, Wambacher) country outline and Lapland region; interior split along municipalities (Eurostat GISCO LAU 2024) by historical provinces",
       "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
@@ -195,7 +195,7 @@
     },
     {
       "iso": "FRA",
-      "country": "Франция",
+      "country": "France",
       "source": "geoBoundaries France ADM1 (IGN Admin Express) regions; interior split along Eurostat GISCO NUTS 2024 NUTS 3 (départements)",
       "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
@@ -208,8 +208,8 @@
     },
     {
       "iso": "GBR",
-      "country": "Великобритания",
-      "source": "Англия: 48 церемониальных графств; Шотландия и Уэльс: объединённые контуры Ordnance Survey Boundary-Line (дата версии не указана, получено 02.10.2026). Северная Ирландия: CSO, 2019; Шотландия: 5 исторических областей из единиц Eurostat GISCO NUTS 3 2021",
+      "country": "United Kingdom",
+      "source": "England: 48 ceremonial counties; Scotland and Wales: merged outlines from Ordnance Survey Boundary-Line (edition date not stated, retrieved 2 October 2026). Northern Ireland: CSO, 2019; Scotland: 5 historical regions from Eurostat GISCO NUTS 3 2021 units",
       "url": "ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/nuts",
       "download": "https://docs.os.uk/os-downloads/products/areas-and-zones-portfolio/boundary-line/boundary-line-downloads",
       "license": "OS: Open Government Licence v3.0; © Crown copyright and database right 2026. CSO: CC BY 4.0",
@@ -220,7 +220,7 @@
     },
     {
       "iso": "GRC",
-      "country": "Греция",
+      "country": "Greece",
       "source": "EuroGeoGraphics, Regional IM Working Group - Europe",
       "url": "data.humdata.org/dataset/gree",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/GRC/ADM2/geoBoundaries-GRC-ADM2.geojson",
@@ -232,7 +232,7 @@
     },
     {
       "iso": "HRV",
-      "country": "Хорватия",
+      "country": "Croatia",
       "source": "geoBoundaries gbOpen Croatia — counties dissolved into the five regions of the supplied reference",
       "url": "https://www.geoboundaries.org/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/HRV/ADM1/geoBoundaries-HRV-ADM1.geojson",
@@ -245,7 +245,7 @@
     },
     {
       "iso": "HUN",
-      "country": "Венгрия",
+      "country": "Hungary",
       "source": "Eurostat GISCO NUTS 2024 — administrative units merged into larger regions",
       "url": "https://www.ksh.hu/regionalatlas_regions",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
@@ -258,7 +258,7 @@
     },
     {
       "iso": "IRL",
-      "country": "Ирландия",
+      "country": "Ireland",
       "source": "Central Statistics Office, Ireland — county boundaries grouped into historical provinces; Ulster: Donegal, Cavan, Monaghan only",
       "url": "https://geojson.cso.ie/",
       "download": "https://cdn.cso.ie/static/map/en/ie_county_31_2019.json",
@@ -271,7 +271,7 @@
     },
     {
       "iso": "ISL",
-      "country": "Исландия",
+      "country": "Iceland",
       "source": "National Land Survey of Iceland — IS 50V, 24 September 2026; 61 municipal polygons dissolved into one country feature",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://gis.lmi.is/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=IS_50V:mork_sveitarf_svaedi&outputFormat=application/json&srsName=EPSG:4326",
@@ -284,7 +284,7 @@
     },
     {
       "iso": "ITA",
-      "country": "Италия",
+      "country": "Italy",
       "source": "ISTAT, National Institute of Statistics",
       "url": "www.istat.it/it/archivio/222527",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ITA/ADM2/geoBoundaries-ITA-ADM2.geojson",
@@ -296,7 +296,7 @@
     },
     {
       "iso": "LIE",
-      "country": "Лихтенштейн",
+      "country": "Liechtenstein",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LIE/ADM1/geoBoundaries-LIE-ADM1.geojson",
@@ -309,7 +309,7 @@
     },
     {
       "iso": "LTU",
-      "country": "Литва",
+      "country": "Lithuania",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LTU/ADM1/geoBoundaries-LTU-ADM1.geojson",
@@ -324,7 +324,7 @@
     },
     {
       "iso": "LUX",
-      "country": "Люксембург",
+      "country": "Luxembourg",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LUX/ADM1/geoBoundaries-LUX-ADM1.geojson",
@@ -339,7 +339,7 @@
     },
     {
       "iso": "LVA",
-      "country": "Латвия",
+      "country": "Latvia",
       "source": "Geoportal of Latvia",
       "url": "geolatvija.lv/geo/p/658",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/LVA/ADM1/geoBoundaries-LVA-ADM1.geojson",
@@ -354,7 +354,7 @@
     },
     {
       "iso": "MCO",
-      "country": "Монако",
+      "country": "Monaco",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MCO/ADM1/geoBoundaries-MCO-ADM1.geojson",
@@ -366,7 +366,7 @@
     },
     {
       "iso": "MDA",
-      "country": "Молдова",
+      "country": "Moldova",
       "source": "UNHCR, OCHA FISS",
       "url": "data.humdata.org/dataset/moldova-administrative-level-0-1-boundaries",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MDA/ADM1/geoBoundaries-MDA-ADM1.geojson",
@@ -379,7 +379,7 @@
     },
     {
       "iso": "MKD",
-      "country": "Северная Македония",
+      "country": "North Macedonia",
       "source": "EuroGeographics and NTES (Nomenclature of Territorial Units for Statistics - Republic of Macedonia State Statistical Office), Regional IM Working Group - Europe",
       "url": "data.humdata.org/dataset/fyrom-administrative-levels-1-4-from-eurogeographics-and-ntes",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MKD/ADM1/geoBoundaries-MKD-ADM1.geojson",
@@ -394,7 +394,7 @@
     },
     {
       "iso": "MLT",
-      "country": "Мальта",
+      "country": "Malta",
       "source": "Research Innovation Unit Malta — six administrative regions dissolved into one country feature",
       "url": "https://riu.gov.mt/malta-local-and-regional-lau2/",
       "download": "https://services-eu1.arcgis.com/IR9ryIcXWG5koVHs/ArcGIS/rest/services/Malta_LAU2/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
@@ -407,7 +407,7 @@
     },
     {
       "iso": "MNE",
-      "country": "Черногория",
+      "country": "Montenegro",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/MNE/ADM1/geoBoundaries-MNE-ADM1.geojson",
@@ -422,7 +422,7 @@
     },
     {
       "iso": "NLD",
-      "country": "Нидерланды",
+      "country": "Netherlands",
       "source": "National Georegister",
       "url": "nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/metadata/208bc283-7c66-4ce7-8ad3-1cf3e8933fb5?tab=relations",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/NLD/ADM1/geoBoundaries-NLD-ADM1.geojson",
@@ -434,7 +434,7 @@
     },
     {
       "iso": "NOR",
-      "country": "Норвегия",
+      "country": "Norway",
       "source": "Kartverket / Geonorge — 15 fylker dissolved into five historical regions; coast from geoBoundaries",
       "url": "kartkatalog.geonorge.no/metadata/administrative-enheter-fylker/6093c8a8-fa80-11e6-bc64-92361f002671",
       "download": "https://testnedlasting.geonorge.no/geonorge/Basisdata/Fylker/GeoJSON/Basisdata_0000_Norge_4258_Fylker_GeoJSON.zip",
@@ -447,7 +447,7 @@
     },
     {
       "iso": "POL",
-      "country": "Польша",
+      "country": "Poland",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/POL/ADM1/geoBoundaries-POL-ADM1.geojson",
@@ -459,7 +459,7 @@
     },
     {
       "iso": "PRT",
-      "country": "Португалия",
+      "country": "Portugal",
       "source": "geoBoundaries Portugal districts; Setúbal split by Eurostat GISCO NUTS 2024 Península de Setúbal and Alentejo Litoral masks",
       "url": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
@@ -472,7 +472,7 @@
     },
     {
       "iso": "ROU",
-      "country": "Румыния",
+      "country": "Romania",
       "source": "RoHGIS — Andrei Nacu and Cezar Buterez: counties 1929–1938 (reference 1930), grouped into historical regions; clipped to the existing modern country outline",
       "url": "https://rohgis.ro/judete_plasi_1930/",
       "download": "https://geo-spatial.org/vechi/file_download/29579",
@@ -485,7 +485,7 @@
     },
     {
       "iso": "RUS",
-      "country": "Россия",
+      "country": "Russia",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1.geojson",
@@ -497,7 +497,7 @@
     },
     {
       "iso": "SMR",
-      "country": "Сан-Марино",
+      "country": "San Marino",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SMR/ADM1/geoBoundaries-SMR-ADM1.geojson",
@@ -510,7 +510,7 @@
     },
     {
       "iso": "SRB",
-      "country": "Сербия",
+      "country": "Serbia",
       "source": "Eurostat GISCO NUTS 2024 — administrative units merged into larger regions",
       "url": "https://www.stat.gov.rs/en-us/oblasti/nacionalni-racuni/regionalni-podaci/",
       "download": "https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson",
@@ -523,7 +523,7 @@
     },
     {
       "iso": "SVK",
-      "country": "Словакия",
+      "country": "Slovakia",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SVK/ADM1/geoBoundaries-SVK-ADM1.geojson",
@@ -535,7 +535,7 @@
     },
     {
       "iso": "SVN",
-      "country": "Словения",
+      "country": "Slovenia",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SVN/ADM2/geoBoundaries-SVN-ADM2.geojson",
@@ -550,7 +550,7 @@
     },
     {
       "iso": "SWE",
-      "country": "Швеция",
+      "country": "Sweden",
       "source": "geoBoundaries, Erik Frohne — 21 län dissolved into five regions",
       "url": "upload.wikimedia.org/wikipedia/commons/3/31/Sweden_Uppsala_location_map.svg",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/SWE/ADM1/geoBoundaries-SWE-ADM1.geojson",
@@ -563,7 +563,7 @@
     },
     {
       "iso": "UKR",
-      "country": "Украина",
+      "country": "Ukraine",
       "source": "geoBoundaries gbOpen Ukraine ADM1 (OpenStreetMap, Wambacher) — oblasts dissolved into historical regions",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/UKR/ADM1/geoBoundaries-UKR-ADM1.geojson",
@@ -576,7 +576,7 @@
     },
     {
       "iso": "VAT",
-      "country": "Ватикан",
+      "country": "Vatican City",
       "source": "geoBoundaries, Wikimedia Commons",
       "url": "commons.wikimedia.org/wiki/File",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/VAT/ADM0/geoBoundaries-VAT-ADM0.geojson",
@@ -588,7 +588,7 @@
     },
     {
       "iso": "XKX",
-      "country": "Косово",
+      "country": "Kosovo",
       "source": "OpenStreetMap, Wambacher",
       "url": "wambachers-osm.website/boundaries/",
       "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/XKX/ADM2/geoBoundaries-XKX-ADM2.geojson",
@@ -708,7 +708,7 @@
       },
       "MLT": {
         "regions": [
-          "Мальта"
+          "Malta"
         ],
         "note": "Malta, Gozo, Comino and smaller islands form one selectable region; internal boundaries removed."
       },
@@ -726,38 +726,38 @@
       },
       "CYP": {
         "regions": [
-          "Республика Кипр",
-          "Северный Кипр"
+          "Republic of Cyprus",
+          "Northern Cyprus"
         ],
         "note": "Exactly two selectable areas. Northern Cyprus includes the Kokkina/Erenköy enclave. UN buffer-zone and British base polygons are grouped with the southern cartographic area to avoid additional selectable regions; this grouping does not represent their sovereignty. The dividing line is generalized at Natural Earth 1:10m source scale."
       },
       "ISL": {
         "regions": [
-          "Исландия"
+          "Iceland"
         ],
         "note": "Iceland and offshore islands form one selectable region; internal municipal boundaries removed."
       },
       "ALB": {
         "regions": [
-          "Албания"
+          "Albania"
         ],
         "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
       },
       "AND": {
         "regions": [
-          "Андорра"
+          "Andorra"
         ],
         "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
       },
       "LIE": {
         "regions": [
-          "Лихтенштейн"
+          "Liechtenstein"
         ],
         "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
       },
       "SMR": {
         "regions": [
-          "Сан-Марино"
+          "San Marino"
         ],
         "note": "One country region; existing administrative polygons dissolved without replacing the national outline."
       },

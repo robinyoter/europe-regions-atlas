@@ -9,7 +9,7 @@ import { Compass, Info, LocateFixed, Minus, Plus, X, Maximize2 } from "lucide-re
 type Properties = { id:string; name:string; country:string; countryCode:string; sourceLevel:string; sourceYear:string; sourceId:string|null; isoCode:string|null; parentName?:string; description?:string };
 type Bounds = [[number,number],[number,number]];
 type Region = { properties:Properties; bounds:Bounds|null; point:[number,number]; area:number; paths:string[] };
-const regionContext=(region:Region)=>region.properties.description?`${region.properties.country} · ${region.properties.description}`:region.properties.sourceLevel==='ADM0'?'Страна · единый регион':region.properties.parentName?`${region.properties.country} · ${region.properties.parentName}`:region.properties.country;
+const regionContext=(region:Region)=>region.properties.description?`${region.properties.country} · ${region.properties.description}`:region.properties.sourceLevel==='ADM0'?'Country · single region':region.properties.parentName?`${region.properties.country} · ${region.properties.parentName}`:region.properties.country;
 type Source = { iso:string; country:string; source:string; download:string; license:string; year:string; level:string; units:number };
 type Coastline = { source:string; url:string; license:string; licenseText:string; attribution:string };
 // The light site ships only level 0 inline; higher levels arrive in chunks by area.
@@ -22,17 +22,17 @@ type Part = { name:string; value:number; control:'ukraine'|'occupied'; basis:str
 type Population = { value:number; year:number; referenceDate?:string; source:string; definition:string; coverage?:'partial'|'approximate'; note?:string; parts?:Part[] };
 type PopulationSource = { name:string; url:string; originalUrl?:string; mirrorUrl?:string; supportingUrl?:string; supportingName?:string };
 type PopulationData = { records:Record<string,Population>; sources:Record<string,PopulationSource> };
-type Flag = { name:string; image:string; mapImage?:string; tiers?:[number,string][]; aspect?:number; variant:string; displayVariant?:boolean; sourceUrl:string; sourceName:string; author:string; license:string; licenseUrl:string; referenceUrl?:string; components?:{sourceUrl:string;author:string;license:string;licenseUrl:string}[] };
-type FlagData = { updated:string; description:string; records:Record<string,Flag>; colors?:Record<string,{name:string;color:string;note:string}> };
+type Flag = { name:string; image:string; mapImage?:string; tiers?:[number,string][]; aspect?:number; variant?:string; displayVariant?:boolean; sourceUrl:string; sourceName:string; author:string; license:string; licenseUrl:string; referenceUrl?:string; components?:{sourceUrl:string;author:string;license:string;licenseUrl:string}[] };
+type FlagData = { updated:string; records:Record<string,Flag>; colors?:Record<string,{name:string;color:string;note:string}> };
 type FlagLayout = { key:string; flag:Flag; bounds:Bounds };
 const flagKey=(region:Region)=>region.properties.isoCode&&/^[A-Z]{2}-[A-Z0-9]+$/.test(region.properties.isoCode)?region.properties.isoCode:region.properties.id;
 const flagPatternId=(prefix:string,key:string)=>`${prefix}-flag-${key}`;
 // Most detailed path already loaded at or below the requested level.
 const pathAt=(paths:string[],level:number)=>{for(let l=level;l>=0;l--)if(paths[l])return paths[l];return '';};
 const levelFor=(k:number)=>k<2.4?0:k<7?1:k<20?2:3;
-// Russian noun form for a count: 1 регион, 2 региона, 5 регионов.
-const plural=(n:number,[one,few,many]:[string,string,string])=>n%10===1&&n%100!==11?one:n%10>=2&&n%10<=4&&(n%100<12||n%100>14)?few:many;
-const REGION_FORMS:[string,string,string]=['регион','региона','регионов'];
+// English noun form for a count: 1 region, 2 regions.
+const plural=(n:number,[one,many]:[string,string])=>n===1?one:many;
+const REGION_FORMS:[string,string]=['region','regions'];
 // Smallest texture that covers the requested width; the largest one otherwise.
 const tierFor=(flag:Flag,width:number)=>{const tiers=flag.tiers??[];const i=tiers.findIndex(([w])=>w>=width*.9);return i<0?tiers.length-1:i;};
 const flagTexture=(flag:Flag,tier:number)=>flag.tiers?.length?flag.tiers[Math.min(tier,flag.tiers.length-1)][1]:flag.mapImage??flag.image;
@@ -44,75 +44,90 @@ const FlagPaintDefs=memo(function FlagPaintDefs({layouts,prefix,tiers}:{layouts:
     <image href={flagTexture(flag,tiers[key]??0)} width={x1-x0} height={y1-y0} preserveAspectRatio="xMidYMid slice"/>
   </pattern>)}</defs>;
 });
-const populationFormat=new Intl.NumberFormat('ru-RU');
+const populationFormat=new Intl.NumberFormat('en-GB');
+// Wartime parts with their basis, dates and sources; shown in the notes section.
 function ValueParts({parts,format,sources}:{parts:Part[];format:(value:number)=>string;sources?:Record<string,PopulationSource>}){
   return <ul className="value-parts">{parts.map(part=>{const source=part.source?sources?.[part.source]:undefined;return <li key={part.name} data-control={part.control}>
     <span className="value-part-name">{part.name}</span><b>{format(part.value)}</b>
     <small>{part.asOf&&`${part.asOf} · `}{part.basis}{source&&<> · <a href={source.url} target="_blank" rel="noreferrer">{source.name} ↗</a></>}</small>
   </li>;})}</ul>;
 }
-const dateFormat=new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const dateFormat=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
 function PopulationInfo({id,data,detail=false}:{id:string;data:PopulationData|null;detail?:boolean}){
-  const p=data?.records[id],source=p&&data?.sources[p.source];
-  if(!p)return <div className="population-info population-unavailable">Данные о населении недоступны</div>;
+  const p=data?.records[id];
+  if(!p)return <div className="population-info population-unavailable">Population data unavailable</div>;
   return <div className={`population-info${detail?' population-detail':''}`} data-population-year={p.year} data-coverage={p.coverage??'complete'}>
-    <span className="population-label">{p.coverage==='partial'?'Население · частичный охват':p.coverage==='approximate'?'Население · оценка':'Население'}</span>
-    <div className="population-value">{populationFormat.format(p.value)} <small>чел.</small></div>
-    <span className="population-date">{p.year} год{detail&&p.referenceDate?` · ${dateFormat.format(new Date(p.referenceDate+'T00:00:00Z'))}`:''}{p.year<2024?' · более ранние данные':''}</span>
-    {p.coverage==='approximate'&&<span className="population-coverage">Статистические границы могут отличаться</span>}
-    {detail?<>
-      <p className="population-definition">{p.definition}</p>
-      {p.parts&&<ValueParts parts={p.parts} format={v=>`${populationFormat.format(v)} чел.`} sources={data!.sources}/>}
-      {p.note&&<p className="population-note">{p.note}</p>}
-      {source&&(p.source==='eurostat'?<span className="population-source-name">Eurostat</span>:<a className="population-source" href={source.url} target="_blank" rel="noreferrer">{source.name} ↗</a>)}
-      {source?.originalUrl&&<a className="population-original" href={source.originalUrl} target="_blank" rel="noreferrer">Исходная таблица ↗</a>}
-      {source?.mirrorUrl&&<a className="population-original" href={source.mirrorUrl} target="_blank" rel="noreferrer">Копия таблицы ↗</a>}
-      {source?.supportingUrl&&<a className="population-original" href={source.supportingUrl} target="_blank" rel="noreferrer">{source.supportingName??'Дополнительные данные'} ↗</a>}
-    </>:source&&<span className="population-source-caption">{source.name}</span>}
+    <span className="population-label">{p.coverage==='partial'?'Population · partial coverage':p.coverage==='approximate'?'Population · estimate':'Population'}</span>
+    <div className="population-value">{populationFormat.format(p.value)} <small>people</small></div>
+    <span className="population-date">{detail&&p.referenceDate?dateFormat.format(new Date(p.referenceDate+'T00:00:00Z')):p.year}{p.year<2024?' · earlier data':''}</span>
   </div>;
 }
 type Gdp = { value:number|null; perCapita?:number; year:number; method:'national'|'share'|'estimate'|'none'; sources:string[]; share?:number; shareYear?:number; coverage?:'approximate'; note?:string; populationYear?:number; parts?:Part[] };
 type GdpData = { year:number; description:string; records:Record<string,Gdp>; sources:Record<string,PopulationSource> };
-const moneyFormat=(digits:number)=>new Intl.NumberFormat('ru-RU',{maximumFractionDigits:digits,minimumFractionDigits:digits});
-// 1,23 трлн $ · 45,6 млрд $ · 812 млн $
+const moneyFormat=(digits:number)=>new Intl.NumberFormat('en-GB',{maximumFractionDigits:digits,minimumFractionDigits:digits});
+// $1.23T · $45.6B · $812M
 function formatMoney(value:number){
-  const [unit,divisor]=value>=1e12?['трлн',1e12]:value>=1e9?['млрд',1e9]:['млн',1e6];
+  const [unit,divisor]=value>=1e12?['T',1e12]:value>=1e9?['B',1e9]:['M',1e6];
   const v=value/divisor;
-  return `${moneyFormat(v<10?2:v<100?1:0).format(v)} ${unit} $`;
+  return `$${moneyFormat(v<10?2:v<100?1:0).format(v)}${unit}`;
 }
-const shareFormat=new Intl.NumberFormat('ru-RU',{style:'percent',maximumFractionDigits:2,minimumFractionDigits:1});
+const shareFormat=new Intl.NumberFormat('en-GB',{style:'percent',maximumFractionDigits:2,minimumFractionDigits:1});
+const gdpShare=(g:Gdp)=>g.method==='share'&&g.share!==undefined&&g.share<.9999?`${shareFormat.format(g.share)} of national GDP`:g.method==='national'?'National GDP, IMF':'';
 function GdpInfo({id,data,detail=false}:{id:string;data:GdpData|null;detail?:boolean}){
   const g=data?.records[id];
   if(!g)return null;
-  const label=`ВВП ${g.year}${g.coverage==='approximate'||g.method==='estimate'?' · оценка':''}`;
-  if(g.value===null)return <div className={`population-info gdp-info${detail?' population-detail gdp-detail':''}`} data-gdp="none">
+  const label=`GDP ${g.year}${g.coverage==='approximate'||g.method==='estimate'?' · estimate':''}`;
+  const className=`population-info gdp-info${detail?' population-detail gdp-detail':''}`;
+  if(g.value===null)return <div className={className} data-gdp="none">
     <span className="population-label">{label}</span>
-    <div className="gdp-none">Не рассчитывается</div>
-    {detail&&g.note&&<p className="population-note">{g.note}</p>}
+    <div className="gdp-none">Not calculated</div>
   </div>;
-  const share=g.method==='share'&&g.share!==undefined&&g.share<.9999?`${shareFormat.format(g.share)} ВВП страны · данные ${g.shareYear} года`:g.method==='national'?'ВВП страны по МВФ':'';
-  return <div className={`population-info gdp-info${detail?' population-detail gdp-detail':''}`} data-gdp-method={g.method} data-coverage={g.coverage??'complete'}>
-    <span className="population-label">{label} · номинал, доллары США</span>
+  const share=gdpShare(g);
+  return <div className={className} data-gdp-method={g.method} data-coverage={g.coverage??'complete'}>
+    <span className="population-label">{label} · nominal US$</span>
     <div className="population-value">{formatMoney(g.value)}</div>
-    {g.perCapita!==undefined&&<div className="gdp-per-capita">{populationFormat.format(g.perCapita)} $ <small>на душу населения</small></div>}
-    {detail?<>
-      {share&&<span className="population-date">{share}</span>}
-      {g.populationYear&&g.populationYear!==g.year&&<span className="population-date">На душу — по населению {g.populationYear} года</span>}
-      {g.parts&&<ValueParts parts={g.parts} format={formatMoney}/>}
-      {g.note&&<p className="population-note">{g.note}</p>}
-      {g.sources.map(key=>{const s=data!.sources[key];return s?<a key={key} className="population-original" href={s.url} target="_blank" rel="noreferrer">{s.name} ↗</a>:null;})}
-    </>:share&&<span className="population-source-caption">{share}</span>}
+    {g.perCapita!==undefined&&<div className="gdp-per-capita">${populationFormat.format(g.perCapita)} <small>per capita</small></div>}
+    {share&&<span className="population-date">{share}</span>}
   </div>;
+}
+const external={target:'_blank',rel:'noreferrer'};
+// Definitions, notes, wartime parts and source links stay out of the way until opened.
+function RegionNotes({id,population,gdp}:{id:string;population:PopulationData|null;gdp:GdpData|null}){
+  const p=population?.records[id],source=p&&population!.sources[p.source],g=gdp?.records[id];
+  if(!p&&!g)return null;
+  return <details className="region-notes">
+    <summary>Notes and sources</summary>
+    {p&&<section className="region-notes-population">
+      <h3>Population</h3>
+      <p>{p.definition}</p>
+      {p.coverage==='approximate'&&<p>Statistical boundaries may differ from the region shown.</p>}
+      {p.parts&&<ValueParts parts={p.parts} format={v=>`${populationFormat.format(v)} people`} sources={population!.sources}/>}
+      {p.note&&<p>{p.note}</p>}
+      <ul className="note-links">
+        {source&&<li>{p.source==='eurostat'?<span>{source.name}</span>:<a href={source.url} {...external}>{source.name} ↗</a>}</li>}
+        {source?.originalUrl&&<li><a href={source.originalUrl} {...external}>Original table ↗</a></li>}
+        {source?.mirrorUrl&&<li><a href={source.mirrorUrl} {...external}>Copy of the table ↗</a></li>}
+        {source?.supportingUrl&&<li><a href={source.supportingUrl} {...external}>{source.supportingName??'Additional data'} ↗</a></li>}
+      </ul>
+    </section>}
+    {g&&<section className="region-notes-gdp">
+      <h3>GDP</h3>
+      {g.populationYear&&g.populationYear!==g.year&&g.value!==null&&<p>Per capita uses the {g.populationYear} population.</p>}
+      {g.parts&&<ValueParts parts={g.parts} format={formatMoney}/>}
+      {g.note&&<p>{g.note}</p>}
+      <ul className="note-links">{g.sources.map(key=>{const s=gdp!.sources[key];return s?<li key={key}><a href={s.url} {...external}>{s.name} ↗</a></li>:null;})}</ul>
+    </section>}
+  </details>;
 }
 type MapApi = { focus:(region:Region)=>Promise<void>; scale:(factor:number)=>void; reset:()=>void };
 const W=1200,H=920;
 const labels:[string,number,number][]=[
-  ["ИСЛАНДИЯ",-19,65],["НОРВЕГИЯ",10,63],["ШВЕЦИЯ",16,62],["ФИНЛЯНДИЯ",27,64],
-  ["ВЕЛИКОБРИТАНИЯ",-3,54.5],["ИРЛАНДИЯ",-8,53],["ФРАНЦИЯ",2.6,46.5],
-  ["ИСПАНИЯ",-3.7,40.3],["ПОРТУГАЛИЯ",-8,39.5],["ГЕРМАНИЯ",10.3,51.1],
-  ["ПОЛЬША",19.4,52],["УКРАИНА",31,49],["БЕЛАРУСЬ",28,53.3],["ИТАЛИЯ",12.6,42.3],
-  ["РУМЫНИЯ",25,45.7],["ГРЕЦИЯ",23,38.5],["РОССИЯ",45,59],
-  ["ЧЕХИЯ",15,49.8],["АВСТРИЯ",14,47.5],["ВЕНГРИЯ",19.3,47],["БОЛГАРИЯ",25.3,42.8],["ДАНИЯ",9.5,56.3]
+  ["ICELAND",-19,65],["NORWAY",10,63],["SWEDEN",16,62],["FINLAND",27,64],
+  ["UNITED KINGDOM",-3,54.5],["IRELAND",-8,53],["FRANCE",2.6,46.5],
+  ["SPAIN",-3.7,40.3],["PORTUGAL",-8,39.5],["GERMANY",10.3,51.1],
+  ["POLAND",19.4,52],["UKRAINE",31,49],["BELARUS",28,53.3],["ITALY",12.6,42.3],
+  ["ROMANIA",25,45.7],["GREECE",23,38.5],["RUSSIA",45,59],
+  ["CZECHIA",15,49.8],["AUSTRIA",14,47.5],["HUNGARY",19.3,47],["BULGARIA",25.3,42.8],["DENMARK",9.5,56.3]
 ];
 
 export default function Atlas(){
@@ -272,7 +287,7 @@ export default function Atlas(){
     if(!context?.registerTool)return;
     const lifecycle=new AbortController();
     const tools:Tool[]=[{
-      name:'select_region',title:'Выбрать регион',description:'Выбрать административный регион по идентификатору и приблизить карту.',
+      name:'select_region',title:'Select region',description:'Select an administrative region by its identifier and zoom the map to it.',
       inputSchema:{type:'object',properties:{regionId:{type:'string'}},required:['regionId'],additionalProperties:false},annotations:{readOnlyHint:false},
       execute:async input=>{
         if(!input||typeof input!=='object'||Object.keys(input).length!==1||!('regionId'in input)||typeof input.regionId!=='string')throw Error('Expected regionId string');
@@ -282,7 +297,7 @@ export default function Atlas(){
         return {id:region.properties.id,name:region.properties.name,country:region.properties.country};
       }
     },{
-      name:'reset_map',title:'Показать Европу',description:'Вернуть общий вид Европы и снять выбор региона.',
+      name:'reset_map',title:'Show Europe',description:'Return to the overview of Europe and clear the selected region.',
       inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:false},
       execute:async input=>{
         if(!input||typeof input!=='object'||Object.keys(input).length!==0)throw Error('Expected empty object');
@@ -317,14 +332,14 @@ export default function Atlas(){
 
   return <main className="atlas-shell">
     <header className="atlas-header">
-      <div className="brand"><span className="brand-icon"><Compass size={23}/></span><div><span className="brand-name">АТЛАС</span><span className="brand-caption">Регионы Европы</span></div></div>
-      <div className="header-scope"><span>Европа</span><i/><span>Страны и регионы</span></div>
-      <Button variant="ghost" className="sources-button" onClick={()=>setSourcesOpen(true)}><Info size={17}/>О карте</Button>
+      <div className="brand"><span className="brand-icon"><Compass size={23}/></span><div><span className="brand-name">ATLAS</span><span className="brand-caption">Regions of Europe</span></div></div>
+      <div className="header-scope"><span>Europe</span><i/><span>Countries and regions</span></div>
+      <Button variant="ghost" className="sources-button" onClick={()=>setSourcesOpen(true)}><Info size={17}/>About the map</Button>
     </header>
-    <section className="map-stage" aria-label="Интерактивная карта регионов Европы">
-      <div className="map-heading"><p className="eyebrow">СТРАНЫ И РЕГИОНЫ</p><h1>Европа по регионам</h1><p className="map-prompt">Наведите на регион, чтобы увидеть население и ВВП</p></div>
-      {!data&&<div className="map-message" role="status">{failed?<><p>Не удалось загрузить карту</p><Button variant="outline" onClick={()=>location.reload()}>Повторить</Button></>:<><span className="loading-spinner"/><p>Загружаем границы…</p></>}</div>}
-      <svg ref={svgRef} className="europe-map" viewBox={`0 0 ${W} ${H}`} tabIndex={0} aria-label="Карта: перетаскивание для перемещения; плюс и минус для масштаба"
+    <section className="map-stage" aria-label="Interactive map of European regions">
+      <div className="map-heading"><p className="eyebrow">COUNTRIES AND REGIONS</p><h1>Europe by region</h1><p className="map-prompt">Hover over a region to see its population and GDP</p></div>
+      {!data&&<div className="map-message" role="status">{failed?<><p>Could not load the map</p><Button variant="outline" onClick={()=>location.reload()}>Try again</Button></>:<><span className="loading-spinner"/><p>Loading boundaries…</p></>}</div>}
+      <svg ref={svgRef} className="europe-map" viewBox={`0 0 ${W} ${H}`} tabIndex={0} aria-label="Map: drag to pan; plus and minus to zoom"
         onKeyDown={e=>{if(e.target!==e.currentTarget)return;if(e.key==='+'||e.key==='='){e.preventDefault();api.current?.scale(1.6);}if(e.key==='-'){e.preventDefault();api.current?.scale(1/1.6);}if(e.key==='0'||e.key==='Home'){e.preventDefault();reset();}}}
         onClick={e=>{if(e.target===e.currentTarget){setSelected(null);setHover(null);}}}>
         <FlagPaintDefs layouts={flagLayouts} prefix={flagPrefix} tiers={flagTiers}/>
@@ -340,39 +355,40 @@ export default function Atlas(){
             </path>)}</g>
           <g className="country-labels" aria-hidden="true" style={{opacity:transform.k>3.8?0:1}}>{labels.map(([name,lon,lat])=>{const p=projection([lon,lat]);return p?<text key={name} x={p[0]} y={p[1]} fontSize={10/Math.sqrt(transform.k)}>{name}</text>:null;})}</g>
           {transform.k>=4&&<g className="region-labels" aria-hidden="true">{data?.regions.filter(region=>visible(region.bounds)&&region.area*transform.k*transform.k>7000).map(region=><text key={region.properties.id} x={region.point[0]} y={region.point[1]} fontSize={12/transform.k}>{region.properties.name}</text>)}</g>}
-          <g className="sea-labels" aria-hidden="true" style={{opacity:transform.k>2?0:1}}>{([['АТЛАНТИЧЕСКИЙ ОКЕАН',-19,45],['СРЕДИЗЕМНОЕ МОРЕ',15,35.8],['ЧЁРНОЕ МОРЕ',34,43.2]] as [string,number,number][]).map(([name,lon,lat])=>{const p=projection([lon,lat]);return p?<text key={name} x={p[0]} y={p[1]}>{name}</text>:null;})}</g>
+          <g className="sea-labels" aria-hidden="true" style={{opacity:transform.k>2?0:1}}>{([['ATLANTIC OCEAN',-19,45],['MEDITERRANEAN SEA',15,35.8],['BLACK SEA',34,43.2]] as [string,number,number][]).map(([name,lon,lat])=>{const p=projection([lon,lat]);return p?<text key={name} x={p[0]} y={p[1]}>{name}</text>:null;})}</g>
         </g>
       </svg>
-      <div className="map-controls" aria-label="Масштаб карты"><Button variant="ghost" size="icon" aria-label="Увеличить карту" onClick={()=>api.current?.scale(1.6)} disabled={!data}><Plus/></Button><i/><Button variant="ghost" size="icon" aria-label="Уменьшить карту" onClick={()=>api.current?.scale(1/1.6)} disabled={!data}><Minus/></Button><i/><Button variant="ghost" size="icon" aria-label="Показать всю Европу" onClick={reset} disabled={!data}><LocateFixed/></Button></div>
-      <div className="map-bottom"><span className="map-instruction">Прокрутка — масштаб<span> · </span>Перетаскивание — перемещение</span><span className="map-count">{data?`${data.sources.length} ${plural(data.sources.length,['страна','страны','стран'])} · ${data.regions.length.toLocaleString('ru-RU')} ${plural(data.regions.length,REGION_FORMS)}`:''}</span></div>
+      <div className="map-controls" aria-label="Map zoom"><Button variant="ghost" size="icon" aria-label="Zoom in" onClick={()=>api.current?.scale(1.6)} disabled={!data}><Plus/></Button><i/><Button variant="ghost" size="icon" aria-label="Zoom out" onClick={()=>api.current?.scale(1/1.6)} disabled={!data}><Minus/></Button><i/><Button variant="ghost" size="icon" aria-label="Show all of Europe" onClick={reset} disabled={!data}><LocateFixed/></Button></div>
+      <div className="map-bottom"><span className="map-instruction">Scroll to zoom<span> · </span>Drag to pan</span><span className="map-count">{data?`${data.sources.length} ${plural(data.sources.length,['country','countries'])} · ${data.regions.length.toLocaleString('en-GB')} ${plural(data.regions.length,REGION_FORMS)}`:''}</span></div>
     </section>
-    <footer className="atlas-footer"><span>Границы регионов</span><div><span>geoBoundaries · национальные источники</span><i/><button onClick={()=>setSourcesOpen(true)}>Источники</button></div></footer>
+    <footer className="atlas-footer"><span>Region boundaries</span><div><span>geoBoundaries · national sources</span><i/><button onClick={()=>setSourcesOpen(true)}>Sources</button></div></footer>
     {hover&&<div ref={tooltipRef} className="region-tooltip" role="tooltip" style={{left:hover.x,top:hover.y}}><strong>{hover.region.properties.name}</strong><span>{regionContext(hover.region)}</span><PopulationInfo id={hover.region.properties.id} data={population}/><GdpInfo id={hover.region.properties.id} data={gdp}/></div>}
     <Sheet modal={false} open={!!selected} onOpenChange={open=>{if(!open)setSelected(null);}}><SheetContent className="region-sheet" showCloseButton={false} onOpenAutoFocus={e=>e.preventDefault()} onCloseAutoFocus={e=>e.preventDefault()} onInteractOutside={e=>e.preventDefault()}>
-      <SheetHeader className="region-sheet-header"><p className="eyebrow">{selected?.properties.sourceLevel==='ADM0'?'ВЫБРАННАЯ СТРАНА':'ВЫБРАННЫЙ РЕГИОН'}</p><SheetTitle>{selected?.properties.name}</SheetTitle><SheetDescription>{selected?regionContext(selected):''}</SheetDescription></SheetHeader>
-      <SheetClose asChild><Button variant="ghost" size="icon" className="close-region" aria-label="Снять выбор региона"><X/></Button></SheetClose>
+      <SheetHeader className="region-sheet-header"><p className="eyebrow">{selected?.properties.sourceLevel==='ADM0'?'SELECTED COUNTRY':'SELECTED REGION'}</p><SheetTitle>{selected?.properties.name}</SheetTitle><SheetDescription>{selected?regionContext(selected):''}</SheetDescription></SheetHeader>
+      <SheetClose asChild><Button variant="ghost" size="icon" className="close-region" aria-label="Clear selected region"><X/></Button></SheetClose>
       {mini&&<svg className="region-silhouette" viewBox="0 0 260 170" aria-hidden="true"><FlagPaintDefs layouts={miniFlags} prefix={flagPrefix+'-mini'} tiers={miniTiers}/><path d={mini.d} transform={mini.transform} style={selectedFlag&&selected?{fill:`url(#${flagPatternId(flagPrefix+'-mini',flagKey(selected))})`}:selectedColor?{fill:selectedColor.color}:undefined}/></svg>}
-      {selectedFlag&&<div className="region-flag"><img src={flagPicture(selectedFlag,256)} alt={`Флаг ${selectedFlag.name}`}/><span>{selectedFlag.displayVariant||selectedFlag.variant.includes('временная')||selectedFlag.variant.startsWith('Ulster Banner')||selectedFlag.variant.includes('создан для карты')?selectedFlag.variant:'Флаг региона'}</span></div>}
+      {selectedFlag&&<div className="region-flag"><img src={flagPicture(selectedFlag,256)} alt={`Flag of ${selectedFlag.name}`}/><span>{selectedFlag.displayVariant&&selectedFlag.variant?selectedFlag.variant:'Region flag'}</span></div>}
       {selected&&<PopulationInfo id={selected.properties.id} data={population} detail/>}
       {selected&&<GdpInfo id={selected.properties.id} data={gdp} detail/>}
-      <Button className="focus-region" onClick={()=>selected&&api.current?.focus(selected)}><Maximize2 size={16}/>Приблизить регион</Button>
+      {selected&&<RegionNotes key={selected.properties.id} id={selected.properties.id} population={population} gdp={gdp}/>}
+      <Button className="focus-region" onClick={()=>selected&&api.current?.focus(selected)}><Maximize2 size={16}/>Zoom to region</Button>
     </SheetContent></Sheet>
     <Sheet open={sourcesOpen} onOpenChange={setSourcesOpen}><SheetContent className="sources-sheet" showCloseButton={false}>
-      <SheetHeader><p className="eyebrow">О КАРТЕ</p><SheetTitle>Границы и источники</SheetTitle><SheetDescription>Страны и регионы Европы</SheetDescription></SheetHeader>
-      <SheetClose asChild><Button variant="ghost" size="icon" className="close-sources" aria-label="Закрыть информацию о карте"><X/></Button></SheetClose>
+      <SheetHeader><p className="eyebrow">ABOUT THE MAP</p><SheetTitle>Boundaries and sources</SheetTitle><SheetDescription>Countries and regions of Europe</SheetDescription></SheetHeader>
+      <SheetClose asChild><Button variant="ghost" size="icon" className="close-sources" aria-label="Close map information"><X/></Button></SheetClose>
       <div className="sources-body">
-        <p>Наведите на регион, чтобы увидеть население, ВВП и год данных. По клику открывается карточка с датой, источником и пояснениями. На телефоне нажмите на регион. Используйте колесо мыши или кнопки масштаба; на телефоне — жест двумя пальцами.</p>
-        <div className="population-sources"><h2>Население</h2><p>Приоритет — данные за 2025 и 2024 годы. Если сопоставимой серии нет, показаны более ранние данные с явной подписью года. Значения относятся к указанной дате; разные страны используют разные определения населения.</p><p>Для составных регионов сложены опубликованные данные входящих территорий. Частичный охват и расхождения статистических границ отмечены в карточке региона. Данные сохранены в карте и доступны без интернета.</p>{population&&<ul>{Object.entries(population.sources).map(([id,s])=><li key={id}>{id==='eurostat'?<span>{s.name}</span>:<a href={s.url} target="_blank" rel="noreferrer">{s.name}</a>}</li>)}</ul>}</div>
-        {gdp&&<div className="population-sources gdp-sources"><h2>ВВП</h2><p>{gdp.description}</p><p>Региональной статистики за 2025 год пока нет нигде, поэтому значения регионов — расчёт: доля региона берётся из последних опубликованных данных (обычно 2024 года), а для территорий, которые не совпадают со статистическими единицами, — с делением по населению. Такие значения, а также оценки для Приднестровья, Северного Кипра и Монако, отмечены в карточке словом «оценка». Ватикан ВВП не рассчитывает.</p><ul>{Object.entries(gdp.sources).map(([id,s])=><li key={id}><a href={s.url} target="_blank" rel="noreferrer">{s.name}</a></li>)}</ul></div>}
-        {flags&&<div className="flag-sources"><h2>Флаги регионов</h2><p>{flags.description} {Object.values(flags.records).some(f=>f.tiers)?'Изображения хранятся вместе с картой и загружаются по мере приближения.':'Изображения сохранены в карте и доступны без интернета.'}</p><ul>{Object.entries(flags.records).map(([key,f])=><li key={key}><img src={flagPicture(f,96)} alt="" loading="lazy" decoding="async"/><div>{f.sourceUrl?<a href={f.sourceUrl} target="_blank" rel="noreferrer">{f.name}</a>:<span>{f.name}</span>}<span>{f.sourceName} · {f.licenseUrl?<a href={f.licenseUrl} target="_blank" rel="noreferrer">{f.license}</a>:<span>{f.license}</span>}</span>{f.author&&<span>{f.author}</span>}{f.components?.filter(c=>c.sourceUrl!==f.sourceUrl).map(c=><span key={c.sourceUrl}><a href={c.sourceUrl} target="_blank" rel="noreferrer">Дополнительный герб</a> · {c.author} · <a href={c.licenseUrl} target="_blank" rel="noreferrer">{c.license}</a></span>)}</div></li>)}</ul></div>}
-        <p>На карте представлены страны Европы. Для каждой страны выбран административный уровень, соответствующий её устройству. Ватикан показан целиком; соседние территории показаны серым фоном.</p>
-        <p>Словения, Латвия, Литва, Эстония, Черногория, Северная Македония, Люксембург, Косово, Мальта, Исландия, Албания, Андорра, Лихтенштейн, Сан-Марино, Ватикан и Монако показаны цельными странами без внутренних границ. Англия разделена на 48 церемониальных графств; Шотландия, Уэльс и Северная Ирландия показаны целиком.</p>
-        <p>Республика Ирландия разделена на Leinster, Connacht, Munster и Ulster. В Ulster входят только Donegal, Cavan и Monaghan; Северная Ирландия остаётся отдельным регионом Великобритании.</p>
-        <p>Молдова показана тремя регионами: Гагаузия, Приднестровье и остальная территория страны. Контуры Гагаузии и Приднестровья сохранены из исходного набора границ.</p>
-        <p>Регионы закрашены по суше; морская акватория в их контуры не входит. Границы взяты из открытых источников разных лет. На стыках национальных наборов возможны небольшие расхождения. Даты и источники указаны ниже.</p>
-        <div className="source-list">{data?.sources.map(s=><article key={s.iso}><div><strong>{s.country}</strong><span>{s.year}</span></div><p>{s.source}</p><a href={s.download} target="_blank" rel="noreferrer">Границы · {s.units} {plural(s.units,REGION_FORMS)}</a><p className="license">{s.license}</p></article>)}</div>
-        {data?.coastline&&<p className="context-source">Береговая линия: <a href={data.coastline.url} target="_blank" rel="noreferrer">{data.coastline.source}</a>. {data.coastline.attribution} <a href={'data:text/plain;charset=utf-8,'+encodeURIComponent(data.coastline.licenseText)} download="GSHHG-LICENSES.txt">Лицензия {data.coastline.license}</a>.</p>}
-        <p className="context-source">Контуры соседних стран: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">Natural Earth</a>, public domain.</p>
+        <p>Hover over a region to see its population, GDP and data year. Click it to open a card; dates, definitions and sources are under “Notes and sources”. On a phone, tap a region. Zoom with the mouse wheel or the zoom buttons; on a phone, pinch with two fingers.</p>
+        <div className="population-sources"><h2>Population</h2><p>Figures for 2025 and 2024 come first. Where no comparable series exists, earlier data are shown with the year clearly marked. Values refer to the stated date; countries define population in different ways.</p><p>For composite regions, the published figures of their constituent territories are added up. Partial coverage and differences from statistical boundaries are noted in the region card. The data are stored with the map and work offline.</p>{population&&<ul>{Object.entries(population.sources).map(([id,s])=><li key={id}>{id==='eurostat'?<span>{s.name}</span>:<a href={s.url} target="_blank" rel="noreferrer">{s.name}</a>}</li>)}</ul>}</div>
+        {gdp&&<div className="population-sources gdp-sources"><h2>GDP</h2><p>{gdp.description}</p><p>No country has published regional statistics for 2025 yet, so regional values are calculated: a region’s share comes from the latest published data (usually for 2024), and territories that do not match statistical units are split by population. These values, and the estimates for Transnistria, Northern Cyprus and Monaco, are marked “estimate” in the region card. GDP is not calculated for Vatican City.</p><ul>{Object.entries(gdp.sources).map(([id,s])=><li key={id}><a href={s.url} target="_blank" rel="noreferrer">{s.name}</a></li>)}</ul></div>}
+        {flags&&<div className="flag-sources"><h2>Region flags</h2><p>Regions are filled with their flags: official regional flags, historical or traditional banners and, for a few regions without a suitable flag, unofficial heraldic flags made for this map from historical coats of arms. Regions without a chosen flag have a pastel fill. {Object.values(flags.records).some(f=>f.tiers)?'Images are stored with the map and load as you zoom in.':'Images are stored with the map and work offline.'}</p><ul>{Object.entries(flags.records).map(([key,f])=><li key={key}><img src={flagPicture(f,96)} alt="" loading="lazy" decoding="async"/><div>{f.sourceUrl?<a href={f.sourceUrl} target="_blank" rel="noreferrer">{f.name}</a>:<span>{f.name}</span>}<span>{f.sourceName} · {f.licenseUrl?<a href={f.licenseUrl} target="_blank" rel="noreferrer">{f.license}</a>:<span>{f.license}</span>}</span>{f.author&&<span>{f.author}</span>}{f.components?.filter(c=>c.sourceUrl!==f.sourceUrl).map(c=><span key={c.sourceUrl}><a href={c.sourceUrl} target="_blank" rel="noreferrer">Additional coat of arms</a> · {c.author} · <a href={c.licenseUrl} target="_blank" rel="noreferrer">{c.license}</a></span>)}</div></li>)}</ul></div>}
+        <p>The map shows the countries of Europe. Each country is divided at the administrative level that suits its structure. Vatican City is shown whole; neighbouring territories are shown as a grey background.</p>
+        <p>Slovenia, Latvia, Lithuania, Estonia, Montenegro, North Macedonia, Luxembourg, Kosovo, Malta, Iceland, Albania, Andorra, Liechtenstein, San Marino, Vatican City and Monaco are shown as whole countries without internal borders. England is divided into 48 ceremonial counties and Scotland into five historical regions; Wales and Northern Ireland are shown whole.</p>
+        <p>The Republic of Ireland is divided into Leinster, Connacht, Munster and Ulster. Its Ulster includes only Donegal, Cavan and Monaghan; Northern Ireland remains a separate region of the United Kingdom.</p>
+        <p>Moldova is shown as three regions: Gagauzia, Transnistria and the rest of the country. The outlines of Gagauzia and Transnistria come from the original boundary dataset.</p>
+        <p>Regions are filled on land only; sea areas are not part of their outlines. Boundaries come from open sources of different years, and small mismatches are possible where national datasets meet. Dates and sources are listed below.</p>
+        <div className="source-list">{data?.sources.map(s=><article key={s.iso}><div><strong>{s.country}</strong><span>{s.year}</span></div><p>{s.source}</p><a href={s.download} target="_blank" rel="noreferrer">Boundaries · {s.units} {plural(s.units,REGION_FORMS)}</a><p className="license">{s.license}</p></article>)}</div>
+        {data?.coastline&&<p className="context-source">Coastline: <a href={data.coastline.url} target="_blank" rel="noreferrer">{data.coastline.source}</a>. {data.coastline.attribution} <a href={'data:text/plain;charset=utf-8,'+encodeURIComponent(data.coastline.licenseText)} download="GSHHG-LICENSES.txt">Licence: {data.coastline.license}</a>.</p>}
+        <p className="context-source">Neighbouring countries: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noreferrer">Natural Earth</a>, public domain.</p>
       </div>
     </SheetContent></Sheet>
   </main>;

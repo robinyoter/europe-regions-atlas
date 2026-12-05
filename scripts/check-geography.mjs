@@ -1,9 +1,11 @@
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {geoArea,geoContains} from 'd3';
+import {assertEnglish} from './localize.mjs';
 
 const data=JSON.parse(await fs.readFile('public/data/regions.geojson','utf8'));
 const sources=JSON.parse(await fs.readFile('public/data/sources.json','utf8'));
+assertEnglish(data,'regions.geojson');assertEnglish(sources,'sources.json');
 assert.equal(data.features.length,428);
 assert.equal(new Set(data.features.map(f=>f.properties.id)).size,428);
 assert.equal(sources.sources.length,46);
@@ -161,11 +163,11 @@ contains([-6.298,49.926],p=>p.name==='Cornwall','Isles of Scilly');
 contains([-5.93,54.60],p=>p.isoCode==='GB-NIR','Belfast');
 for(const point of [[-7.735,54.955],[-7.36,53.99],[-6.97,54.25]])contains(point,p=>p.countryCode==='IRL'&&p.name==='Ulster','Republic of Ireland Ulster');
 contains([-9.04,53.27],p=>p.name==='Connacht','Galway coast');
-for(const point of [[28.654,46.299],[28.83,46.06],[28.404,45.685]])contains(point,p=>p.name==='Гагаузия','Gagauzia enclave');
-contains([29.637,46.843],p=>p.name==='Приднестровье','Tiraspol');
+for(const point of [[28.654,46.299],[28.83,46.06],[28.404,45.685]])contains(point,p=>p.name==='Gagauzia','Gagauzia enclave');
+contains([29.637,46.843],p=>p.name==='Transnistria','Tiraspol');
 contains([28.836,47.025],p=>p.id==='MDA-REST','Chisinau');
 const crimea=data.features.find(f=>f.properties.id==='UKR-CRIMEA');
 const crimeaArea=geoArea(crimea)*6371.0088**2;
 // Former bounds: Crimea 24,500–27,000 km² plus Sevastopol 750–1,000 km², land only.
 assert.ok(crimeaArea>25250&&crimeaArea<28000,'Crimea with Sevastopol must be land area, without territorial waters');
-console.log(JSON.stringify({regions:428,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
+console.log(JSON.stringify({regions:428,countries:46,checks:'English text, WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));

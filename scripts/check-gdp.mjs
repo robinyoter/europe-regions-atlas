@@ -1,9 +1,11 @@
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {assertEnglish} from './localize.mjs';
 
 // GDP 2025 in nominal US dollars: every selectable region, consistent with population and national totals.
 export async function checkGdp(){
   const [geo,population,data]=await Promise.all(['regions.geojson','population.json','gdp.json'].map(async file=>JSON.parse(await fs.readFile(new URL('../public/data/'+file,import.meta.url),'utf8'))));
+  assertEnglish(data,'gdp.json');
   const ids=geo.features.map(f=>f.properties.id);
   assert.deepEqual(Object.keys(data.records).sort(),ids.slice().sort(),'GDP must cover exactly the selectable regions');
   assert.equal(data.year,2025);assert.equal(data.currency,'USD');
