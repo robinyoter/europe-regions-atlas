@@ -4456,22 +4456,22 @@
     },
     "LVA-CENTRAL-WESTERN": {
       "name": "Central & Western Latvia",
-      "file": "flags/lv/LVA-CENTRAL-WESTERN.png",
-      "variant": "Флаг Латвии · у региона нет общего флага",
+      "file": "flags/lv/LVA-CENTRAL-WESTERN.svg",
+      "variant": "Исторический флаг герцогства Курляндии и Семигалии · 1561–1795",
       "displayVariant": true,
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Latvia.svg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/1280px-Flag_of_Latvia.svg.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Courland_(state).svg",
+      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Flag_of_Courland_%28state%29.svg",
       "sourceName": "Wikimedia Commons",
-      "author": "Original: Ansis Cīrulis Vector: SKopp",
+      "author": "Sir Iain",
       "license": "Public domain",
       "licenseUrl": "",
       "retrieved": "2026-12-05",
-      "sourceUpdated": "2024-05-09T00:48:11Z",
-      "width": 1280,
-      "height": 640,
-      "format": "png",
-      "sha256": "a15f9f07b2a1fb82e28435774f634639b100e0826adc93af6901f671517074be",
-      "processing": "Растровая копия 1280 px, полученная с Wikimedia Commons; изображение не изменялось."
+      "sourceUpdated": "2010-10-20T12:50:37Z",
+      "width": 200,
+      "height": 100,
+      "format": "svg",
+      "sha256": "9e1f67bd2cf4e41d175bdeb1caa84de92dde8f5c40de886202a83e592c404b6e",
+      "processing": "Государственный флаг герцогства Курляндии и Семигалии: красная и белая горизонтальные полосы, 2:1. SVG с Commons очищен от метаданных Inkscape, цвета и пропорции не изменены. Герцогство охватывало Курземе, Земгале и Селонию; Видземе и Рига к нему не относились (шведская, затем русская Лифляндия). Заменяет национальный флаг Латвии."
     },
     "LVA-LATGALE": {
       "name": "Latgale",
@@ -7656,13 +7656,35 @@
       "height": 914,
       "format": "png",
       "sha256": "541722635b1bfbb4380cd49ed0f3761e702b17079ce4987659317ead2d75cd1f"
-    }
-  },
-  "colors": {
+    },
     "HRV-KVARNER": {
       "name": "Kvarner",
-      "color": "#d5c1fa",
-      "note": "Условная пастельная заливка по выбору пользователя; исторический флаг всего выбранного региона не установлен."
+      "file": "flags/hr/HRV-KVARNER.svg",
+      "variant": "Знамя по старому гербу князей Крка (Франкопанов) · создано для карты",
+      "displayVariant": true,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Frankopan_CoA_(until_1430).svg",
+      "downloadUrl": null,
+      "sourceName": "Wikimedia Commons",
+      "author": "SirFranzPaul (герб); знамя нарисовано для карты",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "retrieved": "2026-12-05",
+      "sourceUpdated": "2023-04-09T15:55:49Z",
+      "width": 900,
+      "height": 600,
+      "format": "svg",
+      "sha256": "9f4a4f58f39e0181b676415ed15e92d258525fc8e9bb3ddbfff40b74e05163c6",
+      "processing": "Неофициальное знамя создано для карты по старому гербу князей Крка — будущих Франкопанов (до 1430 года): рассечено горизонтально, вверху красное поле с золотой шестиконечной звездой, внизу золотое. Князья Крка владели островом Крк, Винодолом, Сенем и Модрушем — землями нынешних Приморско-Горанской и Лико-Сеньской жупаний, из которых состоит регион. Полотнище 3:2 нарисовано в SVG по гербу, без копирования изображения. Заменяет пастельную заливку.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Frankopan_CoA_(until_1430).svg",
+          "author": "SirFranzPaul",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sha256": "21020449fc5a0b59fec12a13cfd5be20e32b2bbdc71cc42fafc3ed02a1873a8c"
+        }
+      ]
     }
-  }
+  },
+  "colors": {}
 }
