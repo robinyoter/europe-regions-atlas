@@ -102,8 +102,10 @@ for(const [key,entry]of Object.entries(catalog.records)){
   const source=await fs.readFile('public/'+entry.file);
   const isSvg=entry.file.endsWith('.svg');
   const meta=await sharp(source).metadata();
-  const top=isSvg?1024:Math.min(meta.width,1280);
-  const widths=[128,256,512].filter(w=>w<top).concat(top);
+  // Vectors have no native size: larger tiers keep them sharp when zoomed in.
+  // Raster originals are never enlarged beyond their 1280 px copies.
+  const top=isSvg?3072:Math.min(meta.width,1280);
+  const widths=[128,256,512,1024,2048].filter(w=>w<top).concat(top);
   const sha=digest(source);
   const files=widths.map(w=>`flags/${w}/${key}.webp`);
   const cached=manifest[key]?.sha===sha&&(await Promise.all(files.map(f=>fs.access(path.join(out,f)).then(()=>true,()=>false)))).every(Boolean);
@@ -114,7 +116,7 @@ for(const [key,entry]of Object.entries(catalog.records)){
     if(cached)bytes=await fs.readFile(file);
     else{
       // Rasterise vectors at the target width instead of upscaling.
-      const input=isSvg?sharp(source,{density:Math.min(2400,Math.max(72,Math.ceil(72*w/meta.width)))}):sharp(source);
+      const input=isSvg?sharp(source,{density:Math.min(2400,Math.max(72,Math.ceil(72*w/meta.width))),limitInputPixels:false}):sharp(source);
       bytes=await input.resize({width:w,withoutEnlargement:!isSvg}).webp({quality:88,alphaQuality:90,effort:5}).toBuffer();
       await fs.mkdir(path.dirname(file),{recursive:true});await fs.writeFile(file,bytes);rendered++;
     }
