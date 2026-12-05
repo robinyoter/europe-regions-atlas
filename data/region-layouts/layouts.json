@@ -2618,5 +2618,38 @@
         "description": "Историческая провинция (landskap)"
       }
     ]
+  },
+  {
+    "iso": "DNK",
+    "partial": true,
+    "nested": true,
+    "parentField": "isoCode",
+    "level": "GROUPED",
+    "year": "2024",
+    "source": {
+      "text": "Bornholm (NUTS 3 DK014) выделен из Hovedstaden",
+      "note": "User-selected change: Bornholm, a regional municipality of the Capital Region and a distinct historical and cultural region, is a separate region; Hovedstaden keeps Copenhagen, its surroundings and North Zealand. The other four regions are unchanged."
+    },
+    "groups": [
+      {
+        "key": "HOVEDSTADEN",
+        "name": "Hovedstaden",
+        "parent": "DK-84",
+        "members": [
+          "DK011",
+          "DK012",
+          "DK013"
+        ]
+      },
+      {
+        "key": "BORNHOLM",
+        "name": "Bornholm",
+        "parent": "DK-84",
+        "members": [
+          "DK014"
+        ],
+        "description": "Остров · историческая область, региональная коммуна"
+      }
+    ]
   }
 ]

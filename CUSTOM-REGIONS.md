@@ -10,6 +10,8 @@
 
 Обновление 5 декабря 2026: Шотландия разделена на пять исторических областей — Pictland, Alba, Strathclyde, Lothian и Galloway; 21 лен Швеции объединён в пять регионов — Norrland, Svealand, Götaland, Skåne и Gotland. Всего на карте 448 регионов и 46 стран.
 
+Обновление 5 декабря 2026: в Дании Борнхольм выделен из Hovedstaden в отдельный регион. Всего на карте 449 регионов и 46 стран.
+
 | Страна | Деление |
 | --- | --- |
 | Румыния | Sătmar și Maramureș, Bucovina, Moldova, Crișana, Transilvania, Banat, Oltenia, Muntenia, Dobrogea |
@@ -25,9 +27,10 @@
 | Германия | Baden, Württemberg, Franconia, Bavaria, Swabia, Rhineland, Westphalia; остальные 13 земель без изменений |
 | Великобритания (Шотландия) | Pictland, Alba, Strathclyde, Lothian, Galloway; Англия, Уэльс и Северная Ирландия без изменений |
 | Швеция | Norrland, Svealand, Götaland, Skåne, Gotland |
+| Дания | Hovedstaden и Bornholm; остальные четыре региона без изменений |
 | Украина | Galicia, Volhynia, Podolia, Bukovina, Zakarpattia, Siveria, Sloboda Ukraine, Dnieper Ukraine, Kyiv, Donbas, Zaporizhzhia, Chornomorya, Crimea |
 
-Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения геометрия и записи населения остальных 438 регионов, включая Англию, Уэльс и Северную Ирландию, проверены побайтно и сохранены.
+Косово сохраняет единственный самостоятельный полигон `XKX-WHOLE`. После последнего изменения геометрия и записи населения остальных 447 регионов проверены побайтно и сохранены.
 
 ## Границы
 
@@ -222,3 +225,11 @@ Strandzha и побережье объединены, поскольку оба 
 - В запросе третья группа названа «Gotland»; это опечатка — регион назван Götaland, а Gotland остаётся отдельным островом.
 - Blekinge в запросе не упомянут и отнесён к Götaland, к которому он относится исторически.
 - Состав следует запросу, а не традиционным границам: исторически Gävleborg относится к Норрланду, а Värmland и Örebro (Нерке) — к Свеаланду.
+
+## Дания
+
+Борнхольм — региональная коммуна в составе Hovedstaden, но исторически и культурно особая область, поэтому выделен в отдельный регион по просьбе пользователя. Граница проведена по [Eurostat GISCO NUTS 2024](https://gisco-services.ec.europa.eu/distribution/v2/nuts/geojson/NUTS_RG_01M_2024_4326_LEVL_3.geojson): Bornholm — NUTS 3 DK014, Hovedstaden — DK011 (Копенгаген), DK012 (окрестности Копенгагена) и DK013 (Северная Зеландия). Раскладка помечена `partial: true`, поэтому заменён только полигон `DK-84`; Nordjylland, Midtjylland, Syddanmark и Sjælland сохраняют идентификаторы и записи.
+
+- Bornholm включает Эртхольмене (Кристиансё) — 587 км².
+- Hovedstaden получил новый идентификатор `DNK-HOVEDSTADEN`, Bornholm — `DNK-BORNHOLM`.
+
