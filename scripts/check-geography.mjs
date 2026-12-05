@@ -4,8 +4,8 @@ import {geoArea,geoContains} from 'd3';
 
 const data=JSON.parse(await fs.readFile('public/data/regions.geojson','utf8'));
 const sources=JSON.parse(await fs.readFile('public/data/sources.json','utf8'));
-assert.equal(data.features.length,448);
-assert.equal(new Set(data.features.map(f=>f.properties.id)).size,448);
+assert.equal(data.features.length,428);
+assert.equal(new Set(data.features.map(f=>f.properties.id)).size,428);
 assert.equal(sources.sources.length,46);
 for(const source of sources.sources)assert.equal(data.features.filter(f=>f.properties.countryCode===source.iso).length,source.units,source.iso);
 for(const f of data.features){
@@ -39,7 +39,7 @@ for(const [iso,points]of Object.entries({
 for(const point of [[33.522,44.60],[33.595,44.50],[33.538,44.777],[34.10,44.95],[34.157,44.501],[36.47,45.36]])contains(point,p=>p.id==='UKR-CRIMEA','Crimea '+point);
 for(const point of [[33.0,44.7],[34.5,44.0],[3.2,60.4]])assert.equal(hits(point).length,0,'Sea must not be selectable '+point);
 contains([19.04,47.5],p=>p.name==='Budapest','Budapest enclave');
-for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:26,DEU:20,SWE:5,GBR:55,DNK:6}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
+for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:26,DEU:20,SWE:5,GBR:55,DNK:6,FIN:9,NOR:5}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
 for(const [name,point]of [
   ['Bohemia',[14.421,50.088]],['Bohemia',[15.585,49.607]],['Moravia',[16.608,49.196]],['Moravia',[15.434,49.082]],
   ['Moravia',[15.590,49.396]],['Moravia',[16.468,49.758]],['Czech Silesia',[17.902,49.938]],['Czech Silesia',[17.205,50.229]],
@@ -124,6 +124,26 @@ for(const [id,point]of [
  ['SWE-GOTALAND',[12.858,56.674]],['SWE-GOTALAND',[14.806,56.879]],['SWE-GOTALAND',[16.356,56.663]],['SWE-GOTALAND',[15.587,56.161]],
  ['SWE-SKANE',[13.0,55.605]],['SWE-SKANE',[12.694,56.046]],['SWE-SKANE',[13.191,55.705]],['SWE-SKANE',[14.156,56.03]],['SWE-GOTLAND',[18.294,57.639]],
 ])contains(point,p=>p.id===id,id+' '+point);
+// Finland: historical provinces from municipalities; Lapland is the unchanged modern region.
+for(const [id,point]of [
+ ['FIN-LAPLAND',[25.729,66.503]],['FIN-LAPLAND',[24.564,65.736]],['FIN-LAPLAND',[27.03,68.906]],['FIN-OSTROBOTHNIA',[25.472,65.012]],
+ ['FIN-OSTROBOTHNIA',[21.616,63.096]],['FIN-OSTROBOTHNIA',[23.131,63.838]],['FIN-OSTROBOTHNIA',[22.843,62.79]],['FIN-OSTROBOTHNIA',[27.729,64.226]],
+ ['FIN-KARELIA',[29.763,62.601]],['FIN-KARELIA',[28.188,61.058]],['FIN-KARELIA',[28.775,61.172]],['FIN-KARELIA',[26.945,60.467]],
+ ['FIN-SAVONIA',[27.678,62.892]],['FIN-SAVONIA',[27.272,61.688]],['FIN-SAVONIA',[28.882,61.868]],['FIN-SAVONIA',[27.871,62.316]],
+ ['FIN-TAVASTIA',[24.464,60.996]],['FIN-TAVASTIA',[25.661,60.983]],['FIN-TAVASTIA',[25.747,62.242]],['FIN-TAVASTIA',[24.068,61.172]],
+ ['FIN-SATAKUNTA',[21.797,61.485]],['FIN-SATAKUNTA',[23.761,61.498]],['FIN-SATAKUNTA',[21.511,61.128]],['FIN-SATAKUNTA',[24.611,62.256]],
+ ['FIN-FINLAND-PROPER',[22.267,60.451]],['FIN-FINLAND-PROPER',[23.125,60.384]],['FIN-UUSIMAA',[24.941,60.171]],['FIN-UUSIMAA',[25.664,60.394]],
+ ['FIN-UUSIMAA',[22.95,59.834]],['FIN-UUSIMAA',[24.656,60.205]],['FIN-ALAND',[19.945,60.097]],
+])contains(point,p=>p.id===id,id+' '+point);
+// Norway: five historical regions from whole fylker.
+for(const [id,point]of [
+ ['NOR-VIKEN',[10.752,59.913]],['NOR-VIKEN',[10.204,59.744]],['NOR-VIKEN',[10.935,59.218]],['NOR-VIKEN',[10.408,59.267]],['NOR-VIKEN',[9.609,59.209]],
+ ['NOR-OPPLANDENE',[11.068,60.795]],['NOR-OPPLANDENE',[10.466,61.115]],['NOR-OPPLANDENE',[10.692,60.795]],['NOR-OPPLANDENE',[9.235,62.075]],
+ ['NOR-VESTLANDET',[5.324,60.393]],['NOR-VESTLANDET',[5.733,58.97]],['NOR-VESTLANDET',[7.996,58.146]],['NOR-VESTLANDET',[6.35,62.47]],
+ ['NOR-VESTLANDET',[7.16,62.737]],['NOR-VESTLANDET',[8.772,58.461]],['NOR-TRONDELAG',[10.395,63.43]],['NOR-TRONDELAG',[11.495,64.015]],
+ ['NOR-HALOGALAND',[14.405,67.28]],['NOR-HALOGALAND',[18.955,69.649]],['NOR-HALOGALAND',[23.272,69.968]],['NOR-HALOGALAND',[17.427,68.438]],
+ ['NOR-HALOGALAND',[13.608,68.214]],
+])contains(point,p=>p.id===id,id+' '+point);
 // Denmark: Bornholm and Ertholmene separate from Hovedstaden; the other four regions unchanged.
 for(const [id,point]of [
  ['DNK-BORNHOLM',[14.70,55.10]],['DNK-BORNHOLM',[15.12,55.06]],['DNK-BORNHOLM',[14.97,55.21]],['DNK-BORNHOLM',[14.90,55.15]],
@@ -148,4 +168,4 @@ const crimea=data.features.find(f=>f.properties.id==='UKR-CRIMEA');
 const crimeaArea=geoArea(crimea)*6371.0088**2;
 // Former bounds: Crimea 24,500–27,000 km² plus Sevastopol 750–1,000 km², land only.
 assert.ok(crimeaArea>25250&&crimeaArea<28000,'Crimea with Sevastopol must be land area, without territorial waters');
-console.log(JSON.stringify({regions:448,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
+console.log(JSON.stringify({regions:428,countries:46,checks:'WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));

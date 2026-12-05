@@ -2063,259 +2063,7 @@
       "perCapita": 34519,
       "populationYear": 2025
     },
-    "FIN-49019192B17994066114322": {
-      "value": 26312700000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.082685,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI1C1"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 53176,
-      "populationYear": 2025
-    },
-    "FIN-49019192B21119876657643": {
-      "value": 28482400000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.089502,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI19B"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 52222,
-      "populationYear": 2025
-    },
-    "FIN-49019192B22299411224621": {
-      "value": 10460600000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.032871,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI19A"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 58521,
-      "populationYear": 2025
-    },
-    "FIN-49019192B30960840619879": {
-      "value": 125099500000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.39311,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI1B1"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 70190,
-      "populationYear": 2025
-    },
-    "FIN-49019192B43233145825563": {
-      "value": 8888200000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.02793,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI199"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 46798,
-      "populationYear": 2025
-    },
-    "FIN-49019192B44835655910893": {
-      "value": 3162200000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.009937,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI1D8"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 45409,
-      "populationYear": 2025
-    },
-    "FIN-49019192B58135301868459": {
-      "value": 3428800000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.010775,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI1D5"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 50630,
-      "populationYear": 2025
-    },
-    "FIN-49019192B62240171763951": {
-      "value": 8853500000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.027821,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI1C6"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 43265,
-      "populationYear": 2025
-    },
-    "FIN-49019192B62635796201807": {
-      "value": 12185700000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.038292,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI1DB"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 48975,
-      "populationYear": 2025
-    },
-    "FIN-49019192B6444665230203": {
-      "value": 7911300000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.02486,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI1C7"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 50249,
-      "populationYear": 2025
-    },
-    "FIN-49019192B65986062820565": {
-      "value": 8077400000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.025382,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI1C2"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 47667,
-      "populationYear": 2025
-    },
-    "FIN-49019192B73736336897537": {
-      "value": 7272700000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.022854,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI1DC"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 44868,
-      "populationYear": 2025
-    },
-    "FIN-49019192B76795664887161": {
-      "value": 5799000000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.018223,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI1C5"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 46361,
-      "populationYear": 2025
-    },
-    "FIN-49019192B78555514573464": {
-      "value": 12606000000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.039613,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "FI198"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 45989,
-      "populationYear": 2025
-    },
-    "FIN-49019192B86083853836544": {
+    "FIN-ALAND": {
       "value": 1882900000,
       "year": 2025,
       "currency": "USD",
@@ -2333,43 +2081,51 @@
       "perCapita": 61424,
       "populationYear": 2025
     },
-    "FIN-49019192B87432053307570": {
-      "value": 21100900000,
+    "FIN-FINLAND-PROPER": {
+      "value": 24964600000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
       "sources": [
         "imf",
-        "eurostat-regional"
+        "eurostat-regional",
+        "gisco-lau"
       ],
-      "share": 0.066307,
+      "share": 0.078448,
       "shareYear": 2024,
       "statisticalCodes": [
-        "FI1D9"
+        "FI1C1"
       ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 50441,
+      "coverage": "approximate",
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год. Историческая провинция собрана из муниципалитетов; регионы (NUTS 3), которые пересекает её граница (FI1C1), распределены пропорционально населению муниципалитетов (GISCO LAU 2024).",
+      "perCapita": 53177,
       "populationYear": 2025
     },
-    "FIN-49019192B88711432523249": {
-      "value": 11257400000,
+    "FIN-KARELIA": {
+      "value": 21039900000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
       "sources": [
         "imf",
-        "eurostat-regional"
+        "eurostat-regional",
+        "gisco-lau"
       ],
-      "share": 0.035375,
+      "share": 0.066115,
       "shareYear": 2024,
       "statisticalCodes": [
-        "FI196"
+        "FI1C5",
+        "FI1C7",
+        "FI1DA",
+        "FI1DB",
+        "FI1DC"
       ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 53287,
+      "coverage": "approximate",
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год. Историческая провинция собрана из муниципалитетов; регионы (NUTS 3), которые пересекает её граница (FI1C7, FI1DA, FI1DB, FI1DC), распределены пропорционально населению муниципалитетов (GISCO LAU 2024).",
+      "perCapita": 47158,
       "populationYear": 2025
     },
-    "FIN-49019192B9539567772054": {
+    "FIN-LAPLAND": {
       "value": 9514900000,
       "year": 2025,
       "currency": "USD",
@@ -2387,22 +2143,121 @@
       "perCapita": 54015,
       "populationYear": 2025
     },
-    "FIN-49019192B95561484044627": {
-      "value": 5762400000,
+    "FIN-OSTROBOTHNIA": {
+      "value": 46705400000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
       "sources": [
         "imf",
-        "eurostat-regional"
+        "eurostat-regional",
+        "gisco-lau"
       ],
-      "share": 0.018108,
+      "share": 0.146766,
       "shareYear": 2024,
       "statisticalCodes": [
-        "FI1DA"
+        "FI199",
+        "FI19A",
+        "FI1D5",
+        "FI1D8",
+        "FI1D9"
       ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год.",
-      "perCapita": 44540,
+      "coverage": "approximate",
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год. Историческая провинция собрана из муниципалитетов; регионы (NUTS 3), которые пересекает её граница (FI199), распределены пропорционально населению муниципалитетов (GISCO LAU 2024).",
+      "perCapita": 50921,
+      "populationYear": 2025
+    },
+    "FIN-SATAKUNTA": {
+      "value": 38816200000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional",
+        "gisco-lau"
+      ],
+      "share": 0.121975,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "FI196",
+        "FI198",
+        "FI199",
+        "FI19B",
+        "FI1C1"
+      ],
+      "coverage": "approximate",
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год. Историческая провинция собрана из муниципалитетов; регионы (NUTS 3), которые пересекает её граница (FI198, FI199, FI19B, FI1C1), распределены пропорционально населению муниципалитетов (GISCO LAU 2024).",
+      "perCapita": 52405,
+      "populationYear": 2025
+    },
+    "FIN-SAVONIA": {
+      "value": 17231700000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional",
+        "gisco-lau"
+      ],
+      "share": 0.054149,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "FI1DA",
+        "FI1DB",
+        "FI1DC"
+      ],
+      "coverage": "approximate",
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год. Историческая провинция собрана из муниципалитетов; регионы (NUTS 3), которые пересекает её граница (FI1DA, FI1DB, FI1DC), распределены пропорционально населению муниципалитетов (GISCO LAU 2024).",
+      "perCapita": 47447,
+      "populationYear": 2025
+    },
+    "FIN-TAVASTIA": {
+      "value": 32550900000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional",
+        "gisco-lau"
+      ],
+      "share": 0.102287,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "FI198",
+        "FI19B",
+        "FI1C1",
+        "FI1C2",
+        "FI1C6",
+        "FI1DA",
+        "FI1DB"
+      ],
+      "coverage": "approximate",
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год. Историческая провинция собрана из муниципалитетов; регионы (NUTS 3), которые пересекает её граница (FI198, FI19B, FI1C1, FI1DA, FI1DB), распределены пропорционально населению муниципалитетов (GISCO LAU 2024).",
+      "perCapita": 46162,
+      "populationYear": 2025
+    },
+    "FIN-UUSIMAA": {
+      "value": 125352100000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional",
+        "gisco-lau"
+      ],
+      "share": 0.393904,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "FI1B1",
+        "FI1C7"
+      ],
+      "coverage": "approximate",
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2024 год. Историческая провинция собрана из муниципалитетов; регионы (NUTS 3), которые пересекает её граница (FI1C7), распределены пропорционально населению муниципалитетов (GISCO LAU 2024).",
+      "perCapita": 70134,
       "populationYear": 2025
     },
     "FRA-ALSACE": {
@@ -5575,8 +5430,8 @@
       "perCapita": 60445,
       "populationYear": 2025
     },
-    "NOR-03": {
-      "value": 88435500000,
+    "NOR-HALOGALAND": {
+      "value": 32534600000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -5584,127 +5439,17 @@
         "imf",
         "eurostat-regional"
       ],
-      "share": 0.166813,
+      "share": 0.061369,
       "shareYear": 2021,
       "statisticalCodes": [
-        "NO081"
+        "NO071",
+        "NO074"
       ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 122100,
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Регион собран из целых губерний (фюльке). Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
+      "perCapita": 66519,
       "populationYear": 2025
     },
-    "NOR-11": {
-      "value": 39354600000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.074233,
-      "shareYear": 2021,
-      "statisticalCodes": [
-        "NO0A1"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 78008,
-      "populationYear": 2025
-    },
-    "NOR-15": {
-      "value": 17812100000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.033598,
-      "shareYear": 2021,
-      "statisticalCodes": [
-        "NO0A3"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 65386,
-      "populationYear": 2025
-    },
-    "NOR-18": {
-      "value": 16087300000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.030345,
-      "shareYear": 2021,
-      "statisticalCodes": [
-        "NO071"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 66045,
-      "populationYear": 2025
-    },
-    "NOR-31": {
-      "value": 18239000000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.034404,
-      "shareYear": 2021,
-      "statisticalCodes": [
-        "NO082"
-      ],
-      "coverage": "approximate",
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Губерния образована в 2024 году; её доля в ВВП бывшей губернии NO082 (NUTS 2021) принята пропорционально населению на 1 января 2025 года. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 58011,
-      "populationYear": 2025
-    },
-    "NOR-32": {
-      "value": 42967500000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.081048,
-      "shareYear": 2021,
-      "statisticalCodes": [
-        "NO082"
-      ],
-      "coverage": "approximate",
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Губерния образована в 2024 году; её доля в ВВП бывшей губернии NO082 (NUTS 2021) принята пропорционально населению на 1 января 2025 года. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 58011,
-      "populationYear": 2025
-    },
-    "NOR-33": {
-      "value": 15735300000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.029681,
-      "shareYear": 2021,
-      "statisticalCodes": [
-        "NO082"
-      ],
-      "coverage": "approximate",
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Губерния образована в 2024 году; её доля в ВВП бывшей губернии NO082 (NUTS 2021) принята пропорционально населению на 1 января 2025 года. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 58011,
-      "populationYear": 2025
-    },
-    "NOR-34": {
+    "NOR-OPPLANDENE": {
       "value": 22228600000,
       "year": 2025,
       "currency": "USD",
@@ -5718,85 +5463,11 @@
       "statisticalCodes": [
         "NO020"
       ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Регион собран из целых губерний (фюльке). Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
       "perCapita": 58875,
       "populationYear": 2025
     },
-    "NOR-39": {
-      "value": 15101600000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.028486,
-      "shareYear": 2021,
-      "statisticalCodes": [
-        "NO091"
-      ],
-      "coverage": "approximate",
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Губерния образована в 2024 году; её доля в ВВП бывшей губернии NO091 (NUTS 2021) принята пропорционально населению на 1 января 2025 года. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 58517,
-      "populationYear": 2025
-    },
-    "NOR-40": {
-      "value": 10408000000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.019632,
-      "shareYear": 2021,
-      "statisticalCodes": [
-        "NO091"
-      ],
-      "coverage": "approximate",
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Губерния образована в 2024 году; её доля в ВВП бывшей губернии NO091 (NUTS 2021) принята пропорционально населению на 1 января 2025 года. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 58517,
-      "populationYear": 2025
-    },
-    "NOR-42": {
-      "value": 19211900000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.036239,
-      "shareYear": 2021,
-      "statisticalCodes": [
-        "NO092"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 59629,
-      "populationYear": 2025
-    },
-    "NOR-46": {
-      "value": 45502800000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.08583,
-      "shareYear": 2021,
-      "statisticalCodes": [
-        "NO0A2"
-      ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 69448,
-      "populationYear": 2025
-    },
-    "NOR-50": {
+    "NOR-TRONDELAG": {
       "value": 32576900000,
       "year": 2025,
       "currency": "USD",
@@ -5810,12 +5481,12 @@
       "statisticalCodes": [
         "NO060"
       ],
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Регион собран из целых губерний (фюльке). Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
       "perCapita": 66919,
       "populationYear": 2025
     },
-    "NOR-55": {
-      "value": 11420300000,
+    "NOR-VESTLANDET": {
+      "value": 121881500000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -5823,18 +5494,20 @@
         "imf",
         "eurostat-regional"
       ],
-      "share": 0.021542,
+      "share": 0.229901,
       "shareYear": 2021,
       "statisticalCodes": [
-        "NO074"
+        "NO092",
+        "NO0A1",
+        "NO0A2",
+        "NO0A3"
       ],
-      "coverage": "approximate",
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Губерния образована в 2024 году; её доля в ВВП бывшей губернии NO074 (NUTS 2021) принята пропорционально населению на 1 января 2025 года. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 66989,
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Регион собран из целых губерний (фюльке). Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
+      "perCapita": 69476,
       "populationYear": 2025
     },
-    "NOR-56": {
-      "value": 5027000000,
+    "NOR-VIKEN": {
+      "value": 190886900000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -5842,14 +5515,15 @@
         "imf",
         "eurostat-regional"
       ],
-      "share": 0.009482,
+      "share": 0.360063,
       "shareYear": 2021,
       "statisticalCodes": [
-        "NO074"
+        "NO081",
+        "NO082",
+        "NO091"
       ],
-      "coverage": "approximate",
-      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Губерния образована в 2024 году; её доля в ВВП бывшей губернии NO074 (NUTS 2021) принята пропорционально населению на 1 января 2025 года. Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
-      "perCapita": 66989,
+      "note": "Доля региона в ВВП страны — по региональному ВВП Eurostat (nama_10r_2gdp / nama_10r_3gdp) за 2021 год. Регион собран из целых губерний (фюльке). Добыча нефти и газа на шельфе (в 2021 году около четверти ВВП Норвегии) у Eurostat не относится ни к одной губернии и в региональные значения не входит.",
+      "perCapita": 76768,
       "populationYear": 2025
     },
     "POL-17162690B16879770934003": {

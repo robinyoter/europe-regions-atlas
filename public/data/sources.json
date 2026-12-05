@@ -183,14 +183,15 @@
     {
       "iso": "FIN",
       "country": "Финляндия",
-      "source": "OpenStreetMap, Wambacher",
-      "url": "wambachers-osm.website/boundaries/",
-      "download": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/FIN/ADM1/geoBoundaries-FIN-ADM1.geojson",
-      "license": "Open Data Commons Open Database License 1.0",
-      "licenseUrl": "www.openstreetmap.org/copyright",
-      "year": "2017",
-      "level": "ADM1",
-      "units": 19
+      "source": "geoBoundaries Finland ADM1 (OpenStreetMap, Wambacher) country outline and Lapland region; interior split along municipalities (Eurostat GISCO LAU 2024) by historical provinces",
+      "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
+      "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
+      "license": "Outline and Lapland: Open Data Commons Open Database License 1.0; interior: Eurostat GISCO reuse conditions",
+      "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
+      "year": "2017 / 2024",
+      "level": "HISTORICAL",
+      "units": 9,
+      "note": "User-selected historical provinces (reference: Historical provinces in Finland, Wikimedia Commons): Ostrobothnia, Karelia, Savonia, Tavastia, Satakunta, Finland Proper, Uusimaa and Åland, drawn from whole municipalities assigned by the reference map; Lapland keeps the modern region outline at the user's request (the historical province of Lapland is smaller). Karelia includes only the part that remains in Finland."
     },
     {
       "iso": "FRA",
@@ -434,14 +435,15 @@
     {
       "iso": "NOR",
       "country": "Норвегия",
-      "source": "Kartverket / Geonorge; coast from geoBoundaries",
+      "source": "Kartverket / Geonorge — 15 fylker dissolved into five historical regions; coast from geoBoundaries",
       "url": "kartkatalog.geonorge.no/metadata/administrative-enheter-fylker/6093c8a8-fa80-11e6-bc64-92361f002671",
       "download": "https://testnedlasting.geonorge.no/geonorge/Basisdata/Fylker/GeoJSON/Basisdata_0000_Norge_4258_Fylker_GeoJSON.zip",
       "license": "CC BY 4.0",
       "licenseUrl": "kartkatalog.geonorge.no/metadata/administrative-enheter-fylker/6093c8a8-fa80-11e6-bc64-92361f002671",
       "year": "2025",
-      "level": "ADM1",
-      "units": 15
+      "level": "GROUPED",
+      "units": 5,
+      "note": "Five historical regions from whole fylker: Viken (Oslo, Akershus, Østfold, Buskerud, Vestfold, Telemark — the lands around the Oslofjord, medieval Borgarting), Opplandene (Innlandet — the inland valleys of Hedmark and Oppland, medieval Eidsivating), Vestlandet (Agder, Rogaland, Vestland, Møre og Romsdal — Western Norway together with Agder, which was counted as Vestlandet until the name Sørlandet appeared about 1900; most of medieval Gulating), Trøndelag and Hålogaland (Nordland, Troms, Finnmark — Northern Norway). Whole counties, so Romerike (Akershus) stays in Viken and Nordmøre and Romsdal in Vestlandet."
     },
     {
       "iso": "POL",
@@ -859,6 +861,30 @@
           "Bornholm"
         ],
         "note": "User-selected change: Bornholm, a regional municipality of the Capital Region and a distinct historical and cultural region, is a separate region; Hovedstaden keeps Copenhagen, its surroundings and North Zealand. The other four regions are unchanged."
+      },
+      "NOR": {
+        "regions": [
+          "Viken",
+          "Opplandene",
+          "Vestlandet",
+          "Trøndelag",
+          "Hålogaland"
+        ],
+        "note": "Five historical regions from whole fylker: Viken (Oslo, Akershus, Østfold, Buskerud, Vestfold, Telemark — the lands around the Oslofjord, medieval Borgarting), Opplandene (Innlandet — the inland valleys of Hedmark and Oppland, medieval Eidsivating), Vestlandet (Agder, Rogaland, Vestland, Møre og Romsdal — Western Norway together with Agder, which was counted as Vestlandet until the name Sørlandet appeared about 1900; most of medieval Gulating), Trøndelag and Hålogaland (Nordland, Troms, Finnmark — Northern Norway). Whole counties, so Romerike (Akershus) stays in Viken and Nordmøre and Romsdal in Vestlandet."
+      },
+      "FIN": {
+        "regions": [
+          "Lapland",
+          "Ostrobothnia",
+          "Karelia",
+          "Savonia",
+          "Tavastia",
+          "Satakunta",
+          "Finland Proper",
+          "Uusimaa",
+          "Åland"
+        ],
+        "note": "User-selected historical provinces (reference: Historical provinces in Finland, Wikimedia Commons): Ostrobothnia, Karelia, Savonia, Tavastia, Satakunta, Finland Proper, Uusimaa and Åland, drawn from whole municipalities assigned by the reference map; Lapland keeps the modern region outline at the user's request (the historical province of Lapland is smaller). Karelia includes only the part that remains in Finland."
       }
     }
   },
