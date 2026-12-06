@@ -1400,7 +1400,7 @@
       "height": 1280,
       "format": "png",
       "sha256": "9bb4439028401923ef103a87f29d9846519ae24c1e5d82aa0b60a3174c7dc89e",
-      "processing": "Стандартная PNG-версия SVG-оригинала шириной 1920 пикселей с Wikimedia Commons, рисунок без изменений. Жёлто-белое полотнище с саксонским конём под королевской короной. Ганновер, Хильдесхайм, Гёттинген, Целле и Гослар входили в Королевство Ганновер; брауншвейгские земли региона — нет. Сине-жёлтый флаг Брауншвейга не выбран, потому что на карте его не отличить от флага Украины."
+      "processing": "Стандартная PNG-версия SVG-оригинала шириной 1920 пикселей с Wikimedia Commons, рисунок без изменений. Жёлто-белое полотнище с саксонским конём под королевской короной. Ганновер, Хильдесхайм, Гёттинген, Целле, Гослар, Хамельн, Нинбург и Дипхольц входили в Королевство Ганновер; брауншвейгские земли и Шаумбург — нет. Сине-жёлтый флаг Брауншвейга не выбран, потому что на карте его не отличить от флага Украины."
     },
     "DEU-OSTFRIESLAND": {
       "name": "Ostfriesland",
@@ -1575,24 +1575,6 @@
       "width": 500,
       "height": 250,
       "sha256": "7c009199cf503eb3460bb06dd5da55c38bc9a2af05709903415d97fefb08df4c"
-    },
-    "DEU-WESERBERGLAND-MITTELWESER": {
-      "name": "Weserbergland-Mittelweser",
-      "file": "flags/de/DEU-WESERBERGLAND-MITTELWESER.svg",
-      "variant": "Исторический флаг Шаумбург-Липпе · 1918–1946",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_Schaumburg-Lippe.png",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Flag_Schaumburg-Lippe.png/500px-Flag_Schaumburg-Lippe.png",
-      "sourceName": "Wikimedia Commons",
-      "author": "Автор не указан",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_Schaumburg-Lippe.png",
-      "retrieved": "2026-12-06",
-      "sourceUpdated": "2005-05-16T09:30:04Z",
-      "width": 900,
-      "height": 600,
-      "format": "svg",
-      "sha256": "e3b3a534ec608f548a0ad2cbb681b03fb745af67433f9d51c398f34e21a5adad",
-      "processing": "Бело-красно-синий флаг Свободного государства Шаумбург-Липпе (столица — Бюккебург в нынешнем районе Шаумбург). На Commons есть только PNG 810×540, поэтому три равные горизонтальные полосы перерисованы в SVG 900×600 с цветами оригинала. Шаумбург-Липпе — единственное историческое государство с центром в регионе, но занимало лишь его часть, поэтому привязка условная."
     },
     "DEU-WESTNIEDERSACHSEN": {
       "name": "Westniedersachsen",

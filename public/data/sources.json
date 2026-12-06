@@ -137,8 +137,8 @@
       "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
       "year": "2021 / 2024",
       "level": "GROUPED",
-      "units": 25,
-      "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, North Rhine-Westphalia into North Rhineland and Westphalia, and Rhineland-Palatinate into Rhineland (Koblenz and Trier) and Pfalz (Rheinhessen-Pfalz), all along Regierungsbezirke; Lower Saxony into Ostfriesland, Westniedersachsen (Weser-Ems), Nordostniedersachsen, Weserbergland-Mittelweser and Ostfalen along whole districts (Landkreise and independent cities). The other 11 Länder keep their outlines."
+      "units": 24,
+      "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, North Rhine-Westphalia into North Rhineland and Westphalia, and Rhineland-Palatinate into Rhineland (Koblenz and Trier) and Pfalz (Rheinhessen-Pfalz), all along Regierungsbezirke; Lower Saxony into Ostfriesland, Westniedersachsen (Weser-Ems), Nordostniedersachsen and Ostfalen (with the Weser Uplands and Middle Weser) along whole districts (Landkreise and independent cities). The other 11 Länder keep their outlines."
     },
     {
       "iso": "DNK",

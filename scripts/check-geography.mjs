@@ -6,8 +6,8 @@ import {assertEnglish} from './localize.mjs';
 const data=JSON.parse(await fs.readFile('public/data/regions.geojson','utf8'));
 const sources=JSON.parse(await fs.readFile('public/data/sources.json','utf8'));
 assertEnglish(data,'regions.geojson');assertEnglish(sources,'sources.json');
-assert.equal(data.features.length,416);
-assert.equal(new Set(data.features.map(f=>f.properties.id)).size,416);
+assert.equal(data.features.length,415);
+assert.equal(new Set(data.features.map(f=>f.properties.id)).size,415);
 assert.equal(sources.sources.length,47);
 for(const source of sources.sources)assert.equal(data.features.filter(f=>f.properties.countryCode===source.iso).length,source.units,source.iso);
 for(const f of data.features){
@@ -41,7 +41,7 @@ for(const [iso,points]of Object.entries({
 for(const point of [[33.522,44.60],[33.595,44.50],[33.538,44.777],[34.10,44.95],[34.157,44.501],[36.47,45.36]])contains(point,p=>p.id==='UKR-CRIMEA','Crimea '+point);
 for(const point of [[33.0,44.7],[34.5,44.0],[3.2,60.4]])assert.equal(hits(point).length,0,'Sea must not be selectable '+point);
 contains([19.04,47.5],p=>p.name==='Budapest','Budapest enclave');
-for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:26,DEU:25,SWE:5,GBR:29,DNK:6,FIN:9,NOR:5,EST:2,LVA:2,LTU:4,ALB:2,ITA:22,IMN:1}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
+for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:26,DEU:24,SWE:5,GBR:29,DNK:6,FIN:9,NOR:5,EST:2,LVA:2,LTU:4,ALB:2,ITA:22,IMN:1}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
 for(const [name,point]of [
   ['Bohemia',[14.421,50.088]],['Bohemia',[15.585,49.607]],['Moravia',[16.608,49.196]],['Moravia',[15.434,49.082]],
   ['Moravia',[15.590,49.396]],['Moravia',[16.468,49.758]],['Czech Silesia',[17.902,49.938]],['Czech Silesia',[17.205,50.229]],
@@ -105,7 +105,7 @@ for(const [id,point]of [
  ['DEU-NORTH-RHINELAND',[6.958,50.938]],['DEU-NORTH-RHINELAND',[6.776,51.227]],['DEU-NORTH-RHINELAND',[7.012,51.456]],['DEU-NORTH-RHINELAND',[6.084,50.776]],
  ['DEU-NORTH-RHINELAND',[7.1,50.735]],['DEU-WESTPHALIA',[7.626,51.962]],['DEU-WESTPHALIA',[7.466,51.514]],['DEU-WESTPHALIA',[8.532,52.03]],
  ['DEU-WESTPHALIA',[8.878,51.937]],['DEU-WESTPHALIA',[8.754,51.719]],['DEU-HESSEN',[8.682,50.11]],
- ['DEU-OSTFRIESLAND',[7.206,53.367]],['DEU-OSTFRIESLAND',[7.485,53.47]],['DEU-OSTFRIESLAND',[7.446,53.231]],['DEU-OSTFRIESLAND',[7.783,53.577]],['DEU-OSTFRIESLAND',[7.157,53.71]],['DEU-WESTNIEDERSACHSEN',[8.214,53.143]],['DEU-WESTNIEDERSACHSEN',[8.047,52.279]],['DEU-WESTNIEDERSACHSEN',[8.628,53.05]],['DEU-WESTNIEDERSACHSEN',[8.106,53.531]],['DEU-WESTNIEDERSACHSEN',[7.296,52.437]],['DEU-WESTNIEDERSACHSEN',[7.032,52.436]],['DEU-WESTNIEDERSACHSEN',[8.03,52.85]],['DEU-WESTNIEDERSACHSEN',[8.288,52.732]],['DEU-WESTNIEDERSACHSEN',[7.896,53.79]],['DEU-NORDOSTNIEDERSACHSEN',[10.414,53.252]],['DEU-NORDOSTNIEDERSACHSEN',[9.476,53.6]],['DEU-NORDOSTNIEDERSACHSEN',[8.7,53.861]],['DEU-NORDOSTNIEDERSACHSEN',[10.564,52.966]],['DEU-NORDOSTNIEDERSACHSEN',[11.155,52.968]],['DEU-NORDOSTNIEDERSACHSEN',[9.231,53.022]],['DEU-NORDOSTNIEDERSACHSEN',[9.396,53.11]],['DEU-NORDOSTNIEDERSACHSEN',[9.84,52.99]],['DEU-WESERBERGLAND-MITTELWESER',[9.355,52.104]],['DEU-WESERBERGLAND-MITTELWESER',[9.448,51.825]],['DEU-WESERBERGLAND-MITTELWESER',[9.209,52.641]],['DEU-WESERBERGLAND-MITTELWESER',[8.844,52.613]],['DEU-WESERBERGLAND-MITTELWESER',[9.048,52.257]],['DEU-WESERBERGLAND-MITTELWESER',[8.34,52.608]],['DEU-OSTFALEN',[9.735,52.374]],['DEU-OSTFALEN',[10.521,52.269]],['DEU-OSTFALEN',[9.951,52.152]],['DEU-OSTFALEN',[9.934,51.541]],['DEU-OSTFALEN',[10.429,51.906]],['DEU-OSTFALEN',[10.787,52.423]],['DEU-OSTFALEN',[10.34,52.15]],['DEU-OSTFALEN',[10.081,52.627]],['DEU-OSTFALEN',[10.538,52.729]],
+ ['DEU-OSTFRIESLAND',[7.206,53.367]],['DEU-OSTFRIESLAND',[7.485,53.47]],['DEU-OSTFRIESLAND',[7.446,53.231]],['DEU-OSTFRIESLAND',[7.783,53.577]],['DEU-OSTFRIESLAND',[7.157,53.71]],['DEU-WESTNIEDERSACHSEN',[8.214,53.143]],['DEU-WESTNIEDERSACHSEN',[8.047,52.279]],['DEU-WESTNIEDERSACHSEN',[8.628,53.05]],['DEU-WESTNIEDERSACHSEN',[8.106,53.531]],['DEU-WESTNIEDERSACHSEN',[7.296,52.437]],['DEU-WESTNIEDERSACHSEN',[7.032,52.436]],['DEU-WESTNIEDERSACHSEN',[8.03,52.85]],['DEU-WESTNIEDERSACHSEN',[8.288,52.732]],['DEU-WESTNIEDERSACHSEN',[7.896,53.79]],['DEU-NORDOSTNIEDERSACHSEN',[10.414,53.252]],['DEU-NORDOSTNIEDERSACHSEN',[9.476,53.6]],['DEU-NORDOSTNIEDERSACHSEN',[8.7,53.861]],['DEU-NORDOSTNIEDERSACHSEN',[10.564,52.966]],['DEU-NORDOSTNIEDERSACHSEN',[11.155,52.968]],['DEU-NORDOSTNIEDERSACHSEN',[9.231,53.022]],['DEU-NORDOSTNIEDERSACHSEN',[9.396,53.11]],['DEU-NORDOSTNIEDERSACHSEN',[9.84,52.99]],['DEU-OSTFALEN',[9.355,52.104]],['DEU-OSTFALEN',[9.448,51.825]],['DEU-OSTFALEN',[9.209,52.641]],['DEU-OSTFALEN',[8.844,52.613]],['DEU-OSTFALEN',[9.048,52.257]],['DEU-OSTFALEN',[8.34,52.608]],['DEU-OSTFALEN',[9.735,52.374]],['DEU-OSTFALEN',[10.521,52.269]],['DEU-OSTFALEN',[9.951,52.152]],['DEU-OSTFALEN',[9.934,51.541]],['DEU-OSTFALEN',[10.429,51.906]],['DEU-OSTFALEN',[10.787,52.423]],['DEU-OSTFALEN',[10.34,52.15]],['DEU-OSTFALEN',[10.081,52.627]],['DEU-OSTFALEN',[10.538,52.729]],
  ['DEU-RHINELAND',[7.598,50.356]],['DEU-RHINELAND',[6.641,49.75]],['DEU-RHINELAND',[7.119,50.542]],['DEU-RHINELAND',[7.469,50.43]],['DEU-RHINELAND',[7.865,49.847]],['DEU-RHINELAND',[7.165,49.718]],['DEU-RHINELAND',[7.8,50.68]],
  ['DEU-PFALZ',[8.271,49.993]],['DEU-PFALZ',[7.769,49.444]],['DEU-PFALZ',[8.435,49.481]],['DEU-PFALZ',[8.361,49.634]],['DEU-PFALZ',[8.117,49.199]],['DEU-PFALZ',[7.602,49.201]],['DEU-PFALZ',[7.903,49.966]],['DEU-PFALZ',[8.168,49.356]],['DEU-BERLIN',[13.405,52.52]],
 ])contains(point,p=>p.id===id,id+' '+point);
@@ -207,4 +207,4 @@ const crimea=data.features.find(f=>f.properties.id==='UKR-CRIMEA');
 const crimeaArea=geoArea(crimea)*6371.0088**2;
 // Former bounds: Crimea 24,500–27,000 km² plus Sevastopol 750–1,000 km², land only.
 assert.ok(crimeaArea>25250&&crimeaArea<28000,'Crimea with Sevastopol must be land area, without territorial waters');
-console.log(JSON.stringify({regions:416,countries:47,checks:'English text, WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
+console.log(JSON.stringify({regions:415,countries:47,checks:'English text, WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
