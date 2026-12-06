@@ -1581,15 +1581,95 @@
       ],
       "definition": "Население на 1 января 2025 года (NUTS 1)."
     },
-    "DEU-NIEDERSACHSEN": {
-      "value": 8004489,
+    "DEU-OSTFRIESLAND": {
+      "value": 463090,
       "year": 2025,
       "referenceDate": "2025-01-01",
       "source": "eurostat",
       "statisticalCodes": [
-        "DE9"
+        "DE942",
+        "DE947",
+        "DE94C",
+        "DE94H"
       ],
-      "definition": "Население на 1 января 2025 года (NUTS 1)."
+      "definition": "Население на 1 января 2025 года; сумма районов и внерайонных городов (NUTS 3), входящих в регион."
+    },
+    "DEU-WESTNIEDERSACHSEN": {
+      "value": 2106395,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE941",
+        "DE943",
+        "DE944",
+        "DE945",
+        "DE946",
+        "DE948",
+        "DE949",
+        "DE94A",
+        "DE94B",
+        "DE94D",
+        "DE94E",
+        "DE94F",
+        "DE94G"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма районов и внерайонных городов (NUTS 3), входящих в регион."
+    },
+    "DEU-NORDOSTNIEDERSACHSEN": {
+      "value": 1549443,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE932",
+        "DE933",
+        "DE934",
+        "DE935",
+        "DE936",
+        "DE937",
+        "DE938",
+        "DE939",
+        "DE93A",
+        "DE93B"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма районов и внерайонных городов (NUTS 3), входящих в регион."
+    },
+    "DEU-WESERBERGLAND-MITTELWESER": {
+      "value": 715295,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE922",
+        "DE923",
+        "DE926",
+        "DE927",
+        "DE928"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма районов и внерайонных городов (NUTS 3), входящих в регион."
+    },
+    "DEU-OSTFALEN": {
+      "value": 3170266,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DE911",
+        "DE912",
+        "DE913",
+        "DE914",
+        "DE916",
+        "DE917",
+        "DE918",
+        "DE91A",
+        "DE91B",
+        "DE91C",
+        "DE925",
+        "DE929",
+        "DE931"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма районов и внерайонных городов (NUTS 3), входящих в регион."
     },
     "DEU-RHINELAND": {
       "value": 2055791,
