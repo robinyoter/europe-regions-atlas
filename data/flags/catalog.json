@@ -1355,25 +1355,9 @@
       "sha256": "db48294358c4df0b4d1bc046f18f1f20b5e14fe1f7a65630c0437ef3349fe7cf",
       "referenceUrl": "https://www.niedersachsen.de/startseite/land_leute/das_land/wappen_flagge/wappen-und-flagge-19957.html"
     },
-    "DEU-RHEINLAND-PFALZ": {
-      "name": "Rheinland-Pfalz",
-      "file": "flags/de/DE-RP.svg",
-      "variant": "Landesflagge",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Rhineland-Palatinate.svg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Rhineland-Palatinate.svg",
-      "sourceName": "Wikimedia Commons",
-      "author": "Madden",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
-      "retrieved": "2026-10-03",
-      "sourceUpdated": "2024-05-29T17:22:16Z",
-      "width": 900,
-      "height": 600,
-      "sha256": "887f88b79733b768381609b6bbe1ee468dc131dc6e241b8a4a993d27d19bbd71"
-    },
-    "DEU-RHINELAND": {
-      "name": "Rhineland",
-      "file": "flags/de/DEU-RHINELAND.png",
+    "DEU-NORTH-RHINELAND": {
+      "name": "North Rhineland",
+      "file": "flags/de/DEU-NORTH-RHINELAND.png",
       "variant": "Исторический флаг Рейнской провинции",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flagge_Herzogtum_Sachsen-Coburg-Gotha_(1826-1911).svg",
       "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Flagge_Herzogtum_Sachsen-Coburg-Gotha_%281826-1911%29.svg/960px-Flagge_Herzogtum_Sachsen-Coburg-Gotha_%281826-1911%29.svg.png",
@@ -1388,6 +1372,62 @@
       "format": "png",
       "sha256": "bbe31425b40a57070f7d36d77fdd3b71fff80a8f1147ab7eab7ec3a2b02edc21",
       "processing": "Стандартная PNG-версия SVG-оригинала шириной 960 пикселей с Wikimedia Commons, рисунок без изменений. Зелёно-белый флаг прусской Рейнской провинции, к которой относились нынешние округа Дюссельдорф и Кёльн."
+    },
+    "DEU-PFALZ": {
+      "name": "Pfalz",
+      "file": "flags/de/DEU-PFALZ.svg",
+      "variant": "Знамя по гербу пфальцграфов Рейнских · создано для карты",
+      "displayVariant": true,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Rhineland-Palatinate.svg",
+      "downloadUrl": null,
+      "sourceName": "Wikimedia Commons",
+      "author": "Madden (лев из флага Рейнланд-Пфальца); знамя составлено для карты",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
+      "retrieved": "2026-12-06",
+      "sourceUpdated": "2024-05-29T17:22:16Z",
+      "width": 900,
+      "height": 600,
+      "format": "svg",
+      "sha256": "83a51c779405b563d6743a076ee428e5804c63804b1d0fbe51e030ef4fcb3b01",
+      "processing": "Неофициальное знамя создано для карты: золотой лев в красной короне, с красными когтями и языком на чёрном поле — герб пфальцграфов Рейнских (Курпфальц), который с XIII века обозначает Пфальц и сегодня стоит в гербе Bezirksverband Pfalz и в гербе Рейнланд-Пфальца. Векторный лев без изменений взят из флага Рейнланд-Пфальца (тот же файл, что раньше показывался для всей земли) и помещён на чёрное полотнище 3:2. Заменяет флаг Рейнланд-Пфальца.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Rhineland-Palatinate.svg",
+          "author": "Madden",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-Flag-Germany",
+          "sha256": "887f88b79733b768381609b6bbe1ee468dc131dc6e241b8a4a993d27d19bbd71"
+        }
+      ]
+    },
+    "DEU-RHINELAND": {
+      "name": "Rhineland",
+      "file": "flags/de/DEU-RHINELAND.png",
+      "variant": "Цвета и герб Рейнской провинции · создано для карты",
+      "displayVariant": true,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ProvinzRhein.svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/ProvinzRhein.svg/1920px-ProvinzRhein.svg.png",
+      "sourceName": "Wikimedia Commons",
+      "author": "David Liuzzo (герб); знамя составлено для карты",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "retrieved": "2026-12-06",
+      "sourceUpdated": "2010-03-26T18:45:43Z",
+      "width": 1500,
+      "height": 1000,
+      "format": "png",
+      "sha256": "28f9f5d2c57895f2f879920ab300ed35d68d8f3614e905ab84836355200ab755",
+      "processing": "Неофициальный флаг создан для карты: зелёно-белое полотнище прусской Рейнской провинции, к которой с 1822 по 1946 год относились округа Кобленц и Трир, с гербом провинции в центре — чёрный прусский орёл в серебряной главе и серебряная волнистая перевязь (Рейн) на зелёном. Герб — PNG-версия SVG-оригинала шириной 1920 пикселей с Wikimedia Commons без изменений рисунка; полотнище 1500×1000. Отличается от флага North Rhineland (та же провинция, флаг без герба).",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:ProvinzRhein.svg",
+          "author": "David Liuzzo",
+          "license": "CC BY-SA 3.0 de",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+          "sha256": "da01504e44b01b2c6d0e46488695d5ccf212df86f3c7854a7057b31c0bca95c5"
+        }
+      ]
     },
     "DEU-SAARLAND": {
       "name": "Saarland",

@@ -6,8 +6,8 @@ import {assertEnglish} from './localize.mjs';
 const data=JSON.parse(await fs.readFile('public/data/regions.geojson','utf8'));
 const sources=JSON.parse(await fs.readFile('public/data/sources.json','utf8'));
 assertEnglish(data,'regions.geojson');assertEnglish(sources,'sources.json');
-assert.equal(data.features.length,411);
-assert.equal(new Set(data.features.map(f=>f.properties.id)).size,411);
+assert.equal(data.features.length,412);
+assert.equal(new Set(data.features.map(f=>f.properties.id)).size,412);
 assert.equal(sources.sources.length,47);
 for(const source of sources.sources)assert.equal(data.features.filter(f=>f.properties.countryCode===source.iso).length,source.units,source.iso);
 for(const f of data.features){
@@ -41,7 +41,7 @@ for(const [iso,points]of Object.entries({
 for(const point of [[33.522,44.60],[33.595,44.50],[33.538,44.777],[34.10,44.95],[34.157,44.501],[36.47,45.36]])contains(point,p=>p.id==='UKR-CRIMEA','Crimea '+point);
 for(const point of [[33.0,44.7],[34.5,44.0],[3.2,60.4]])assert.equal(hits(point).length,0,'Sea must not be selectable '+point);
 contains([19.04,47.5],p=>p.name==='Budapest','Budapest enclave');
-for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:26,DEU:20,SWE:5,GBR:29,DNK:6,FIN:9,NOR:5,EST:2,LVA:2,LTU:4,ALB:2,ITA:22,IMN:1}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
+for(const [iso,expected]of Object.entries({ROU:9,HUN:8,SRB:4,BGR:8,CZE:3,CYP:2,MLT:1,HRV:5,PRT:7,UKR:13,FRA:26,DEU:21,SWE:5,GBR:29,DNK:6,FIN:9,NOR:5,EST:2,LVA:2,LTU:4,ALB:2,ITA:22,IMN:1}))assert.equal(data.features.filter(f=>f.properties.countryCode===iso).length,expected,iso+' new layout');
 for(const [name,point]of [
   ['Bohemia',[14.421,50.088]],['Bohemia',[15.585,49.607]],['Moravia',[16.608,49.196]],['Moravia',[15.434,49.082]],
   ['Moravia',[15.590,49.396]],['Moravia',[16.468,49.758]],['Czech Silesia',[17.902,49.938]],['Czech Silesia',[17.205,50.229]],
@@ -102,9 +102,11 @@ for(const [id,point]of [
  ['DEU-WURTTEMBERG',[8.53,48.47]],['DEU-FRANCONIA',[11.077,49.452]],['DEU-FRANCONIA',[9.929,49.791]],['DEU-FRANCONIA',[10.887,49.898]],
  ['DEU-FRANCONIA',[11.578,49.945]],['DEU-BAVARIA',[11.576,48.137]],['DEU-BAVARIA',[12.102,49.013]],['DEU-BAVARIA',[13.457,48.574]],
  ['DEU-BAVARIA',[12.152,48.537]],['DEU-SWABIA',[10.898,48.371]],['DEU-SWABIA',[10.316,47.727]],['DEU-SWABIA',[10.181,47.984]],
- ['DEU-RHINELAND',[6.958,50.938]],['DEU-RHINELAND',[6.776,51.227]],['DEU-RHINELAND',[7.012,51.456]],['DEU-RHINELAND',[6.084,50.776]],
- ['DEU-RHINELAND',[7.1,50.735]],['DEU-WESTPHALIA',[7.626,51.962]],['DEU-WESTPHALIA',[7.466,51.514]],['DEU-WESTPHALIA',[8.532,52.03]],
- ['DEU-WESTPHALIA',[8.878,51.937]],['DEU-WESTPHALIA',[8.754,51.719]],['DEU-HESSEN',[8.682,50.11]],['DEU-BERLIN',[13.405,52.52]],
+ ['DEU-NORTH-RHINELAND',[6.958,50.938]],['DEU-NORTH-RHINELAND',[6.776,51.227]],['DEU-NORTH-RHINELAND',[7.012,51.456]],['DEU-NORTH-RHINELAND',[6.084,50.776]],
+ ['DEU-NORTH-RHINELAND',[7.1,50.735]],['DEU-WESTPHALIA',[7.626,51.962]],['DEU-WESTPHALIA',[7.466,51.514]],['DEU-WESTPHALIA',[8.532,52.03]],
+ ['DEU-WESTPHALIA',[8.878,51.937]],['DEU-WESTPHALIA',[8.754,51.719]],['DEU-HESSEN',[8.682,50.11]],
+ ['DEU-RHINELAND',[7.598,50.356]],['DEU-RHINELAND',[6.641,49.75]],['DEU-RHINELAND',[7.119,50.542]],['DEU-RHINELAND',[7.469,50.43]],['DEU-RHINELAND',[7.865,49.847]],['DEU-RHINELAND',[7.165,49.718]],['DEU-RHINELAND',[7.8,50.68]],
+ ['DEU-PFALZ',[8.271,49.993]],['DEU-PFALZ',[7.769,49.444]],['DEU-PFALZ',[8.435,49.481]],['DEU-PFALZ',[8.361,49.634]],['DEU-PFALZ',[8.117,49.199]],['DEU-PFALZ',[7.602,49.201]],['DEU-PFALZ',[7.903,49.966]],['DEU-PFALZ',[8.168,49.356]],['DEU-BERLIN',[13.405,52.52]],
 ])contains(point,p=>p.id===id,id+' '+point);
 // Scotland: five historical regions from whole NUTS 3 units; the rest of the UK is unchanged.
 for(const [id,point]of [
@@ -204,4 +206,4 @@ const crimea=data.features.find(f=>f.properties.id==='UKR-CRIMEA');
 const crimeaArea=geoArea(crimea)*6371.0088**2;
 // Former bounds: Crimea 24,500–27,000 km² plus Sevastopol 750–1,000 km², land only.
 assert.ok(crimeaArea>25250&&crimeaArea<28000,'Crimea with Sevastopol must be land area, without territorial waters');
-console.log(JSON.stringify({regions:411,countries:47,checks:'English text, WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));
+console.log(JSON.stringify({regions:412,countries:47,checks:'English text, WGS84, closed rings, winding, region counts, coast/island coverage, enclaves, historical-border control points, Cyprus north/south and Setúbal municipal split, no marine polygons',crimeaLandKm2:Math.round(crimeaArea)},null,2));

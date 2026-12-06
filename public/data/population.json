@@ -3915,15 +3915,26 @@
       ],
       "definition": "Population on 1 January 2025 (NUTS 1)."
     },
-    "DEU-RHEINLAND-PFALZ": {
-      "value": 4129569,
+    "DEU-RHINELAND": {
+      "value": 2055791,
       "year": 2025,
       "referenceDate": "2025-01-01",
       "source": "eurostat",
       "statisticalCodes": [
-        "DEB"
+        "DEB1",
+        "DEB2"
       ],
-      "definition": "Population on 1 January 2025 (NUTS 1)."
+      "definition": "Population on 1 January 2025; sum of the government regions (NUTS 2) in the region."
+    },
+    "DEU-PFALZ": {
+      "value": 2073778,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DEB3"
+      ],
+      "definition": "Population on 1 January 2025; sum of the government regions (NUTS 2) in the region."
     },
     "DEU-BREMEN": {
       "value": 704881,
@@ -4108,7 +4119,7 @@
       ],
       "definition": "Population on 1 January 2025 (NUTS 1)."
     },
-    "DEU-RHINELAND": {
+    "DEU-NORTH-RHINELAND": {
       "value": 9730661,
       "year": 2025,
       "referenceDate": "2025-01-01",

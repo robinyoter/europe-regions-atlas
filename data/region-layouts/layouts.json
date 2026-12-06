@@ -1239,12 +1239,12 @@
   "year": "2021 / 2024",
   "description": "Федеральная земля",
   "source": {
-   "source": "geoBoundaries Germany ADM1 (BKG NUTS250) Länder; Baden-Württemberg split along municipalities (Eurostat GISCO LAU 2024) by the historical Baden–Württemberg border, Bavaria and North Rhine-Westphalia along Eurostat GISCO NUTS 2024 Regierungsbezirke",
+   "source": "geoBoundaries Germany ADM1 (BKG NUTS250) Länder; Baden-Württemberg split along municipalities (Eurostat GISCO LAU 2024) by the historical Baden–Württemberg border, Bavaria, North Rhine-Westphalia and Rhineland-Palatinate along Eurostat GISCO NUTS 2024 Regierungsbezirke",
    "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
    "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
    "license": "Länder outlines: Data license Germany – Attribution – Version 2.0; interior: Eurostat GISCO reuse conditions",
    "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
-   "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, and North Rhine-Westphalia into Rhineland and Westphalia, both along Regierungsbezirke. The other 13 Länder keep their outlines."
+   "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, North Rhine-Westphalia into North Rhineland and Westphalia, and Rhineland-Palatinate into Rhineland (Koblenz and Trier) and Pfalz (Rheinhessen-Pfalz), all along Regierungsbezirke. The other 12 Länder keep their outlines."
   },
   "groups": [
    {
@@ -2398,14 +2398,14 @@
     "description": "Баварская Швабия · округ Швабия"
    },
    {
-    "key": "RHINELAND",
-    "name": "Rhineland",
+    "key": "NORTH-RHINELAND",
+    "name": "North Rhineland",
     "parent": "DE-NW",
     "members": [
      "DEA1",
      "DEA2"
     ],
-    "description": "Рейнланд · округа Дюссельдорф и Кёльн"
+    "description": "Северный Рейнланд · округа Дюссельдорф и Кёльн"
    },
    {
     "key": "WESTPHALIA",
@@ -2475,12 +2475,23 @@
     ]
    },
    {
-    "key": "RHEINLAND-PFALZ",
-    "name": "Rheinland-Pfalz",
+    "key": "RHINELAND",
+    "name": "Rhineland",
     "parent": "DE-RP",
     "members": [
-     "DEB"
-    ]
+     "DEB1",
+     "DEB2"
+    ],
+    "description": "Рейнланд · округа Кобленц и Трир"
+   },
+   {
+    "key": "PFALZ",
+    "name": "Pfalz",
+    "parent": "DE-RP",
+    "members": [
+     "DEB3"
+    ],
+    "description": "Пфальц · округ Рейнгессен-Пфальц (Пфальц вместе с Рейнгессеном)"
    },
    {
     "key": "SAARLAND",
