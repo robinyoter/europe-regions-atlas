@@ -5,7 +5,7 @@ export async function checkPopulation(){
   const [geo,data]=await Promise.all(['regions.geojson','population.json'].map(async file=>JSON.parse(await fs.readFile(new URL('../public/data/'+file,import.meta.url),'utf8'))));
   assertEnglish(data,'population.json');
   const ids=geo.features.map(f=>f.properties.id);
-  assert.equal(ids.length,412);
+  assert.equal(ids.length,411);
   assert.deepEqual(Object.keys(data.records).sort(),ids.slice().sort(),'Population must cover exactly the selectable regions');
   const years={};
   for(const [id,p]of Object.entries(data.records)){
@@ -31,9 +31,9 @@ export async function checkPopulation(){
   const iso=code=>data.records[geo.features.find(f=>f.properties.isoCode===code).properties.id];
   assert.equal(iso('RU-ARK').value,947528);assert.equal(iso('RU-TYU').value,1626809);
   assert.equal(data.records['GBR-ENG-CITY-OF-LONDON'].year,2025);
-  assert.equal(data.records['GBR-ENG-DURHAM'].year,2024);
+  assert.equal(data.records['GBR-ENG-CUMBRIA'].value,513650);
   // Merged English regions: sums of ONS mid-2025 local authority estimates.
-  for(const [id,value]of [['GBR-ENG-SUSSEX',1767265],['GBR-ENG-YORKSHIRE',5694541],['GBR-ENG-WEST-COUNTRY',2549238],['GBR-ENG-WEST-MIDLANDS',4325411],['GBR-ENG-BIRMINGHAM',3027190],['GBR-ENG-EAST-ANGLIA',2677017],['GBR-ENG-NORTHUMBRIA',847625],['GBR-ENG-LANCASHIRE',3094867],['GBR-ENG-EAST-MIDLANDS',5417163],['GBR-ENG-WESTERN-HOME-COUNTIES',5909709]]){const p=data.records[id];assert.equal(p.value,value,id);assert.equal(p.year,2025,id);}
+  for(const [id,value]of [['GBR-ENG-SUSSEX',1767265],['GBR-ENG-YORKSHIRE',5694541],['GBR-ENG-WEST-COUNTRY',2549238],['GBR-ENG-WEST-MIDLANDS',4325411],['GBR-ENG-BIRMINGHAM',3027190],['GBR-ENG-EAST-ANGLIA',2677017],['GBR-ENG-NORTHUMBRIA',2408849],['GBR-ENG-LANCASHIRE',3094867],['GBR-ENG-EAST-MIDLANDS',5417163],['GBR-ENG-WESTERN-HOME-COUNTIES',5909709]]){const p=data.records[id];assert.equal(p.value,value,id);assert.equal(p.year,2025,id);}
   // Italy: provinces on 1 January 2025; Latgale is the NUTS 3 region LV005; the Isle of Man is its own estimate.
   for(const [id,value]of [['ITA-SOUTH-TYROL',539679],['ITA-TRENTINO',546573],['ITA-EMILIA',3341050],['ITA-ROMAGNA',1120948],['LVA-LATGALE',239362],['IMN-WHOLE',84975]])assert.equal(data.records[id].value,value,id);
   // Finnish historical provinces split NUTS 3 regions by municipal population; Lapland and Åland are whole units.

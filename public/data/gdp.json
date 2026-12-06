@@ -3013,6 +3013,25 @@
       "perCapita": 42625,
       "populationYear": 2025
     },
+    "GBR-ENG-CUMBRIA": {
+      "value": 25767000000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "ons-regional"
+      ],
+      "share": 0.006422,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "E06000063",
+        "E06000064"
+      ],
+      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
+      "perCapita": 50165,
+      "populationYear": 2025
+    },
     "GBR-ENG-DEVON": {
       "value": 57150600000,
       "year": 2025,
@@ -3039,28 +3058,6 @@
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
       "perCapita": 45488,
       "populationYear": 2025
-    },
-    "GBR-ENG-DURHAM": {
-      "value": 35426200000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.00883,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E06000001",
-        "E06000004",
-        "E06000005",
-        "E06000047"
-      ],
-      "coverage": "approximate",
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024. Stockton-on-Tees is split between regions in proportion to population.",
-      "perCapita": 39626,
-      "populationYear": 2024
     },
     "GBR-ENG-EAST-ANGLIA": {
       "value": 137605100000,
@@ -3373,7 +3370,7 @@
       "populationYear": 2025
     },
     "GBR-ENG-NORTHUMBRIA": {
-      "value": 36740400000,
+      "value": 103293400000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -3381,15 +3378,23 @@
         "imf",
         "ons-regional"
       ],
-      "share": 0.009157,
+      "share": 0.025745,
       "shareYear": 2024,
       "statisticalCodes": [
+        "E06000001",
+        "E06000004",
+        "E06000005",
+        "E06000047",
         "E06000057",
-        "E06000063",
-        "E06000064"
+        "E08000021",
+        "E08000022",
+        "E08000023",
+        "E08000024",
+        "E08000037"
       ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 43345,
+      "coverage": "approximate",
+      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024. Stockton-on-Tees is split between regions in proportion to population.",
+      "perCapita": 42881,
       "populationYear": 2025
     },
     "GBR-ENG-SOMERSET": {
@@ -3440,28 +3445,6 @@
       ],
       "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
       "perCapita": 49569,
-      "populationYear": 2025
-    },
-    "GBR-ENG-TYNE-AND-WEAR": {
-      "value": 56893700000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "ons-regional"
-      ],
-      "share": 0.01418,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "E08000021",
-        "E08000022",
-        "E08000023",
-        "E08000024",
-        "E08000037"
-      ],
-      "note": "Share of UK GDP from local-authority GDP (ONS, Regional GDP by local authority, 1998–2024), 2024.",
-      "perCapita": 48335,
       "populationYear": 2025
     },
     "GBR-ENG-WEST-COUNTRY": {

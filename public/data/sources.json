@@ -207,14 +207,14 @@
     {
       "iso": "GBR",
       "country": "United Kingdom",
-      "source": "England: 48 ceremonial counties; Scotland and Wales: merged outlines from Ordnance Survey Boundary-Line (edition date not stated, retrieved 2 October 2026). Northern Ireland: CSO, 2019; Scotland: 5 historical regions from Eurostat GISCO NUTS 3 2021 units; England: Sussex, Yorkshire, the West Country and the West Midlands are merged from 15 ceremonial counties; the West Midlands county is renamed Birmingham; England: East Anglia, Northumbria, the East Midlands and the Western Home Counties are merged from 17 ceremonial counties; Merseyside joins Lancashire",
+      "source": "England: 48 ceremonial counties; Scotland and Wales: merged outlines from Ordnance Survey Boundary-Line (edition date not stated, retrieved 2 October 2026). Northern Ireland: CSO, 2019; Scotland: 5 historical regions from Eurostat GISCO NUTS 3 2021 units; England: Sussex, Yorkshire, the West Country and the West Midlands are merged from 15 ceremonial counties; the West Midlands county is renamed Birmingham; England: East Anglia, Northumbria, the East Midlands and the Western Home Counties are merged from 18 ceremonial counties; Merseyside joins Lancashire",
       "url": "ec.europa.eu/eurostat/web/gisco/geodata/reference-data/administrative-units-statistical-units/nuts",
       "download": "https://docs.os.uk/os-downloads/products/areas-and-zones-portfolio/boundary-line/boundary-line-downloads",
       "license": "OS: Open Government Licence v3.0; © Crown copyright and database right 2026. CSO: CC BY 4.0",
       "licenseUrl": "ec.europa.eu/info/legal-notice_en",
       "year": "2019 / OS",
       "level": "mixed",
-      "units": 30
+      "units": 29
     },
     {
       "iso": "GRC",
@@ -867,7 +867,7 @@
           "East Midlands",
           "Western Home Counties"
         ],
-        "note": "User-selected regions: Scotland is split into Pictland (Highlands, islands, Moray and Aberdeenshire), Alba (Fife, Angus, Perth, Stirling and Falkirk), Strathclyde (Glasgow, Lanarkshire, Renfrewshire, Dunbartonshire and Ayrshire), Lothian (Edinburgh, the Lothians and the Borders) and Galloway (Dumfries and Galloway), drawn from whole NUTS 3 2021 units inside the existing Scottish outline. Wales and Northern Ireland are unchanged. User-selected change: in England, East Sussex and West Sussex form Sussex; North, West and South Yorkshire and the East Riding of Yorkshire form Yorkshire; Gloucestershire, Wiltshire and Dorset form the West Country; Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire and Warwickshire form the West Midlands. The metropolitan county of the West Midlands is renamed Birmingham. The merged regions keep the outer boundaries of their ceremonial counties; the other English counties are unchanged. User-selected change: Norfolk, Suffolk and Cambridgeshire form East Anglia; Cumbria and Northumberland form Northumbria; Merseyside joins Lancashire; Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire and Northamptonshire form the East Midlands; Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire and Hertfordshire form the Western Home Counties. The merged regions keep the outer boundaries of their ceremonial counties."
+        "note": "User-selected regions: Scotland is split into Pictland (Highlands, islands, Moray and Aberdeenshire), Alba (Fife, Angus, Perth, Stirling and Falkirk), Strathclyde (Glasgow, Lanarkshire, Renfrewshire, Dunbartonshire and Ayrshire), Lothian (Edinburgh, the Lothians and the Borders) and Galloway (Dumfries and Galloway), drawn from whole NUTS 3 2021 units inside the existing Scottish outline. Wales and Northern Ireland are unchanged. User-selected change: in England, East Sussex and West Sussex form Sussex; North, West and South Yorkshire and the East Riding of Yorkshire form Yorkshire; Gloucestershire, Wiltshire and Dorset form the West Country; Cheshire, Shropshire, Staffordshire, Herefordshire, Worcestershire and Warwickshire form the West Midlands. The metropolitan county of the West Midlands is renamed Birmingham. The merged regions keep the outer boundaries of their ceremonial counties; the other English counties are unchanged. User-selected change: Norfolk, Suffolk and Cambridgeshire form East Anglia; Northumberland, Durham and Tyne and Wear form Northumbria; Merseyside joins Lancashire; Derbyshire, Nottinghamshire, Lincolnshire, Rutland, Leicestershire and Northamptonshire form the East Midlands; Surrey, Berkshire, Oxfordshire, Buckinghamshire, Bedfordshire and Hertfordshire form the Western Home Counties. The merged regions keep the outer boundaries of their ceremonial counties."
       },
       "SWE": {
         "regions": [
