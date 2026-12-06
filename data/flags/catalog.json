@@ -2867,6 +2867,23 @@
       "format": "svg",
       "sha256": "595a82f9a30b5377c15d9a5cf0fb6de21466694a03b4e76009cbc6894057f47e"
     },
+    "GBR-ENG-CUMBRIA": {
+      "name": "Cumbria",
+      "file": "flags/gb/GBR-ENG-CUMBRIA.png",
+      "variant": "Геральдическое знамя · исторический или неофициальный вариант",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Cumbria_County_Council.svg",
+      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_Cumbria_County_Council.svg/1280px-Flag_of_Cumbria_County_Council.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceName": "Wikimedia Commons",
+      "author": "Original: Ipankonin Vector: Jza84 + Tudor rose.svg : Ipankonin File:Meuble héraldique quintefeuille.svg Odejea derivative work Jza84 File:Meuble héraldique quintefeuille.svg : Odejea File:Tudor rose.svg : Ipankonin derivative work: Jon C",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "retrieved": "2026-10-03",
+      "sourceUpdated": "2022-07-31T22:05:57Z",
+      "width": 1280,
+      "height": 769,
+      "format": "png",
+      "sha256": "204dd2f621d1359fb459871f10d751f6cc847fa9efbda98c1b727742d1ba1e63"
+    },
     "GBR-ENG-DEVON": {
       "name": "Devon",
       "file": "flags/gb/GBR-ENG-DEVON.png",
@@ -2883,23 +2900,6 @@
       "height": 745,
       "format": "png",
       "sha256": "7f93dd3b9df2ef2c14cc0c09aa2970db84c2c32aa6672cb15086c3f7c6dabd87"
-    },
-    "GBR-ENG-DURHAM": {
-      "name": "Durham",
-      "file": "flags/gb/GBR-ENG-DURHAM.png",
-      "variant": "Региональный флаг",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_County_Durham.svg",
-      "downloadUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Flag_of_County_Durham.svg/1280px-Flag_of_County_Durham.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "sourceName": "Wikimedia Commons",
-      "author": "Martin23230",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "retrieved": "2026-10-03",
-      "sourceUpdated": "2022-08-23T14:22:08Z",
-      "width": 1280,
-      "height": 768,
-      "format": "png",
-      "sha256": "920cfb2885252f50822d4a3164c4b16d500c317fa6a8e52be8ae17225d31cff8"
     },
     "GBR-ENG-EAST-ANGLIA": {
       "name": "East Anglia",
@@ -3125,23 +3125,6 @@
       "height": 776,
       "format": "png",
       "sha256": "9ed9cdfa99eb3974e561906294dfd86ab2dd676db56e754e0da5ede9ee387e11"
-    },
-    "GBR-ENG-TYNE-AND-WEAR": {
-      "name": "Tyne and Wear",
-      "file": "flags/gb/GBR-ENG-TYNE-AND-WEAR.svg",
-      "variant": "Геральдическое знамя · исторический или неофициальный вариант",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Tyne_and_Wear.svg",
-      "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Flag_of_Tyne_and_Wear.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "sourceName": "Wikimedia Commons",
-      "author": "Pete Loeser, vectorisation by RAPTOR7762 Whats up? 16:29, 18 February 2026 (UTC)",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Tyne_and_Wear.svg",
-      "retrieved": "2026-10-03",
-      "sourceUpdated": "2026-02-18T16:29:40Z",
-      "width": 400,
-      "height": 240,
-      "format": "svg",
-      "sha256": "c39470d65dfc46a2624df5343631b55df03cdecc7b5cedf3b9636e29374d4ab1"
     },
     "GBR-ENG-WEST-COUNTRY": {
       "name": "West Country",
@@ -3621,6 +3604,34 @@
       "sha256": "e96b0b3d9bcdf1e6b7aceb2356d7c8db93f7cd436be8e76409289eda2d716e14",
       "referenceUrl": "https://www.hgzd.hr/wp-content/uploads/2019/10/GiZ-09-web1.pdf",
       "processing": "Жёлто-красно-синий триколор земельных цветов Истрии; общий вариант Австрийского Приморья без герба."
+    },
+    "HRV-KVARNER": {
+      "name": "Kvarner",
+      "file": "flags/hr/HRV-KVARNER.svg",
+      "variant": "Знамя по старому гербу князей Крка (Франкопанов) · создано для карты",
+      "displayVariant": true,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Frankopan_CoA_(until_1430).svg",
+      "downloadUrl": null,
+      "sourceName": "Wikimedia Commons",
+      "author": "SirFranzPaul (герб); знамя нарисовано для карты",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "retrieved": "2026-12-05",
+      "sourceUpdated": "2023-04-09T15:55:49Z",
+      "width": 900,
+      "height": 600,
+      "format": "svg",
+      "sha256": "9f4a4f58f39e0181b676415ed15e92d258525fc8e9bb3ddbfff40b74e05163c6",
+      "processing": "Неофициальное знамя создано для карты по старому гербу князей Крка — будущих Франкопанов (до 1430 года): рассечено горизонтально, вверху красное поле с золотой шестиконечной звездой, внизу золотое. Князья Крка владели островом Крк, Винодолом, Сенем и Модрушем — землями нынешних Приморско-Горанской и Лико-Сеньской жупаний, из которых состоит регион. Полотнище 3:2 нарисовано в SVG по гербу, без копирования изображения. Заменяет пастельную заливку.",
+      "components": [
+        {
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Frankopan_CoA_(until_1430).svg",
+          "author": "SirFranzPaul",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "sha256": "21020449fc5a0b59fec12a13cfd5be20e32b2bbdc71cc42fafc3ed02a1873a8c"
+        }
+      ]
     },
     "HRV-SLAVONIA": {
       "name": "Slavonia",
@@ -7656,34 +7667,6 @@
       "height": 914,
       "format": "png",
       "sha256": "541722635b1bfbb4380cd49ed0f3761e702b17079ce4987659317ead2d75cd1f"
-    },
-    "HRV-KVARNER": {
-      "name": "Kvarner",
-      "file": "flags/hr/HRV-KVARNER.svg",
-      "variant": "Знамя по старому гербу князей Крка (Франкопанов) · создано для карты",
-      "displayVariant": true,
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Frankopan_CoA_(until_1430).svg",
-      "downloadUrl": null,
-      "sourceName": "Wikimedia Commons",
-      "author": "SirFranzPaul (герб); знамя нарисовано для карты",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "retrieved": "2026-12-05",
-      "sourceUpdated": "2023-04-09T15:55:49Z",
-      "width": 900,
-      "height": 600,
-      "format": "svg",
-      "sha256": "9f4a4f58f39e0181b676415ed15e92d258525fc8e9bb3ddbfff40b74e05163c6",
-      "processing": "Неофициальное знамя создано для карты по старому гербу князей Крка — будущих Франкопанов (до 1430 года): рассечено горизонтально, вверху красное поле с золотой шестиконечной звездой, внизу золотое. Князья Крка владели островом Крк, Винодолом, Сенем и Модрушем — землями нынешних Приморско-Горанской и Лико-Сеньской жупаний, из которых состоит регион. Полотнище 3:2 нарисовано в SVG по гербу, без копирования изображения. Заменяет пастельную заливку.",
-      "components": [
-        {
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_Frankopan_CoA_(until_1430).svg",
-          "author": "SirFranzPaul",
-          "license": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-          "sha256": "21020449fc5a0b59fec12a13cfd5be20e32b2bbdc71cc42fafc3ed02a1873a8c"
-        }
-      ]
     }
   },
   "colors": {}
