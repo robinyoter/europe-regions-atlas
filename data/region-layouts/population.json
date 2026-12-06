@@ -1591,15 +1591,26 @@
       ],
       "definition": "Население на 1 января 2025 года (NUTS 1)."
     },
-    "DEU-RHEINLAND-PFALZ": {
-      "value": 4129569,
+    "DEU-RHEINLAND": {
+      "value": 2055791,
       "year": 2025,
       "referenceDate": "2025-01-01",
       "source": "eurostat",
       "statisticalCodes": [
-        "DEB"
+        "DEB1",
+        "DEB2"
       ],
-      "definition": "Население на 1 января 2025 года (NUTS 1)."
+      "definition": "Население на 1 января 2025 года; сумма округов (NUTS 2), входящих в регион."
+    },
+    "DEU-PFALZ": {
+      "value": 2073778,
+      "year": 2025,
+      "referenceDate": "2025-01-01",
+      "source": "eurostat",
+      "statisticalCodes": [
+        "DEB3"
+      ],
+      "definition": "Население на 1 января 2025 года; сумма округов (NUTS 2), входящих в регион."
     },
     "DEU-SAARLAND": {
       "value": 1012141,

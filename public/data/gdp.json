@@ -1421,8 +1421,8 @@
       "perCapita": 56611,
       "populationYear": 2025
     },
-    "DEU-RHEINLAND-PFALZ": {
-      "value": 218476700000,
+    "DEU-RHEINLAND": {
+      "value": 101286700000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -1430,13 +1430,32 @@
         "imf",
         "eurostat-regional"
       ],
-      "share": 0.042708,
+      "share": 0.0198,
       "shareYear": 2024,
       "statisticalCodes": [
-        "DEB"
+        "DEB1",
+        "DEB2"
       ],
       "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024.",
-      "perCapita": 52905,
+      "perCapita": 49269,
+      "populationYear": 2025
+    },
+    "DEU-PFALZ": {
+      "value": 117190000000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.022908,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "DEB3"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024.",
+      "perCapita": 56510,
       "populationYear": 2025
     },
     "DEU-RHINELAND": {

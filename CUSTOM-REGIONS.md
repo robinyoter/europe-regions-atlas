@@ -24,6 +24,8 @@
 
 Обновление 6 декабря 2026: Northumbria пересобрана из Northumberland, Durham и Tyne and Wear; Cumbria снова отдельный регион. В Англии 22 региона, всего на карте 411 регионов и 47 стран.
 
+Обновление 6 декабря 2026: Рейнланд-Пфальц разделён по бывшим административным округам на Rheinland (Кобленц и Трир) и Pfalz (Рейнгессен-Пфальц). В Германии 21 регион, всего на карте 412 регионов и 47 стран.
+
 | Страна | Деление |
 | --- | --- |
 | Румыния | Sătmar și Maramureș, Bucovina, Moldova, Crișana, Transilvania, Banat, Oltenia, Muntenia, Dobrogea |
@@ -36,7 +38,7 @@
 | Португалия | Norte, Centro, Lisboa, Alentejo, Algarve, Açores, Madeira |
 | Хорватия | Istria, Kvarner, Dalmatia, Slavonia, Continental Croatia |
 | Франция | Nord, Picardy, Normandy, Brittany, Île-de-France, Frankia, Champagne, Lorraine, Alsace, Burgundy, Franche-Comté, Anjou, Vendée, Poitou, Charentes, Limousin, Guyenne, Béarn and Basque Country, Occitania, Roussillon, Auvergne, Rhône-Alps, Savoy, Provence, County of Nice, Corsica |
-| Германия | Baden, Württemberg, Franconia, Bavaria, Swabia, Rhineland, Westphalia; остальные 13 земель без изменений |
+| Германия | Baden, Württemberg, Franconia, Bavaria, Swabia, Rhineland, Westphalia, Rheinland, Pfalz; остальные 12 земель без изменений |
 | Великобритания (Шотландия) | Pictland, Alba, Strathclyde, Lothian, Galloway; Уэльс и Северная Ирландия без изменений |
 | Великобритания (Англия) | Sussex, Yorkshire, West Country, West Midlands, Birmingham, East Anglia, Northumbria, Lancashire (с Merseyside), East Midlands, Western Home Counties; остальные 12 церемониальных графств без изменений |
 | Остров Мэн | Одна страна (коронное владение) |
@@ -198,7 +200,7 @@ Strandzha и побережье объединены, поскольку оба 
 
 ## Германия
 
-Деление выбрано пользователем. 13 земель сохраняют прежние контуры и названия. Внешние границы трёх разделённых земель сохранены из прежнего слоя (BKG через geoBoundaries), внутренние проведены отдельно для каждой земли.
+Деление выбрано пользователем. 12 земель сохраняют прежние контуры и названия. Внешние границы четырёх разделённых земель сохранены из прежнего слоя (BKG через geoBoundaries), внутренние проведены отдельно для каждой земли.
 
 | Земля | Регион | Состав |
 | --- | --- | --- |
@@ -209,8 +211,11 @@ Strandzha и побережье объединены, поскольку оба 
 | Bayern | Swabia | округ Швабия |
 | Nordrhein-Westfalen | Rhineland | округа Дюссельдорф и Кёльн |
 | Nordrhein-Westfalen | Westphalia | округа Мюнстер, Детмольд и Арнсберг (Вестфалия и Липпе) |
+| Rheinland-Pfalz | Rheinland | бывшие округа Кобленц и Трир (NUTS 2 DEB1, DEB2) |
+| Rheinland-Pfalz | Pfalz | бывший округ Рейнгессен-Пфальц (NUTS 2 DEB3): Пфальц и Рейнгессен |
 
-- Бавария и Северный Рейн-Вестфалия разделены по административным округам (Regierungsbezirke, NUTS 2 Eurostat GISCO 2024). Граница Rhineland и Westphalia совпадает с границей ландшафтных союзов LVR и LWL.
+- Бавария, Северный Рейн-Вестфалия и Рейнланд-Пфальц разделены по административным округам (Regierungsbezirke, NUTS 2 Eurostat GISCO 2024). Граница Rhineland и Westphalia совпадает с границей ландшафтных союзов LVR и LWL.
+- Рейнланд-Пфальц: округа упразднены в 2000 году, но остаются регионами NUTS 2, поэтому население и ВВП считаются прямо по ним. Rheinland — бывшие прусские округа Кобленц и Трир (часть Рейнской провинции до 1946 года), 12 960 км², 2 055 791 житель. Pfalz — округ Рейнгессен-Пфальц, 6 830 км², 2 073 778 жителей; по делению на округа в него входит и Рейнгессен (Майнц, Вормс, Альцай-Вормс, Майнц-Бинген), исторически гессенский. Название Rheinland оставлено немецким, чтобы отличать регион от Rhineland в Северном Рейне-Вестфалии.
 - Граница Бадена и Вюртемберга — историческая, до 1945 года. Её взяли с карты, присланной пользователем: карта привязана к контуру земли (полиномиальная привязка второго порядка), и каждая из 1103 общин Eurostat GISCO LAU 2024 отнесена к той стороне, цвет которой преобладает под ней. Гогенцоллерн и бывший гессенский эксклав Бад-Вимпфен отнесены к Württemberg. Общины, которые разрезала старая граница, целиком относятся к одной стороне; для трёх спорных случаев решение принято по истории: Тутлинген — Württemberg, Имменштад и Кюрнбах — Baden. Список общин каждого региона хранится в `data/region-layouts/layouts.json`.
 - Площади: Baden — 14 994 км² (исторически около 15 070), Württemberg с Гогенцоллерном — 20 649 км² (около 20 650).
 
