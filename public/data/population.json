@@ -3949,22 +3949,8 @@
       ],
       "definition": "Population on 1 January 2025; sum of the districts and independent cities (NUTS 3) in the region."
     },
-    "DEU-WESERBERGLAND-MITTELWESER": {
-      "value": 715295,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "DE922",
-        "DE923",
-        "DE926",
-        "DE927",
-        "DE928"
-      ],
-      "definition": "Population on 1 January 2025; sum of the districts and independent cities (NUTS 3) in the region."
-    },
     "DEU-OSTFALEN": {
-      "value": 3170266,
+      "value": 3885561,
       "year": 2025,
       "referenceDate": "2025-01-01",
       "source": "eurostat",
@@ -3979,7 +3965,12 @@
         "DE91A",
         "DE91B",
         "DE91C",
+        "DE922",
+        "DE923",
         "DE925",
+        "DE926",
+        "DE927",
+        "DE928",
         "DE929",
         "DE931"
       ],

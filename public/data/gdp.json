@@ -1481,30 +1481,8 @@
       "perCapita": 44056,
       "populationYear": 2025
     },
-    "DEU-WESERBERGLAND-MITTELWESER": {
-      "value": 33006500000,
-      "year": 2025,
-      "currency": "USD",
-      "method": "share",
-      "sources": [
-        "imf",
-        "eurostat-regional"
-      ],
-      "share": 0.006452,
-      "shareYear": 2024,
-      "statisticalCodes": [
-        "DE922",
-        "DE923",
-        "DE926",
-        "DE927",
-        "DE928"
-      ],
-      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
-      "perCapita": 46144,
-      "populationYear": 2025
-    },
     "DEU-OSTFALEN": {
-      "value": 209027100000,
+      "value": 242033600000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -1512,7 +1490,7 @@
         "imf",
         "eurostat-regional"
       ],
-      "share": 0.040861,
+      "share": 0.047313,
       "shareYear": 2024,
       "statisticalCodes": [
         "DE911",
@@ -1525,12 +1503,17 @@
         "DE91A",
         "DE91B",
         "DE91C",
+        "DE922",
+        "DE923",
         "DE925",
+        "DE926",
+        "DE927",
+        "DE928",
         "DE929",
         "DE931"
       ],
       "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
-      "perCapita": 65934,
+      "perCapita": 62291,
       "populationYear": 2025
     },
     "DEU-RHINELAND": {

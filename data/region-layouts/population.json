@@ -1635,22 +1635,8 @@
       ],
       "definition": "Население на 1 января 2025 года; сумма районов и внерайонных городов (NUTS 3), входящих в регион."
     },
-    "DEU-WESERBERGLAND-MITTELWESER": {
-      "value": 715295,
-      "year": 2025,
-      "referenceDate": "2025-01-01",
-      "source": "eurostat",
-      "statisticalCodes": [
-        "DE922",
-        "DE923",
-        "DE926",
-        "DE927",
-        "DE928"
-      ],
-      "definition": "Население на 1 января 2025 года; сумма районов и внерайонных городов (NUTS 3), входящих в регион."
-    },
     "DEU-OSTFALEN": {
-      "value": 3170266,
+      "value": 3885561,
       "year": 2025,
       "referenceDate": "2025-01-01",
       "source": "eurostat",
@@ -1665,7 +1651,12 @@
         "DE91A",
         "DE91B",
         "DE91C",
+        "DE922",
+        "DE923",
         "DE925",
+        "DE926",
+        "DE927",
+        "DE928",
         "DE929",
         "DE931"
       ],
