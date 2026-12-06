@@ -1498,7 +1498,7 @@
       ],
       "definition": "Население на 1 января 2025 года; сумма округов (NUTS 2), входящих в регион."
     },
-    "DEU-RHINELAND": {
+    "DEU-NORTH-RHINELAND": {
       "value": 9730661,
       "year": 2025,
       "referenceDate": "2025-01-01",
@@ -1591,7 +1591,7 @@
       ],
       "definition": "Население на 1 января 2025 года (NUTS 1)."
     },
-    "DEU-RHEINLAND": {
+    "DEU-RHINELAND": {
       "value": 2055791,
       "year": 2025,
       "referenceDate": "2025-01-01",
