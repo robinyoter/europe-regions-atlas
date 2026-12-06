@@ -1403,8 +1403,8 @@
       "perCapita": 46254,
       "populationYear": 2025
     },
-    "DEU-NIEDERSACHSEN": {
-      "value": 453145300000,
+    "DEU-OSTFRIESLAND": {
+      "value": 22644800000,
       "year": 2025,
       "currency": "USD",
       "method": "share",
@@ -1412,13 +1412,125 @@
         "imf",
         "eurostat-regional"
       ],
-      "share": 0.088581,
+      "share": 0.004427,
       "shareYear": 2024,
       "statisticalCodes": [
-        "DE9"
+        "DE942",
+        "DE947",
+        "DE94C",
+        "DE94H"
       ],
-      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024.",
-      "perCapita": 56611,
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 48899,
+      "populationYear": 2025
+    },
+    "DEU-WESTNIEDERSACHSEN": {
+      "value": 120203900000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.023498,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "DE941",
+        "DE943",
+        "DE944",
+        "DE945",
+        "DE946",
+        "DE948",
+        "DE949",
+        "DE94A",
+        "DE94B",
+        "DE94D",
+        "DE94E",
+        "DE94F",
+        "DE94G"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 57066,
+      "populationYear": 2025
+    },
+    "DEU-NORDOSTNIEDERSACHSEN": {
+      "value": 68262500000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.013344,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "DE932",
+        "DE933",
+        "DE934",
+        "DE935",
+        "DE936",
+        "DE937",
+        "DE938",
+        "DE939",
+        "DE93A",
+        "DE93B"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 44056,
+      "populationYear": 2025
+    },
+    "DEU-WESERBERGLAND-MITTELWESER": {
+      "value": 33006500000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.006452,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "DE922",
+        "DE923",
+        "DE926",
+        "DE927",
+        "DE928"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 46144,
+      "populationYear": 2025
+    },
+    "DEU-OSTFALEN": {
+      "value": 209027100000,
+      "year": 2025,
+      "currency": "USD",
+      "method": "share",
+      "sources": [
+        "imf",
+        "eurostat-regional"
+      ],
+      "share": 0.040861,
+      "shareYear": 2024,
+      "statisticalCodes": [
+        "DE911",
+        "DE912",
+        "DE913",
+        "DE914",
+        "DE916",
+        "DE917",
+        "DE918",
+        "DE91A",
+        "DE91B",
+        "DE91C",
+        "DE925",
+        "DE929",
+        "DE931"
+      ],
+      "note": "Regional share of national GDP from Eurostat regional GDP (nama_10r_2gdp / nama_10r_3gdp), 2024. NUTS 3 units without 2024 data use 2023, adjusted for the growth of the parent region.",
+      "perCapita": 65934,
       "populationYear": 2025
     },
     "DEU-RHINELAND": {

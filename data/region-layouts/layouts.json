@@ -1239,12 +1239,12 @@
   "year": "2021 / 2024",
   "description": "Федеральная земля",
   "source": {
-   "source": "geoBoundaries Germany ADM1 (BKG NUTS250) Länder; Baden-Württemberg split along municipalities (Eurostat GISCO LAU 2024) by the historical Baden–Württemberg border, Bavaria, North Rhine-Westphalia and Rhineland-Palatinate along Eurostat GISCO NUTS 2024 Regierungsbezirke",
+   "source": "geoBoundaries Germany ADM1 (BKG NUTS250) Länder; Baden-Württemberg split along municipalities (Eurostat GISCO LAU 2024) by the historical Baden–Württemberg border, Bavaria, North Rhine-Westphalia and Rhineland-Palatinate along Eurostat GISCO NUTS 2024 Regierungsbezirke, Lower Saxony along NUTS 2024 districts",
    "url": "https://gisco-services.ec.europa.eu/distribution/v2/lau/",
    "download": "https://gisco-services.ec.europa.eu/distribution/v2/lau/topojson/LAU_RG_01M_2024_4326.json",
    "license": "Länder outlines: Data license Germany – Attribution – Version 2.0; interior: Eurostat GISCO reuse conditions",
    "licenseUrl": "https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units",
-   "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, North Rhine-Westphalia into North Rhineland and Westphalia, and Rhineland-Palatinate into Rhineland (Koblenz and Trier) and Pfalz (Rheinhessen-Pfalz), all along Regierungsbezirke. The other 12 Länder keep their outlines."
+   "note": "User-selected regions: Baden-Württemberg is split into Baden and Württemberg (with Hohenzollern) along the pre-1945 border, drawn from whole municipalities; Bavaria into Franconia, Bavaria (Old Bavaria) and Swabia, North Rhine-Westphalia into North Rhineland and Westphalia, and Rhineland-Palatinate into Rhineland (Koblenz and Trier) and Pfalz (Rheinhessen-Pfalz), all along Regierungsbezirke; Lower Saxony into Ostfriesland, Westniedersachsen (Weser-Ems), Nordostniedersachsen, Weserbergland-Mittelweser and Ostfalen along whole districts (Landkreise and independent cities). The other 11 Länder keep their outlines."
   },
   "groups": [
    {
@@ -2467,12 +2467,89 @@
     ]
    },
    {
-    "key": "NIEDERSACHSEN",
-    "name": "Niedersachsen",
+    "key": "OSTFRIESLAND",
+    "name": "Ostfriesland",
     "parent": "DE-NI",
     "members": [
-     "DE9"
-    ]
+     "DE947",
+     "DE94C",
+     "DE94H",
+     "DE942"
+    ],
+    "description": "Восточная Фрисландия · районы Аурих, Лер и Витмунд и город Эмден"
+   },
+   {
+    "key": "WESTNIEDERSACHSEN",
+    "name": "Westniedersachsen",
+    "parent": "DE-NI",
+    "members": [
+     "DE946",
+     "DE948",
+     "DE949",
+     "DE94A",
+     "DE94B",
+     "DE94D",
+     "DE94E",
+     "DE94F",
+     "DE94G",
+     "DE941",
+     "DE943",
+     "DE944",
+     "DE945"
+    ],
+    "description": "Западная Нижняя Саксония (Weser-Ems) · Ольденбургская земля, Эмсланд, графство Бентхайм и Оснабрюкская земля"
+   },
+   {
+    "key": "NORDOSTNIEDERSACHSEN",
+    "name": "Nordostniedersachsen",
+    "parent": "DE-NI",
+    "members": [
+     "DE932",
+     "DE933",
+     "DE938",
+     "DE934",
+     "DE935",
+     "DE936",
+     "DE937",
+     "DE939",
+     "DE93A",
+     "DE93B"
+    ],
+    "description": "Северо-восток Нижней Саксонии · Эльба-Везер, Люнебургская земля и Вендланд"
+   },
+   {
+    "key": "WESERBERGLAND-MITTELWESER",
+    "name": "Weserbergland-Mittelweser",
+    "parent": "DE-NI",
+    "members": [
+     "DE922",
+     "DE923",
+     "DE926",
+     "DE927",
+     "DE928"
+    ],
+    "description": "Везерское нагорье и Средний Везер · районы Дипхольц, Хамельн-Пирмонт, Хольцминден, Нинбург и Шаумбург"
+   },
+   {
+    "key": "OSTFALEN",
+    "name": "Ostfalen",
+    "parent": "DE-NI",
+    "members": [
+     "DE931",
+     "DE914",
+     "DE916",
+     "DE91C",
+     "DE917",
+     "DE925",
+     "DE918",
+     "DE91A",
+     "DE929",
+     "DE91B",
+     "DE911",
+     "DE912",
+     "DE913"
+    ],
+    "description": "Остфалия · регион Ганновер, Брауншвейг, Хильдесхайм, Гёттинген и Гарц"
    },
    {
     "key": "RHINELAND",

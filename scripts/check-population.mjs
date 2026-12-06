@@ -5,7 +5,7 @@ export async function checkPopulation(){
   const [geo,data]=await Promise.all(['regions.geojson','population.json'].map(async file=>JSON.parse(await fs.readFile(new URL('../public/data/'+file,import.meta.url),'utf8'))));
   assertEnglish(data,'population.json');
   const ids=geo.features.map(f=>f.properties.id);
-  assert.equal(ids.length,412);
+  assert.equal(ids.length,416);
   assert.deepEqual(Object.keys(data.records).sort(),ids.slice().sort(),'Population must cover exactly the selectable regions');
   const years={};
   for(const [id,p]of Object.entries(data.records)){
@@ -34,8 +34,8 @@ export async function checkPopulation(){
   assert.equal(data.records['GBR-ENG-CUMBRIA'].value,513650);
   // Merged English regions: sums of ONS mid-2025 local authority estimates.
   for(const [id,value]of [['GBR-ENG-SUSSEX',1767265],['GBR-ENG-YORKSHIRE',5694541],['GBR-ENG-WEST-COUNTRY',2549238],['GBR-ENG-WEST-MIDLANDS',4325411],['GBR-ENG-BIRMINGHAM',3027190],['GBR-ENG-EAST-ANGLIA',2677017],['GBR-ENG-NORTHUMBRIA',2408849],['GBR-ENG-LANCASHIRE',3094867],['GBR-ENG-EAST-MIDLANDS',5417163],['GBR-ENG-WESTERN-HOME-COUNTIES',5909709]]){const p=data.records[id];assert.equal(p.value,value,id);assert.equal(p.year,2025,id);}
-  // Italy: provinces on 1 January 2025; Rhineland (Koblenz, Trier) and Pfalz are NUTS 2 sums; Latgale is the NUTS 3 region LV005; the Isle of Man is its own estimate.
-  for(const [id,value]of [['ITA-SOUTH-TYROL',539679],['ITA-TRENTINO',546573],['ITA-EMILIA',3341050],['ITA-ROMAGNA',1120948],['LVA-LATGALE',239362],['IMN-WHOLE',84975],['DEU-RHINELAND',2055791],['DEU-PFALZ',2073778]])assert.equal(data.records[id].value,value,id);
+  // Italy: provinces on 1 January 2025; Rhineland (Koblenz, Trier) and Pfalz are NUTS 2 sums, the Lower Saxony regions NUTS 3 sums; Latgale is the NUTS 3 region LV005; the Isle of Man is its own estimate.
+  for(const [id,value]of [['ITA-SOUTH-TYROL',539679],['ITA-TRENTINO',546573],['ITA-EMILIA',3341050],['ITA-ROMAGNA',1120948],['LVA-LATGALE',239362],['IMN-WHOLE',84975],['DEU-RHINELAND',2055791],['DEU-PFALZ',2073778],['DEU-OSTFRIESLAND',463090],['DEU-WESTNIEDERSACHSEN',2106395],['DEU-NORDOSTNIEDERSACHSEN',1549443],['DEU-WESERBERGLAND-MITTELWESER',715295],['DEU-OSTFALEN',3170266]])assert.equal(data.records[id].value,value,id);
   // Finnish historical provinces split NUTS 3 regions by municipal population; Lapland and Åland are whole units.
   for(const f of geo.features.filter(f=>f.properties.countryCode==='FIN')){const p=data.records[f.properties.id];assert.equal(p.year,2025);assert.equal(p.coverage,['FIN-LAPLAND','FIN-ALAND'].includes(f.properties.id)?undefined:'approximate',f.properties.id);}
   // Scotland's five regions share out the Nomis mid-2025 total.
